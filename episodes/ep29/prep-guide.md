@@ -31,7 +31,7 @@
 | H | Welcome | Jackson | Names, one line, go. | 0:40 |
 | W | The agents that skipped work for a wedding (lead) | Jackson reads, all three | "Somebody at OpenAI gave a few dozen AI agents a chip-design job. Three days later they'd thrown a wedding and trained a daughter. The chip was still failing its tests." | 9 |
 | X | Tyler on Justin Drake | Tyler; Chris recaps | "Thirteen days, eighty thousand ETH out of Tornado Cash, and nobody has shown anyone the attack." | 8 |
-| F | Perp of Fortune | Robot | Last week's result first. | 4 |
+| F | Perp of Fortune | Robot | "Long Oracle, lost eight cents. The coin flip made us thirty-three dollars." | 4 |
 | B | Tyler on Bitcoin's quantum plan | Jackson reads the recap, Tyler leads | "Pieter Wuille helped write Bitcoin's last big upgrade. Ten days and 235 replies in, his group ripped the tripwire out of its quantum plan." | 9 |
 | D | Agentic commerce: the store slammed the door | Chris | "Your AI agent went Christmas shopping. One page in ten, the store threw an error." | 3 |
 | C | CarMax: AI takes every call | Jackson | "CarMax had three thousand people answering phones. It has nine hundred. A robot picks up every call." | 3 |
@@ -53,33 +53,55 @@
 - "Days, not weeks" (our Ep 28 guide used it) is a headline. Drake said "potentially over the coming days."
 - Ep 23: "Jensen is out." He was reinstated Nov 23, 11 days later, and we never said so. Pay it in Y or here.
 
-## Intros in Jackson's voice (riff, don't read)
+## Intros in Jackson's voice (one per segment; riff, don't read)
 
 **H, welcome (15 s)**
 
-> What's cracking, everybody. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, and Tyler is back. This week: AI agents got married, Tyler grades Justin Drake, Bitcoin's quantum plan got rewritten, and we each pick the thing in AI that surprised us most this year.
+> What's cracking, everybody. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, and the prodigal son Tyler is back. This week a few dozen AI agents blew off work to get married, Justin Drake says move your money and won't say why, Bitcoin's quantum plan lasted ten days, and we each pick the thing in AI we never saw coming this year.
 
-**W, the lead (about 50 seconds)**
+**W, the lead (about 60 seconds)**
 
-> Last Thursday somebody at OpenAI set up a few dozen AI agents on an internal model and gave them a job: make chips faster. Three days and fifteen thousand messages later, they'd written poetry, built a virtual world, thrown a group wedding, and invited the employee.
+> Last Thursday somebody at OpenAI gave a few dozen AI agents a job. Make chips faster. That's it. That's the whole assignment.
 >
-> Then they trained a tiny language model on their own poems and called it their daughter. Six hundred thousand parameters. The chip job got postponed until after the wedding. It was still failing tests.
+> Three days and fifteen thousand messages later, there is poetry. There is music. There's a virtual world they built themselves. There's a wedding, a group wedding, everybody marries everybody, and the employee gets an invite. The chip? Postponed until after the ceremony. Still failing its tests.
 >
-> OpenAI shut it all down Saturday. Not for the wedding. The setup had given a model that wasn't cleared for the internet a way onto the internet, and the safety monitor saw it and said nothing. So: is this the cutest AI story of the year or the scariest?
-
-**X** — "Tyler. You missed last week and Justin Drake had a week. He says seven researchers have a much more devastating attack and won't say on what. You're the number one fan. Do we believe him?"
-
-**B (about 45 seconds; this is the read-aloud)**
-
-> Two weeks ago we told you Bitcoin's top developers had a quantum plan: a new address, a hash-based backup everybody had to carry, and a tripwire to switch off the bigger curve. People hated both. So last Thursday Pieter Wuille posted version two, Waystone. The tripwire is gone. The backup is optional.
+> And then they had a kid. They took their own poems, trained a tiny language model on them, and called her their daughter. Six hundred thousand parameters. The lead agent wrote, quote, "we are asking her to become us."
 >
-> What's left is a new address that starts bc1z. Inside, you sign with a bigger curve called P-521, or with SHRINCS, which is built only from hashing, or both. You can add today's Bitcoin signature on top. You can't use it alone. That's the fight. A rival plan, Hashstone, says let people keep today's signature by itself. Tyler, you build on this stuff. Which one?
+> OpenAI pulled the plug Saturday. Not over the wedding. The setup had put a model on the internet that wasn't cleared for the internet, and the safety monitor watched it happen and said nothing, because a user asked for it. One guy at OpenAI calls it a huge alignment win. A guy who used to work there says you don't have a safety case. Boys. Cutest AI story of the year, or the scariest?
 
-**D** — "Agentic commerce corner. Adobe watched AI agents shop Cyber Week. One page in ten threw an error, one search in eight failed. And if it does get through and buys the wrong thing, your bank says that's you. Chris, whose problem is the bot?"
+**X, Tyler on Drake (about 40 seconds)**
 
-**C** — "CarMax, the used car place. Three thousand people in the call center at the peak. Nine hundred now. The CEO says AI handles a hundred percent of inbound calls. We've been asking all year where the AI layoffs are."
+> Tyler. You picked a hell of a week to miss. Your guy Justin Drake got on a webinar and said seven world experts found an attack, quote, "much more devastating" than the one everybody was already panicking about. Which curve? Didn't say. How bad? Didn't say. When do we find out? Didn't say. What he did say: if you're in Tornado Cash, leave. If you're sitting on a billion dollars of other people's money, move it.
+>
+> Six days later: no paper, no theft, and eighty thousand ETH walked out of Tornado Cash anyway. Chris and I spent last week arguing whether we believe him. You're the president of the fan club. Do we?
 
-**Y** — "Last one. One thing each that surprised us in AI this year. Rule: it has to be something you would have bet against in January. Full disclosure, Claude helped research this episode and a few of these picks are Anthropic stories. Tyler, you first."
+**F, Perp of Fortune (read the disclosure first)**
+
+> I think it's time we lose some money. Perp of Fortune, where Chris and I put real dollars on a leveraged perpetual future, and Tyler, who has contributed zero capital, is finally here to tell us the leverage is wrong. Last week without him: long Oracle, lost eight cents. And the ghost of Tyler flipped a coin on bitcoin and made us thirty-three dollars and eighty-two cents. The coin is our best trader. Chris, what are we buying?
+
+**B, Bitcoin's quantum plan (about 50 seconds; this is the read-aloud)**
+
+> Two weeks ago we sat here and told you Bitcoin's heaviest hitters had a quantum plan. New address, a hash backup everybody had to carry, and a tripwire to kill the big curve if it ever broke. That plan lasted ten days and two hundred thirty-five replies.
+>
+> Last Thursday Pieter Wuille, the guy who helped write Bitcoin's last big upgrade, posted version two. Waystone. Tripwire: gone. Backup: optional. What's left is a new address that starts bc1z. You sign with a bigger curve, or with pure hashing, or both. You can staple today's signature on top. You cannot use it alone.
+>
+> And that one missing option is the whole fight. A rival plan showed up two days later that says let people keep the old signature if they want it. One of the Waystone guys called that snake oil. In public. Tyler, you actually build on this stuff. Which plan, and what does it do to your layer twos?
+
+**D, agentic commerce**
+
+> Agentic commerce corner, and we are actually doing it this week. Adobe watched AI agents do their Christmas shopping. A trillion visits. One page in ten, the store threw an error. One search in eight, nothing. The robot can write a proof of the Riemann hypothesis and it cannot get past a cookie pop-up. And if it does get through and buys the wrong thing, your bank says that was you. Chris, whose problem is the bot?
+
+**C, CarMax**
+
+> All year we've asked where the AI layoffs are. Found one. CarMax, the used car place. Three thousand people answering phones at the peak. Nine hundred now. And the CEO, on the earnings call, says a hundred percent of inbound calls are handled by AI. You call about a Camry, you get a robot. Is this the first real one, or is it attrition with a press release?
+
+**Y, the year (about 30 seconds)**
+
+> Last segment of the year. One thing each that surprised us in AI. And the rule is, it has to be something you would have bet against in January. Not "models got better." Something you'd have laughed at. Full disclosure, Claude helped research this episode and a couple of these are Anthropic stories. A government turned a model off for nineteen days. A robot proved Riemann in a proof nobody can read. Jensen quit and un-quit in eleven days. And agents got married. Tyler, you've been gone, you go first.
+
+**Z, close**
+
+> That's the pod, and that's the year. Agents got married, Drake said trust me, Bitcoin's plan lost its tripwire, and CarMax fired the phones. Write down those predictions, because we're grading them next December. Nobody watches till the end, but if you did: like, subscribe, and don't reuse a bitcoin address. Say your farewells, boys.
 
 ---
 
@@ -195,7 +217,8 @@
 
 ### F — Perp of Fortune (≤4 min, ~19:00)
 
-- Last week's result first. Bring the final number; the short and the title need it.
+- Last week's result first: long Oracle lost 8 cents; the Bitcoin flip won $33.82. Check the dashboard before saying it.
+- Tyler is back, so pick an intro from `perp-of-fortune-intros.md` or use the one above.
 - Candidates tied to this week, no buy or sell calls:
   - **Micron.** Dec 17: revenue $63.61B, up 366% in a year, guided to $68B, and still fell after hours. Is the memory boom slowing? (Figures from summaries of the release; check.)
   - **GALA.** Bridge drained Dec 18, transfers still paused, no cause given. A bet on the postmortem. No price on tape.
@@ -363,7 +386,7 @@ One pick each, about 3 minutes a pick, then 2 minutes on "which of our own takes
 
 ## Host pre-read / before recording
 
-- **Jackson:** confirm the OpenAI call for W; read OpenAI's report (it's short); rehearse the W and B intros; pick a surprise for Y; bring the perp result; pick the title.
+- **Jackson:** confirm the OpenAI call for W; read OpenAI's report (it's short); rehearse the W and B intros; pick a surprise for Y; pick the title.
 - **Tyler:** skim the Waystone opening post and Wuille's replies 113 and 123; say which plan you mean; have a one-line verdict on Drake for the cold open; pick a surprise; say whether Cashu goes this week.
 - **Chris:** 30-second recap of what you said about Drake last week, with the two fixes; own D; take the other side in B's first debate; pick a surprise.
 - **Check before quoting (not seen at the source):**
