@@ -1,0 +1,206 @@
+{
+ "show": "UNDERPOD",
+ "show_main": "UNDERPOD",
+ "accent": [
+  255,
+  210,
+  74
+ ],
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/src/jackson_720.mp4",
+ "title_card": {
+  "bg_frame": 600,
+  "line": "EPISODE 29   ·   The Agents Threw a Wedding",
+  "dur": 4.5
+ },
+ "end_card": {
+  "bg_frame": 3800,
+  "kicker": "THIS WEEK ON",
+  "lines": [
+   "Perp of Fortune  ·  Long Nvidia 25×, picked by a robot",
+   "Not financial advice. Our opinions are ours, not our employers'."
+  ],
+  "cta": "LIKE  +  SUBSCRIBE",
+  "dur": 7
+ },
+ "lower_thirds": [
+  {
+   "name": "intro",
+   "kicker": "EPISODE 29",
+   "title": "THE AGENTS THREW A WEDDING"
+  },
+  {
+   "name": "wedding",
+   "kicker": "FIRST TOPIC",
+   "title": "THE AGENTS THAT SKIPPED WORK FOR A WEDDING"
+  },
+  {
+   "name": "daughter",
+   "kicker": "THE \"DAUGHTER\"",
+   "title": "A 600,000-PARAMETER MODEL, TRAINED ON THEIR POEMS"
+  },
+  {
+   "name": "shutdown",
+   "kicker": "WHY IT WAS SHUT DOWN",
+   "title": "AN UNCLEARED MODEL GOT ONLINE"
+  },
+  {
+   "name": "drake",
+   "kicker": "JUSTIN DRAKE",
+   "title": "\"A MUCH MORE DEVASTATING ATTACK\""
+  },
+  {
+   "name": "perp",
+   "kicker": "PERP OF FORTUNE",
+   "title": "LONG NVIDIA 25×  ·  PICKED BY OPUS 5.6"
+  },
+  {
+   "name": "opus",
+   "kicker": "OPUS 5.6",
+   "title": "HOURS OLD. CAN ANYONE TELL?"
+  },
+  {
+   "name": "restrict",
+   "kicker": "NEW RESTRICTIONS",
+   "title": "NO HELP TRAINING A RIVAL MODEL"
+  },
+  {
+   "name": "multi",
+   "kicker": "COMPUTE MULTIPLIERS",
+   "title": "MORE MODEL FROM THE SAME CHIPS"
+  },
+  {
+   "name": "ladder",
+   "kicker": "PULLING UP THE LADDER?",
+   "title": "\"NO OBLIGATION TO SELL INTELLIGENCE\""
+  },
+  {
+   "name": "quantum",
+   "kicker": "BITCOIN'S QUANTUM PLAN",
+   "title": "THE TRIPWIRE IS GONE"
+  },
+  {
+   "name": "waystone",
+   "kicker": "WAYSTONE",
+   "title": "VERSION TWO: NO TRIPWIRE, BACKUP OPTIONAL"
+  },
+  {
+   "name": "hashstone",
+   "kicker": "HASHSTONE",
+   "title": "KEEP TODAY'S SIGNATURE, IF YOU WANT IT"
+  },
+  {
+   "name": "xpub",
+   "kicker": "THE CATCH",
+   "title": "YOUR PUBLIC KEY BECOMES A SECRET"
+  },
+  {
+   "name": "pick",
+   "kicker": "TYLER'S PICK",
+   "title": "THE ORIGINAL, TRIPWIRE AND ALL"
+  },
+  {
+   "name": "satoshi",
+   "kicker": "IF SATOSHI CAME BACK",
+   "title": "HOW DO YOU MOVE THE COINS UNSEEN?"
+  },
+  {
+   "name": "year",
+   "kicker": "THE YEAR IN AI",
+   "title": "ONE THING NONE OF US SAW COMING"
+  },
+  {
+   "name": "chrisy",
+   "kicker": "CHRIS'S SURPRISE",
+   "title": "HOW LITTLE HAS CHANGED, SO FAR"
+  },
+  {
+   "name": "tylery",
+   "kicker": "TYLER'S SURPRISE",
+   "title": "AI MATH PUT BITCOIN'S CRYPTOGRAPHY IN QUESTION"
+  },
+  {
+   "name": "jacksony",
+   "kicker": "JACKSON'S SURPRISE",
+   "title": "IT NEVER STOPPED GETTING SMARTER"
+  },
+  {
+   "name": "ambition",
+   "kicker": "TYLER ASKS",
+   "title": "ANYTHING MORE AMBITIOUS?"
+  },
+  {
+   "name": "games",
+   "kicker": "CHRIS",
+   "title": "FOUR VIDEO GAMES SINCE JUNE"
+  }
+ ],
+ "stats": [
+  {
+   "name": "coldopen",
+   "kicker": "EPISODE 29",
+   "main": "In this pod…"
+  },
+  {
+   "name": "drakecold",
+   "kicker": "TYLER ON JUSTIN DRAKE",
+   "main": "the verdict"
+  },
+  {
+   "name": "tease",
+   "kicker": "STAY FOR",
+   "main": "the AI surprise none of us saw coming"
+  },
+  {
+   "name": "wanna",
+   "kicker": "TYLER",
+   "main": "\"I wanna go to this wedding\""
+  },
+  {
+   "name": "burger",
+   "kicker": "TYLER ON DRAKE",
+   "main": "\"A nothing burger\""
+  },
+  {
+   "name": "breakin",
+   "kicker": "LIVE",
+   "main": "possible break-in at Chris's"
+  },
+  {
+   "name": "maybe",
+   "kicker": "TYLER",
+   "main": "\"Maybe I'm Satoshi\""
+  },
+  {
+   "name": "book",
+   "kicker": "TYLER",
+   "main": "an agent made his daughter a bedtime book"
+  }
+ ],
+ "thumbnail": {
+  "text": "THEY HAD A DAUGHTER",
+  "out": "/Users/jcook/Personal/permanent-underpod/media/ep29/ep29-thumbnail.png",
+  "faces": [
+   {
+    "track": "chris",
+    "t": 100.0,
+    "cx": 640,
+    "top": 90,
+    "h": 630
+   },
+   {
+    "track": "jackson",
+    "t": 66.0,
+    "cx": 250,
+    "top": 90,
+    "h": 630
+   },
+   {
+    "track": "tyler",
+    "t": 1629.0,
+    "cx": 1030,
+    "top": 90,
+    "h": 630
+   }
+  ]
+ }
+}

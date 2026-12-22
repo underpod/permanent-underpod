@@ -1,0 +1,1406 @@
+{
+ "blocks": [
+  {
+   "id": "COLD_1",
+   "m0": 59.4,
+   "m1": 73.2,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "COLD_2",
+   "m0": 251.1,
+   "m1": 263.3,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     259.5,
+     264.0
+    ],
+    [
+     "jackson",
+     257.0,
+     264.0
+    ]
+   ]
+  },
+  {
+   "id": "COLD_3",
+   "m0": 808.05,
+   "m1": 818.35,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     806.0,
+     819.0
+    ],
+    [
+     "jackson",
+     806.0,
+     819.0
+    ]
+   ]
+  },
+  {
+   "id": "COLD_4",
+   "m0": 1608.3,
+   "m1": 1612.6,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "COLD_5",
+   "m0": 1625.9,
+   "m1": 1634.7,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     1625.5,
+     1627.1
+    ]
+   ]
+  },
+  {
+   "id": "COLD_6",
+   "m0": 2779.75,
+   "m1": 2786.4,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "CARD_TITLE",
+   "card": "card_title.mov"
+  },
+  {
+   "id": "INTRO",
+   "m0": 0.9,
+   "m1": 59.4,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "BITE1",
+   "insert": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/ins/bite_short.mov",
+   "attr": "Jackson, Chris, Tyler"
+  },
+  {
+   "id": "W1",
+   "m0": 59.4,
+   "m1": 279.37,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "W1~1",
+   "m0": 280.95,
+   "m1": 504.3,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "W2",
+   "m0": 580.65,
+   "m1": 593.38,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "X",
+   "m0": 593.38,
+   "m1": 670.88,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "tyler",
+     843.0,
+     846.5
+    ]
+   ]
+  },
+  {
+   "id": "X~1",
+   "m0": 672.34,
+   "m1": 713.56,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "tyler",
+     843.0,
+     846.5
+    ]
+   ]
+  },
+  {
+   "id": "X~2",
+   "m0": 714.82,
+   "m1": 736.8,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "tyler",
+     843.0,
+     846.5
+    ]
+   ]
+  },
+  {
+   "id": "X~3",
+   "m0": 738.59,
+   "m1": 846.18,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "tyler",
+     843.0,
+     846.5
+    ]
+   ]
+  },
+  {
+   "id": "X2",
+   "m0": 899.72,
+   "m1": 927.98,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     899.0,
+     901.3
+    ],
+    [
+     "tyler",
+     899.0,
+     901.3
+    ]
+   ]
+  },
+  {
+   "id": "X2~1",
+   "m0": 929.05,
+   "m1": 946.6,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     899.0,
+     901.3
+    ],
+    [
+     "tyler",
+     899.0,
+     901.3
+    ]
+   ]
+  },
+  {
+   "id": "PERP",
+   "m0": 946.6,
+   "m1": 1049.2,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "OPUS",
+   "m0": 1091.16,
+   "m1": 1204.48,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "OPUS~1",
+   "m0": 1205.59,
+   "m1": 1259.9,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "OPUS2",
+   "m0": 1271.05,
+   "m1": 1392.83,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     1268.0,
+     1271.8
+    ],
+    [
+     "chris",
+     1268.5,
+     1271.1
+    ]
+   ]
+  },
+  {
+   "id": "OPUS3",
+   "m0": 1435.8,
+   "m1": 1512.21,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "OPUS3~1",
+   "m0": 1513.42,
+   "m1": 1679.55,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q1",
+   "m0": 1679.55,
+   "m1": 1725.14,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q1~1",
+   "m0": 1727.73,
+   "m1": 1862.95,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q1~2",
+   "m0": 1864.27,
+   "m1": 2020.4,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q1~3",
+   "m0": 2021.67,
+   "m1": 2031.35,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q2",
+   "m0": 2041.9,
+   "m1": 2065.9,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q3",
+   "m0": 2081.4,
+   "m1": 2124.3,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q3~1",
+   "m0": 2125.54,
+   "m1": 2211.53,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q3~2",
+   "m0": 2212.49,
+   "m1": 2248.66,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q3~3",
+   "m0": 2249.7,
+   "m1": 2371.3,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q4",
+   "m0": 2455.5,
+   "m1": 2498.6,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q4~1",
+   "m0": 2500.51,
+   "m1": 2584.5,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Q5",
+   "m0": 2607.5,
+   "m1": 2749.5,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Y1",
+   "m0": 2759.1,
+   "m1": 2921.87,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Y2",
+   "m0": 2944.8,
+   "m1": 2953.0,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Y3",
+   "m0": 2972.65,
+   "m1": 3036.81,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3085.6,
+     3097.5
+    ]
+   ]
+  },
+  {
+   "id": "Y3~1",
+   "m0": 3038.77,
+   "m1": 3120.5,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3085.6,
+     3097.5
+    ]
+   ]
+  },
+  {
+   "id": "Y3~2",
+   "m0": 3123.35,
+   "m1": 3128.39,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3085.6,
+     3097.5
+    ]
+   ]
+  },
+  {
+   "id": "Y3~3",
+   "m0": 3130.12,
+   "m1": 3148.21,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3085.6,
+     3097.5
+    ]
+   ]
+  },
+  {
+   "id": "Y3~4",
+   "m0": 3148.97,
+   "m1": 3196.8,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3085.6,
+     3097.5
+    ]
+   ]
+  },
+  {
+   "id": "Y3b",
+   "m0": 3242.3,
+   "m1": 3394.6,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     3238.0,
+     3242.5
+    ],
+    [
+     "tyler",
+     3238.0,
+     3242.5
+    ]
+   ]
+  },
+  {
+   "id": "Y4",
+   "m0": 3424.55,
+   "m1": 3673.7,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "jackson",
+     3421.9,
+     3424.62
+    ]
+   ]
+  },
+  {
+   "id": "OUTRO",
+   "m0": 3745.5,
+   "m1": 3828.5,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "BITE2",
+   "insert": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/ins/bite_full.mov",
+   "attr": "Jackson, Chris, Tyler"
+  },
+  {
+   "id": "CARD_END",
+   "card": "card_end.mov"
+  }
+ ],
+ "protect": [
+  [
+   0.0,
+   30.0
+  ],
+  [
+   59.0,
+   74.0
+  ],
+  [
+   250.0,
+   264.0
+  ],
+  [
+   807.0,
+   819.0
+  ],
+  [
+   1607.0,
+   1635.0
+  ],
+  [
+   2779.0,
+   2787.0
+  ],
+  [
+   3816.0,
+   3829.0
+  ]
+ ],
+ "force_shots": [
+  {
+   "m0": 59.4,
+   "m1": 73.2,
+   "type": "solo",
+   "people": [
+    "jackson"
+   ]
+  },
+  {
+   "m0": 251.1,
+   "m1": 263.3,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 808.05,
+   "m1": 818.35,
+   "type": "solo",
+   "people": [
+    "tyler"
+   ]
+  },
+  {
+   "m0": 1608.3,
+   "m1": 1612.6,
+   "type": "duo",
+   "people": [
+    "jackson",
+    "chris"
+   ]
+  },
+  {
+   "m0": 1625.9,
+   "m1": 1634.7,
+   "type": "duo",
+   "people": [
+    "chris",
+    "tyler"
+   ]
+  },
+  {
+   "m0": 2779.75,
+   "m1": 2786.4,
+   "type": "solo",
+   "people": [
+    "jackson"
+   ]
+  },
+  {
+   "m0": 0.9,
+   "m1": 27.0,
+   "type": "trio"
+  },
+  {
+   "m0": 3818.0,
+   "m1": 3828.5,
+   "type": "trio"
+  }
+ ],
+ "face_cx": {
+  "jackson": 690,
+  "chris": 460,
+  "tyler": 640
+ },
+ "panel_order": [
+  "jackson",
+  "chris",
+  "tyler"
+ ],
+ "params": {
+  "idle_gain": 0.12,
+  "group_thresh": 0.25,
+  "group_hold": 1.0,
+  "min_shot": 3.0,
+  "gain_target": 0.022,
+  "dead_air_min": 1.2,
+  "dead_air_keep": 0.4,
+  "dead_air_net": 0.6
+ },
+ "gain_spans": {
+  "jackson": [
+   [
+    29,
+    57
+   ],
+   [
+    598,
+    627
+   ],
+   [
+    1548,
+    1600
+   ],
+   [
+    3250,
+    3330
+   ]
+  ],
+  "chris": [
+   [
+    183,
+    247
+   ],
+   [
+    1106,
+    1160
+   ],
+   [
+    2810,
+    2890
+   ],
+   [
+    3584,
+    3650
+   ]
+  ],
+  "tyler": [
+   [
+    660,
+    760
+   ],
+   [
+    1206,
+    1250
+   ],
+   [
+    1740,
+    1800
+   ],
+   [
+    2979,
+    3050
+   ]
+  ]
+ },
+ "pips": [
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "PERP",
+   "m0": 1007.0,
+   "m1": 1015.0,
+   "anchor": 1006.065,
+   "mode": "full",
+   "crop": [
+    928,
+    522,
+    495,
+    125
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "PERP",
+   "m0": 1015.0,
+   "m1": 1049.2,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OPUS",
+   "m0": 1091.16,
+   "m1": 1204.48,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OPUS~1",
+   "m0": 1205.59,
+   "m1": 1259.9,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OPUS2",
+   "m0": 1271.05,
+   "m1": 1392.83,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OPUS3",
+   "m0": 1435.8,
+   "m1": 1512.21,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OPUS3~1",
+   "m0": 1513.42,
+   "m1": 1679.55,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q1",
+   "m0": 1679.55,
+   "m1": 1725.14,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q1~1",
+   "m0": 1727.73,
+   "m1": 1862.95,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q1~2",
+   "m0": 1864.27,
+   "m1": 2020.4,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q1~3",
+   "m0": 2021.67,
+   "m1": 2031.35,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q2",
+   "m0": 2041.9,
+   "m1": 2065.9,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q3",
+   "m0": 2081.4,
+   "m1": 2124.3,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q3~1",
+   "m0": 2125.54,
+   "m1": 2211.53,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q3~2",
+   "m0": 2212.49,
+   "m1": 2248.66,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q3~3",
+   "m0": 2249.7,
+   "m1": 2371.3,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q4",
+   "m0": 2455.5,
+   "m1": 2498.6,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q4~1",
+   "m0": 2500.51,
+   "m1": 2584.5,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Q5",
+   "m0": 2607.5,
+   "m1": 2749.5,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y1",
+   "m0": 2759.1,
+   "m1": 2921.87,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y2",
+   "m0": 2944.8,
+   "m1": 2953.0,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3",
+   "m0": 2972.65,
+   "m1": 3036.81,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3~1",
+   "m0": 3038.77,
+   "m1": 3120.5,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3~2",
+   "m0": 3123.35,
+   "m1": 3128.39,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3~3",
+   "m0": 3130.12,
+   "m1": 3148.21,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3~4",
+   "m0": 3148.97,
+   "m1": 3196.8,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3b",
+   "m0": 3242.3,
+   "m1": 3394.6,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y4",
+   "m0": 3424.55,
+   "m1": 3673.7,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "OUTRO",
+   "m0": 3745.5,
+   "m1": 3826.0,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    452,
+    215,
+    966,
+    150
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "name": "st_coldopen",
+   "block": "COLD_1",
+   "rel": 0.0,
+   "dur": 6,
+   "kind": "st"
+  },
+  {
+   "name": "st_drakecold",
+   "block": "COLD_3",
+   "rel": 0.2,
+   "dur": 6,
+   "kind": "st"
+  },
+  {
+   "name": "st_tease",
+   "block": "COLD_6",
+   "rel": 0.3,
+   "dur": 5,
+   "kind": "st"
+  },
+  {
+   "name": "lt_intro",
+   "block": "INTRO",
+   "m": 29.6,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_wedding",
+   "block": "W1",
+   "m": 61.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_daughter",
+   "block": "W1",
+   "m": 133.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_shutdown",
+   "block": "W1~1",
+   "m": 349.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_drake",
+   "block": "X",
+   "m": 600.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_perp",
+   "block": "PERP",
+   "m": 951.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_opus",
+   "block": "OPUS",
+   "m": 1094.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_restrict",
+   "block": "OPUS~1",
+   "m": 1207.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_multi",
+   "block": "OPUS2",
+   "m": 1327.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_ladder",
+   "block": "OPUS3~1",
+   "m": 1514.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_quantum",
+   "block": "Q1",
+   "m": 1682.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_waystone",
+   "block": "Q1~2",
+   "m": 2006.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_hashstone",
+   "block": "Q3",
+   "m": 2083.5,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_xpub",
+   "block": "Q3~1",
+   "m": 2168.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_pick",
+   "block": "Q3~3",
+   "m": 2322.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_satoshi",
+   "block": "Q4~1",
+   "m": 2533.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_year",
+   "block": "Y1",
+   "m": 2781.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_chrisy",
+   "block": "Y1",
+   "m": 2812.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_tylery",
+   "block": "Y3",
+   "m": 2975.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_jacksony",
+   "block": "Y3b",
+   "m": 3251.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_ambition",
+   "block": "Y4",
+   "m": 3426.5,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "lt_games",
+   "block": "Y4",
+   "m": 3586.0,
+   "dur": 6,
+   "kind": "lt"
+  },
+  {
+   "name": "st_wanna",
+   "block": "W1",
+   "m": 258.4,
+   "dur": 5,
+   "kind": "st2"
+  },
+  {
+   "name": "st_burger",
+   "block": "X",
+   "m": 655.0,
+   "dur": 6,
+   "kind": "st2"
+  },
+  {
+   "name": "st_breakin",
+   "block": "OPUS3~1",
+   "m": 1613.0,
+   "dur": 7,
+   "kind": "st2"
+  },
+  {
+   "name": "st_maybe",
+   "block": "Q5",
+   "m": 2748.2,
+   "dur": 1.2,
+   "kind": "st2"
+  },
+  {
+   "name": "st_book",
+   "block": "Y4",
+   "m": 3524.0,
+   "dur": 7,
+   "kind": "st2"
+  }
+ ],
+ "sheet": [
+  {
+   "label": "Cold open",
+   "block": "COLD_1"
+  },
+  {
+   "label": "Title",
+   "block": "CARD_TITLE"
+  },
+  {
+   "label": "Welcome",
+   "block": "INTRO"
+  },
+  {
+   "label": "Like and subscribe",
+   "block": "BITE1"
+  },
+  {
+   "label": "The agents that skipped work for a wedding",
+   "block": "W1"
+  },
+  {
+   "label": "The 600,000-parameter daughter",
+   "block": "W1",
+   "m": 132.0
+  },
+  {
+   "label": "Why it was shut down",
+   "block": "W1~1",
+   "m": 348.0
+  },
+  {
+   "label": "Tyler on Justin Drake's \"devastating attack\"",
+   "block": "X"
+  },
+  {
+   "label": "Perp of Fortune: Opus 5.6 goes long Nvidia 25×",
+   "block": "PERP"
+  },
+  {
+   "label": "Opus 5.6, hours old",
+   "block": "OPUS"
+  },
+  {
+   "label": "The new limits on training rival models",
+   "block": "OPUS",
+   "m": 1184.5
+  },
+  {
+   "label": "Pulling up the ladder?",
+   "block": "OPUS3",
+   "m": 1474.5
+  },
+  {
+   "label": "A break-in at Chris's, live",
+   "block": "OPUS3~1",
+   "m": 1608.4
+  },
+  {
+   "label": "Bitcoin's quantum plan drops the tripwire",
+   "block": "Q1"
+  },
+  {
+   "label": "Waystone vs. Hashstone",
+   "block": "Q1~2",
+   "m": 2003.0
+  },
+  {
+   "label": "Why Tyler still wants the tripwire",
+   "block": "Q3~3",
+   "m": 2258.0
+  },
+  {
+   "label": "If Satoshi came back",
+   "block": "Q4~1",
+   "m": 2530.0
+  },
+  {
+   "label": "One thing that surprised us in AI this year",
+   "block": "Y1"
+  },
+  {
+   "label": "Chris: the back pressure",
+   "block": "Y1",
+   "m": 2810.0
+  },
+  {
+   "label": "Tyler: AI math vs. Bitcoin's cryptography",
+   "block": "Y3"
+  },
+  {
+   "label": "Jackson: it never stopped getting smarter",
+   "block": "Y3b",
+   "m": 3244.0
+  },
+  {
+   "label": "Agents that drive your computer, and a bedtime book",
+   "block": "Y4"
+  },
+  {
+   "label": "Outro",
+   "block": "OUTRO"
+  },
+  {
+   "label": "Like and subscribe",
+   "block": "BITE2"
+  },
+  {
+   "label": "End card",
+   "block": "CARD_END"
+  }
+ ]
+}
