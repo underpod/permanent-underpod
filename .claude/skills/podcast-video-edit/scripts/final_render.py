@@ -63,7 +63,7 @@ def blk_start(bid):
 
 # measure post-chain loudness (audio-only decode: fast)
 mfile = os.path.join(WORK, "loudmeas.json")
-if not os.path.exists(mfile):
+if not os.path.exists(mfile) or os.path.getmtime(mfile) < os.path.getmtime(raw):
     r = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-map", "0:a", "-af",
                         CHAIN + ",loudnorm=print_format=json", "-f", "null", "-"],
                        capture_output=True, text=True)

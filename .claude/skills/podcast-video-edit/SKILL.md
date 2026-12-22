@@ -64,7 +64,9 @@ When designing `plan.json`, these are the defaults; deviate knowingly. Evidence 
 - **Front-load a retainer**: one of Perp-of-Fortune / confession / AI-bit lands in
   the first 10 minutes of the cut (Ep 5 opened Perp at 27:08 — after most viewers
   had left).
-- **Target 45–55 min final cut.** Median viewer stays 3–7 min of a 60–85 min
+- **Target 45–55 min final cut — a target, not a cap** (Jackson, Ep 29: "it doesnt have to be
+  55 minutes"; never cut interesting material just to land under 55; he had three such cuts
+  put back). Median viewer stays 3–7 min of a 60–85 min
   episode. Trim hardest inside long explainers — every episode's retention cliff
   sits in one (Ep 4: 22:00 'Freeze functions'; Ep 2: the perps explainer;
   Ep 1: stablecoins-to-zero). An explainer that can't be tied to live stakes or a
@@ -267,6 +269,10 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
   `anim` must be written AFTER `remote_cut.py`/`cut_render.py` produce final times (read
   them out of `sheet.md`/`clips.json`); `sfx` can be authored up front. Sequence the work
   so the `anim` pass is a mandatory step, not an afterthought.
+- **The transition goes AFTER the old topic's last line** (Jackson, Ep 29: the Opus wipe
+  fired before "It speaks to them", the perp bit's closing line). Put the block boundary
+  in the gap between the closer and the first words of the new topic, not at the first
+  mention of the new topic's name.
 - **Start each wipe ~0.18 s BEFORE the cut**, `end = start + 0.4`. `wipe.mov` (qtrle
   alpha, 12 frames @ 30 fps) peaks at only ~12.6% screen coverage around t≈0.18 — it is
   a decorative gold accent bar, NOT a masking transition, so line its peak up with the
@@ -295,8 +301,8 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
 - Add one paired `anim` and `sfx` entry per placement. `episodes/ep15/render.json` is
   the schema reference; its late timestamps are not the target timing for new edits.
 ```json
-{"anim":[{"file":"likesub.mov","start":120.0,"end":126.0,"x":0,"y":0}],
- "sfx":[{"file":"sfx_likesub.wav","block":"INTRO","offset":12.0}]}
+{"anim":[{"file":"likesub.mov","start":566.6,"end":572.6,"x":0,"y":0}],
+ "sfx":[{"file":"sfx_likesub.wav","block":"BITE1","offset":0.3}]}
 ```
 - Use the real block and block-relative offset. Require an exact 6s window and
   `anim.start == blk_start(block) + offset`.
@@ -309,6 +315,11 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
   Record all three timestamps and QA in `segment-times.md`.
 - Static end-card wording, a description subscribe teaser, or host speech does not
   replace any animated+sound pair. Do not fabricate host narration.
+- **The hosts' own like-sub bite goes in EVERY episode too** (Jackson, 2026-11-27; Ep 25
+  shipped without it), even when a host in it is absent: `media/brand/likesub/
+  likesub-bite-v2-short.mp4` (11 s) as an `insert` block at the first segment boundary and
+  `likesub-bite-v2-full.mp4` (22 s) before the end card. Whoosh + wipe into and out of each,
+  never over it. Pop-ups 1 and 3 sit on the bites (`start = blk_start(BITE) + 0.3`).
 
 ### HOUSE RULE — every host is on screen when their name is said in the intro
 
@@ -689,6 +700,44 @@ What's different from the one-camera flow (all learned the hard way on Ep 5):
   backdrop), so keep stat callouts (top-right) out of the window; the renderer re-reads
   the hosts span from edited_raw.mov as its own finite input rather than splitting the
   main stream.
+- **Hide the logo bug while a `full` PiP is up.** The bug sits on the dashboard's top-left
+  card (Ep 29: on the coin-flip header). `hide_during` only takes blocks, so add a 2-frame
+  transparent `blank.mov` anim with `"hide_logo": true` over each full window
+  (`episodes/ep29/mk_render.py` does it from `pip.json`).
+- **Editing helpers (workdir-relative, need the venv's numpy):**
+  `remote_gaps.py <work> A-B` prints each track's speech spans and the all-silent GAPS in a
+  master-time window (the place to put a boundary); `remote_mw.sh <work> <track> <start>
+  <dur>` whispers one short span (what exactly is said there); `remote_f2m.py <work> 8:36`
+  maps a FINAL-cut time to block + master time — host notes always arrive in final time.
+- **Filler-um cuts (Ep 29).** `remote_ums.py <work>` finds ISOLATED ums: a 0.12–0.75 s
+  island on one track with ≥0.22 s of its own silence both sides, everyone else quiet,
+  whisper-confirmed as a filler → `ums.json`. Split blocks around the `ok` ones (keep
+  sub-blocks ≥3 s; `episodes/ep29/mkplan.py` shows the generator, ids `BLOCK~n`). An um
+  attached to a word is never safe to cut.
+- **Self-edit pass before delivery — Jackson does not re-watch** (Ep 29, 12/22). Read
+  `remote_preview.py` output hunting for: a phrase restarted right after it was said
+  ("Justin Drake and the Ethereum Foundation, or Justin Drake said…"); bumps and retakes
+  ("oops, dropped the mic"); dead space between a question and its answer; throat-clearing
+  bridges ("I guess I'll do mine… so final"). Cut them without being asked. A word under
+  about −35 dB peak (his "Cool") will not survive the mix; cut around it.
+- **Re-cuts re-measure loudness by themselves:** `final_render.py` redoes `loudmeas.json`
+  whenever `edited_raw.mov` is newer. Change only the chain and you still delete it by hand.
+- **Whisper across every splice in `edited_raw.mov`** (±6 s) after `remote_cut.py`. Ep 29's
+  first pass had three hard ends clipping a word and one start that kept a stray "final".
+  Gap times alone do not catch these.
+- **A silent reaction earns a split-screen.** When a host nods or lights up without
+  speaking, VAD never shows them; add a `force_shots` duo over the beat (find it with a
+  1 fps contact sheet of their track; Ep 29: Chris during the music-video story).
+- **Explainer cards.** `episodes/ep29/cards.py` (Pillow panel → qtrle .mov) +
+  `card_times.json` + `mk_render.py` are the template: master-time card windows resolved to
+  final time, rejected if they cross a splice or collide with an overlay or pop-up. A
+  technical explainer gets diagram cards THROUGHOUT (Ep 29 shipped three for a 12-minute
+  quantum segment; Jackson asked for more, it now has eight). Facts come from the prep
+  guide, not the host's phrasing; a host's opinion is labelled as theirs. `side="R"` for a
+  host who frames left of center. Left cards clear a top-right PiP.
+- **Captions from the final:** whisper the final's 16 k audio in 300 s chunks with
+  `-mc 0`, offset and merge. One full-file pass dropped lines and looped on Ep 29's tail.
+  Scan for cue gaps > 6 s, then `remote_attribute.py`.
 - **AI/insert segments** (`insert` blocks) are conformed to house format (30 fps,
   1280×720, mono PCM pinned to frames×1600 samples) and take the same audio chain as
   speech — no separate leveling needed.
