@@ -214,14 +214,14 @@
   {
    "id": "PERP",
    "m0": 946.6,
-   "m1": 1049.2,
+   "m1": 1089.2,
    "hard_m0": true,
    "hard_m1": true,
    "mute": []
   },
   {
    "id": "OPUS",
-   "m0": 1091.16,
+   "m0": 1089.2,
    "m1": 1204.48,
    "hard_m0": true,
    "hard_m1": true,
@@ -238,7 +238,7 @@
   {
    "id": "OPUS2",
    "m0": 1271.05,
-   "m1": 1392.83,
+   "m1": 1512.21,
    "hard_m0": true,
    "hard_m1": true,
    "mute": [
@@ -255,20 +255,23 @@
    ]
   },
   {
-   "id": "OPUS3",
-   "m0": 1435.8,
-   "m1": 1512.21,
-   "hard_m0": true,
-   "hard_m1": true,
-   "mute": []
-  },
-  {
-   "id": "OPUS3~1",
+   "id": "OPUS2~1",
    "m0": 1513.42,
    "m1": 1679.55,
    "hard_m0": true,
    "hard_m1": true,
-   "mute": []
+   "mute": [
+    [
+     "jackson",
+     1268.0,
+     1271.8
+    ],
+    [
+     "chris",
+     1268.5,
+     1271.1
+    ]
+   ]
   },
   {
    "id": "Q1",
@@ -441,7 +444,7 @@
   {
    "id": "Y3~4",
    "m0": 3148.97,
-   "m1": 3196.8,
+   "m1": 3394.6,
    "hard_m0": true,
    "hard_m1": true,
    "mute": [
@@ -449,25 +452,6 @@
      "jackson",
      3085.6,
      3097.5
-    ]
-   ]
-  },
-  {
-   "id": "Y3b",
-   "m0": 3242.3,
-   "m1": 3394.6,
-   "hard_m0": true,
-   "hard_m1": true,
-   "mute": [
-    [
-     "chris",
-     3238.0,
-     3242.5
-    ],
-    [
-     "tyler",
-     3238.0,
-     3242.5
     ]
    ]
   },
@@ -690,7 +674,7 @@
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "PERP",
    "m0": 1015.0,
-   "m1": 1049.2,
+   "m1": 1089.2,
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
@@ -703,7 +687,7 @@
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "OPUS",
-   "m0": 1091.16,
+   "m0": 1089.2,
    "m1": 1204.48,
    "anchor": 1006.065,
    "mode": "corner",
@@ -732,20 +716,6 @@
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "OPUS2",
    "m0": 1271.05,
-   "m1": 1392.83,
-   "anchor": 1006.065,
-   "mode": "corner",
-   "crop": [
-    452,
-    215,
-    966,
-    150
-   ]
-  },
-  {
-   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
-   "block": "OPUS3",
-   "m0": 1435.8,
    "m1": 1512.21,
    "anchor": 1006.065,
    "mode": "corner",
@@ -758,7 +728,7 @@
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
-   "block": "OPUS3~1",
+   "block": "OPUS2~1",
    "m0": 1513.42,
    "m1": 1679.55,
    "anchor": 1006.065,
@@ -1026,20 +996,6 @@
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "Y3~4",
    "m0": 3148.97,
-   "m1": 3196.8,
-   "anchor": 1006.065,
-   "mode": "corner",
-   "crop": [
-    452,
-    215,
-    966,
-    150
-   ]
-  },
-  {
-   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
-   "block": "Y3b",
-   "m0": 3242.3,
    "m1": 3394.6,
    "anchor": 1006.065,
    "mode": "corner",
@@ -1146,7 +1102,7 @@
   {
    "name": "lt_opus",
    "block": "OPUS",
-   "m": 1094.0,
+   "m": 1093.0,
    "dur": 6,
    "kind": "lt"
   },
@@ -1166,7 +1122,7 @@
   },
   {
    "name": "lt_ladder",
-   "block": "OPUS3~1",
+   "block": "OPUS2~1",
    "m": 1514.0,
    "dur": 6,
    "kind": "lt"
@@ -1236,7 +1192,7 @@
   },
   {
    "name": "lt_jacksony",
-   "block": "Y3b",
+   "block": "Y3~4",
    "m": 3251.0,
    "dur": 6,
    "kind": "lt"
@@ -1271,7 +1227,7 @@
   },
   {
    "name": "st_breakin",
-   "block": "OPUS3~1",
+   "block": "OPUS2~1",
    "m": 1613.0,
    "dur": 7,
    "kind": "st2"
@@ -1341,12 +1297,12 @@
   },
   {
    "label": "Pulling up the ladder?",
-   "block": "OPUS3",
+   "block": "OPUS2",
    "m": 1474.5
   },
   {
    "label": "A break-in at Chris's, live",
-   "block": "OPUS3~1",
+   "block": "OPUS2~1",
    "m": 1608.4
   },
   {
@@ -1383,7 +1339,7 @@
   },
   {
    "label": "Jackson: it never stopped getting smarter",
-   "block": "Y3b",
+   "block": "Y3~4",
    "m": 3244.0
   },
   {

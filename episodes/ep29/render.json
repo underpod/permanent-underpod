@@ -102,7 +102,7 @@
   },
   {
    "file": "sfx_likesub.wav",
-   "block": "OPUS3~1",
+   "block": "OPUS2~1",
    "offset": 146.034
   },
   {
@@ -208,81 +208,81 @@
   },
   {
    "file": "wipe.mov",
-   "start": 971.52,
-   "end": 971.92,
+   "start": 1011.52,
+   "end": 1011.92,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 1478.367,
-   "end": 1484.367,
+   "start": 1561.467,
+   "end": 1567.467,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 1496.72,
-   "end": 1497.12,
+   "start": 1579.82,
+   "end": 1580.22,
    "x": 0,
    "y": 0
   },
   {
    "file": "cards/c_first_16.mov",
-   "start": 1564.277,
-   "end": 1580.277,
+   "start": 1647.377,
+   "end": 1663.377,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_triple_14.mov",
-   "start": 1649.383,
-   "end": 1663.383,
+   "start": 1732.483,
+   "end": 1746.483,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_plans_16.mov",
-   "start": 1886.733,
-   "end": 1902.733,
+   "start": 1969.833,
+   "end": 1985.833,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2417.753,
-   "end": 2418.153,
+   "start": 2500.853,
+   "end": 2501.253,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3193.853,
-   "end": 3194.253,
+   "start": 3319.287,
+   "end": 3319.687,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3276.853,
-   "end": 3277.253,
+   "start": 3402.287,
+   "end": 3402.687,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 3277.333,
-   "end": 3283.333,
+   "start": 3402.767,
+   "end": 3408.767,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3298.853,
-   "end": 3299.253,
+   "start": 3424.287,
+   "end": 3424.687,
    "x": 0,
    "y": 0
   }
