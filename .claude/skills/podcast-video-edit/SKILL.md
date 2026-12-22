@@ -108,9 +108,12 @@ When designing `plan.json`, these are the defaults; deviate knowingly. Evidence 
     chapters (>=10s spacing) → location line + `Disclaimers:` → `GLOSSARY` as
     condensed `•` bullets at the BOTTOM → `🔔 Subscribe for next week:` teaser;
     no tags on the episode) AND a paste-ready **Spotify description**
-    (same body, glossary inlined as plain text since Spotify ignores markdown, and
-    chapters in parenthesized `(m:ss)`/`(h:mm:ss)` form with >=30s spacing — Spotify's
-    parser prefers that format). Also a clickbait title + alternates, a chapter table,
+    in the format of the LIVE feed (https://anchor.fm/s/113c25150/podcast/rss, checked
+    2026-12-22 on Ep 24–28): hook paragraphs → perp line → `🔥 Chapters` heading → bare
+    zero-padded `00:MM:SS Label` lines, one per line, >=30s spacing, NO parentheses →
+    `📖 Glossary` as `•` bullets → `🔔 Follow Underpod…` line → disclaimer last. Check the
+    feed's newest item before writing it; the sheet shipped parenthesized `(m:ss)` chapters
+    and an inlined glossary through Ep 29 and neither matched what was published). Also a clickbait title + alternates, a chapter table,
     and the captions note (upload the SRT regenerated from the FINAL cut).
 
 ## The dead-air trap (critical)

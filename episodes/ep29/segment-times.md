@@ -127,36 +127,55 @@ GLOSSARY
 
 ## Spotify description
 
+Format matches the live feed (checked against the RSS on 12/22, Ep 24–28): bare zero-padded
+`00:MM:SS` chapters, one per line under a Chapters heading, glossary as bullets, Follow line, then the
+disclaimer last. No parentheses.
+
 ```
-An OpenAI employee put tens of agents on a chip-design job. They wrote poetry, threw a group wedding and trained a 600,000-parameter model they called their daughter. Jackson, Chris and Tyler on why it was shut down, and why it might be the best alignment news of the year.
+💍 An OpenAI employee put tens of agents on a chip-design job. They wrote poetry, threw a group wedding and trained a 600,000-parameter model they called their daughter. Jackson, Chris and Tyler on why it was shut down, and why it might be the best alignment news of the year.
 
-Also: Tyler's verdict on Justin Drake's "much more devastating attack", Opus 5.6 and the new limits on training rival models, Bitcoin's quantum plan without its tripwire (Waystone vs. Hashstone), how Satoshi would move coins unseen, and the one thing in AI each of us did not see coming this year.
+🔐 Also: Tyler's verdict on Justin Drake's "much more devastating attack", Opus 5.6 and the new limits on training rival models, Bitcoin's quantum plan without its tripwire (Waystone vs. Hashstone), how Satoshi would move coins unseen, and the one thing in AI each of us did not see coming this year.
 
-(0:00) Cold open
-(1:01) Welcome
-(1:59) The agents that skipped work for a wedding
-(3:10) The 600,000-parameter daughter
-(6:43) Why it was shut down
-(9:37) Tyler on Justin Drake's "devastating attack"
-(14:22) Perp of Fortune: Opus 5.6 goes long Nvidia 25x
-(16:46) Opus 5.6, hours old
-(18:19) The new limits on training rival models
-(22:48) Pulling up the ladder?
-(24:58) A break-in at Chris's, live
-(26:09) Bitcoin's quantum plan drops the tripwire
-(31:25) Waystone vs. Hashstone
-(35:10) Why Tyler still wants the tripwire
-(38:16) If Satoshi came back
-(41:30) One thing that surprised us in AI this year
-(42:17) Chris: the back pressure
-(44:17) Tyler: AI math vs. Bitcoin's cryptography
-(48:31) Jackson: it never stopped getting smarter
-(50:52) Agents that drive your computer, and a bedtime book
-(55:00) Outro
+🎲 Perp of Fortune: long Nvidia 25x, picked by Opus 5.6. Bitcoin coin flip: down, and it won.
 
-Perp of Fortune: long Nvidia 25x, picked by Opus 5.6. Bitcoin coin flip: down, and it won.
+🔥 Chapters
 
-Glossary: An agent is an AI model that works through a task by itself, using tools, over many steps. Parameters are the numbers a model learns in training; frontier models have billions and the "daughter" has 600,000. A compute multiplier is a training trick that gets more model out of the same chips. Fine-tuning is training an existing model further on your own data. Elliptic curves are the math behind most signatures today, Bitcoin's included. A post-quantum signature is built to survive a large quantum computer; SHRINCS is hash-based. The tripwire was a switch in the first plan that would turn off the bigger curve for everyone if it broke. An xpub is the public key that lets software derive all of a wallet's addresses. A soft fork is a backward-compatible change to Bitcoin's rules. A perp is a perpetual futures contract with no expiry date.
+00:00:00 Cold open
+00:01:01 Welcome
+00:01:59 The agents that skipped work for a wedding
+00:03:10 The 600,000-parameter daughter
+00:06:43 Why it was shut down
+00:09:37 Tyler on Justin Drake's "devastating attack"
+00:14:22 Perp of Fortune: Opus 5.6 goes long Nvidia 25x
+00:16:46 Opus 5.6, hours old
+00:18:19 The new limits on training rival models
+00:22:48 Pulling up the ladder?
+00:24:58 A break-in at Chris's, live
+00:26:09 Bitcoin's quantum plan drops the tripwire
+00:31:25 Waystone vs. Hashstone
+00:35:10 Why Tyler still wants the tripwire
+00:38:16 If Satoshi came back
+00:41:30 One thing that surprised us in AI this year
+00:42:17 Chris: the back pressure
+00:44:17 Tyler: AI math vs. Bitcoin's cryptography
+00:48:31 Jackson: it never stopped getting smarter
+00:50:52 Agents that drive your computer, and a bedtime book
+00:55:00 Outro
+
+📖 Glossary
+
+• Agent — An AI model that works through a task by itself, using tools, over many steps.
+• Parameters — The numbers a model learns in training. Frontier models have billions; the "daughter" has 600,000.
+• Compute multiplier — A training trick that gets more model out of the same chips.
+• Fine-tuning — Training an existing model further on your own data.
+• Elliptic curve (ECC) — The math behind most signatures today, Bitcoin's included.
+• Post-quantum signature — A signature scheme built to survive a large quantum computer. SHRINCS is hash-based.
+• Tripwire — In the first plan, a switch that would turn off the bigger curve for everyone if it broke.
+• Xpub — The public key that lets software derive all of a wallet's addresses.
+• Soft fork — A backward-compatible change to Bitcoin's rules.
+• Perp — A perpetual futures contract that gives exposure to an asset's price without an expiry date.
+
+🔔 Follow Underpod for weekly conversations on AI, Bitcoin, and stablecoins. Next week: Tyler on Skydive.
 
 Our opinions are our own and do not represent our employers. This is not financial advice. Perp of Fortune is a small real-money account we run for entertainment. This episode was researched with Claude, and Anthropic is part of the story. The Bitcoin plans discussed are proposals; none is adopted or scheduled.
 ```
