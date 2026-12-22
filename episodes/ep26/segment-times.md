@@ -229,15 +229,15 @@ Cut from `edited_raw.mov`; spec `media/clips/ep26/clips.json`, perp arc `episode
 
 | Publishes (PT) | Clip | Title | Src (final) | URL |
 |---|---|---|---|---|
-| 2027-01-08 12 PM | `short2-google-email` (28 s) | Google Threatened to Ban My 20-Year-Old Gmail | 37:18 | https://youtu.be/Eh21vjkexYY |
-| 2027-01-08 5 PM | `short1-satoshi-auction` (13 s) | The US Government Auctions Off Satoshi's Bitcoin | 19:18 | https://youtu.be/ab1-TSOiJ3Q |
-| 2027-01-09 12 PM | `short3-hot-car` (24 s) | Why Claude Will Never Run in a Secure Enclave | 43:47 | https://youtu.be/SC_A9qs35dQ |
-| 2027-01-09 5 PM | `short12-perp-arc` (33 s) | We Bet $100 on the Encryption Panic and Made 94 Cents | 10:00 | https://youtu.be/YpKbQ9d0g-E |
-| 2027-01-10 12 PM | `short5-who-is-core` (10 s) | Who Actually Runs Bitcoin? A Bunch of Dudes in a Chat | 26:33 | https://youtu.be/ENIzfKo_0so |
-| 2027-01-10 5 PM | `short7-bet-my-heart` (16 s) | I Built an AI Tennis Betting Model, Then Ignored It | 51:27 | https://youtu.be/ky6IG80PLHY |
-| 2027-01-11 12 PM | `short11-team-burn` (15 s) | Burn Satoshi's Coins or Let Hackers Take Them? | 23:44 | https://youtu.be/CUcVBooy0TQ |
-| 2027-01-11 5 PM | `short9-claude-screwed-me` (12 s) | Hey Google AI, Tell Me Where Claude Screwed Me | 41:40 | https://youtu.be/vEFZsK8qU9I |
-| 2027-01-12 12 PM | `short6-fork-chaos` (22 s) | What If Tether and Circle Pick Different Forks? | 32:39 | https://youtu.be/fzWvX-cI-dQ |
-| 2027-01-12 5 PM | `short10-north-virginia` (20 s) | Is Everything You've Sent Online Already Saved? | 20:28 | https://youtu.be/YXctY-gxQ_A |
-| 2027-01-13 12 PM | `short4-no-lock` (23 s) | There's No Lock on the Door Anymore | 44:44 | https://youtu.be/s6qHM10LHA4 |
-| 2027-01-13 5 PM | `short8-galaxy-computer` (24 s) | You'd Need a Computer the Size of the Galaxy | 4:17 | https://youtu.be/-0Zw_bozHgk |
+| 2027-01-08 9 AM | `short2-google-email` (28 s) | Google Threatened to Ban My 20-Year-Old Gmail | 37:18 | https://youtu.be/Eh21vjkexYY |
+| 2027-01-08 2 PM | `short1-satoshi-auction` (13 s) | The US Government Auctions Off Satoshi's Bitcoin | 19:18 | https://youtu.be/ab1-TSOiJ3Q |
+| 2027-01-09 9 AM | `short3-hot-car` (24 s) | Why Claude Will Never Run in a Secure Enclave | 43:47 | https://youtu.be/SC_A9qs35dQ |
+| 2027-01-09 2 PM | `short12-perp-arc` (33 s) | We Bet $100 on the Encryption Panic and Made 94 Cents | 10:00 | https://youtu.be/YpKbQ9d0g-E |
+| 2027-01-10 9 AM | `short5-who-is-core` (10 s) | Who Actually Runs Bitcoin? A Bunch of Dudes in a Chat | 26:33 | https://youtu.be/ENIzfKo_0so |
+| 2027-01-10 2 PM | `short7-bet-my-heart` (16 s) | I Built an AI Tennis Betting Model, Then Ignored It | 51:27 | https://youtu.be/ky6IG80PLHY |
+| 2027-01-11 9 AM | `short11-team-burn` (15 s) | Burn Satoshi's Coins or Let Hackers Take Them? | 23:44 | https://youtu.be/CUcVBooy0TQ |
+| 2027-01-11 2 PM | `short9-claude-screwed-me` (12 s) | Hey Google AI, Tell Me Where Claude Screwed Me | 41:40 | https://youtu.be/vEFZsK8qU9I |
+| 2027-01-12 9 AM | `short6-fork-chaos` (22 s) | What If Tether and Circle Pick Different Forks? | 32:39 | https://youtu.be/fzWvX-cI-dQ |
+| 2027-01-12 2 PM | `short10-north-virginia` (20 s) | Is Everything You've Sent Online Already Saved? | 20:28 | https://youtu.be/YXctY-gxQ_A |
+| 2027-01-13 9 AM | `short4-no-lock` (23 s) | There's No Lock on the Door Anymore | 44:44 | https://youtu.be/s6qHM10LHA4 |
+| 2027-01-13 2 PM | `short8-galaxy-computer` (24 s) | You'd Need a Computer the Size of the Galaxy | 4:17 | https://youtu.be/-0Zw_bozHgk |
