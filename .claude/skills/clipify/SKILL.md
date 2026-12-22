@@ -143,6 +143,14 @@ the episode's own panel clips the face: point that key at another host or cut th
 the speaker's own camera (per-clip `source` in master time, Ep 23 short3). Keep every clip
 `start` on the 30 fps grid (n/30) or `--rendered` reports seam flashes. Frame-sheet every clip.
 
+**Seam flashes after the first render (Ep 26–29).** The hosts' like-sub bite had 329 video frames under
+11.0 s of audio, so every layout cut after it sat one frame earlier than `clips.json` said and each
+layout-boundary key fired a frame late. `remote_cut.py` now pads the insert (Ep 30 on). On an older
+workdir, move each key `--rendered` flags to the earlier of the two reported frames / 30. Supercut pieces
+need the same: give each piece its own `face_crops` when a layout cut falls inside it.
+`recenter_crops.py` can also misread a solo shot as a half panel (Ep 29 short15: x 487 → 640, face sliced);
+a jump of more than ~100 px on a solo key is the tell, so set x = face cx − 203 by hand.
+
 **Source rule:** cut face-crop shorts from the episode's `edited_raw.mov`
 (pre-overlay master — same timeline as the final cut) with the episode's audio
 chain as `audio_chain`, and let clipify add the logo + caption. Cutting from the

@@ -119,7 +119,7 @@ def render_insert(i, c):
     n = round(d * FPS)
     r = subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
                         "-i", c['insert'],
-                        "-vf", f"fps={FPS},scale=1280:720,format=yuv420p",
+                        "-vf", f"fps={FPS},scale=1280:720,format=yuv420p,tpad=stop_mode=clone:stop_duration=1",
                         "-frames:v", str(n),
                         "-af", f"aresample={SR},apad,atrim=end_sample={n * SPF}",
                         "-video_track_timescale", "30000",

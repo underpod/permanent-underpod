@@ -1,0 +1,71 @@
+{
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/edited_raw.mov",
+ "out_dir": "/Users/jcook/Personal/permanent-underpod/media/clips/ep29",
+ "logo": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/logo.png",
+ "audio_chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "workdir": "/Users/jcook/Personal/permanent-underpod/media/ep29/work",
+ "name": "short8-perp-arc",
+ "caption": {
+  "kicker": "PERP OF FORTUNE",
+  "title": "LONG NVIDIA 25×: DOWN $20.91"
+ },
+ "snap": 0,
+ "pad": 0.06,
+ "pieces": [
+  {
+   "start": 888.2667,
+   "end": 895.18,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "OPUS 5.6 PICKS THE TRADE"
+   },
+   "face_crops": [
+    [
+     0.0,
+     574,
+     "cut"
+    ],
+    [
+     2.1333,
+     316,
+     "cut"
+    ]
+   ]
+  },
+  {
+   "start": 902.7333,
+   "end": 912.66,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "LONG NVIDIA 25×"
+   },
+   "face_crops": [
+    [
+     0.0,
+     354,
+     "cut"
+    ]
+   ]
+  },
+  {
+   "start": 912.62,
+   "end": 924.93,
+   "caption": {
+    "kicker": "PERP OF FORTUNE",
+    "title": "LONG NVIDIA 25×: DOWN $20.91"
+   },
+   "face_crops": [
+    [
+     0.0,
+     390,
+     "cut"
+    ],
+    [
+     7.8,
+     874,
+     "cut"
+    ]
+   ]
+  }
+ ]
+}
