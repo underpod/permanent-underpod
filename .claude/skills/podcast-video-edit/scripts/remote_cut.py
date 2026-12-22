@@ -17,7 +17,7 @@ remote_plan.json extras used here:
                {"name":"st_ai","block":"AI","rel":1.5,"dur":12,"kind":"st"}],
   "pips":     [{"file":"/abs/screen.mp4","block":"B2","m0":2868.3,"m1":2872.5,
                 "anchor":2868.0,"mode":"full"},        # anchor: file t0 == anchor
-               {..., "mode":"corner", "crop":[1100,550,410,130]}],
+               {..., "mode":"corner", "crop":[1100,550,410,130], "width":430}],
   "sheet":    [{"label":"Cold open","block":"COLD1"},{"label":"X","block":"B","m":2867.0}]
 """
 import hashlib, json, os, subprocess, sys
@@ -237,7 +237,7 @@ for p in PLAN.get('pips', []):
         if z - a < 0.5:
             continue
         fstart = c['final_start'] + (a - c['m0'])
-        pips.append(dict(file=p['file'], mode=p['mode'], crop=p.get('crop'),
+        pips.append(dict(file=p['file'], mode=p['mode'], crop=p.get('crop'), width=p.get('width'),
                          t0=round(a - p['anchor'], 2),
                          start=round(fstart, 2), end=round(fstart + (z - a), 2)))
 pips.sort(key=lambda x: x['start'])
@@ -247,7 +247,7 @@ pips.sort(key=lambda x: x['start'])
 merged = []
 for p in pips:
     q = merged[-1] if merged else None
-    if (q and q['mode'] == p['mode'] and q.get('crop') == p.get('crop')
+    if (q and q['mode'] == p['mode'] and q.get('crop') == p.get('crop') and q.get('width') == p.get('width')
             and abs(p['start'] - q['end']) < 0.06
             and abs((p['t0'] - q['t0']) - (p['start'] - q['start'])) < 0.5):
         q['end'] = p['end']
@@ -271,7 +271,7 @@ for p in merged:
         segs = nx
     for s, e, t0 in segs:
         if e - s >= 1.0:
-            final_pips.append(dict(file=p['file'], mode=p['mode'], crop=p.get('crop'),
+            final_pips.append(dict(file=p['file'], mode=p['mode'], crop=p.get('crop'), width=p.get('width'),
                                    t0=round(t0, 2), start=round(s, 2), end=round(e, 2)))
 pips = final_pips
 json.dump(pips, open(os.path.join(WORK, 'pip.json'), 'w'), indent=1)

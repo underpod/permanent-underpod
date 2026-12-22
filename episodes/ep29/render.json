@@ -155,134 +155,182 @@
    "y": 0
   },
   {
-   "file": "likesub.mov",
-   "start": 119.367,
-   "end": 125.367,
-   "x": 0,
-   "y": 0
-  },
-  {
-   "file": "wipe.mov",
-   "start": 129.887,
-   "end": 130.287,
-   "x": 0,
-   "y": 0
-  },
-  {
    "file": "cards/c_wedding_16.mov",
-   "start": 257.643,
-   "end": 273.643,
+   "start": 246.643,
+   "end": 262.643,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_shutdown_14.mov",
-   "start": 422.05,
-   "end": 436.05,
+   "start": 411.05,
+   "end": 425.05,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 580.987,
-   "end": 581.387,
-   "x": 0,
-   "y": 0
-  },
-  {
-   "file": "cards/c_drake_16.mov",
-   "start": 703.08,
-   "end": 719.08,
-   "x": 0,
-   "y": 0,
-   "hide_logo": true
-  },
-  {
-   "file": "wipe.mov",
-   "start": 870.287,
-   "end": 870.687,
-   "x": 0,
-   "y": 0
-  },
-  {
-   "file": "wipe.mov",
-   "start": 1011.52,
-   "end": 1011.92,
+   "start": 566.153,
+   "end": 566.553,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 1561.467,
-   "end": 1567.467,
+   "start": 566.633,
+   "end": 572.633,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 1579.82,
-   "end": 1580.22,
+   "start": 577.153,
+   "end": 577.553,
    "x": 0,
    "y": 0
   },
   {
-   "file": "cards/c_first_16.mov",
-   "start": 1647.377,
-   "end": 1663.377,
+   "file": "cards/c_drake_16.mov",
+   "start": 695.08,
+   "end": 711.08,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
-   "file": "cards/c_triple_14.mov",
-   "start": 1732.483,
-   "end": 1746.483,
+   "file": "wipe.mov",
+   "start": 862.287,
+   "end": 862.687,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "blank.mov",
+   "start": 921.41,
+   "end": 929.6,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1005.487,
+   "end": 1005.887,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 1550.767,
+   "end": 1556.767,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1569.12,
+   "end": 1569.52,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_first_16.mov",
+   "start": 1636.677,
+   "end": 1652.677,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_tripwire_17.mov",
+   "start": 1662.177,
+   "end": 1679.177,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_triple_24.mov",
+   "start": 1710.783,
+   "end": 1734.783,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_bc1z_22.mov",
+   "start": 1762.463,
+   "end": 1784.463,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_camps_20.mov",
+   "start": 1857.463,
+   "end": 1877.463,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "cards/c_plans_16.mov",
-   "start": 1969.833,
-   "end": 1985.833,
+   "start": 1959.133,
+   "end": 1975.133,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_xpub_24.mov",
+   "start": 2070.943,
+   "end": 2094.943,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "cards/c_rank_20.mov",
+   "start": 2195.9,
+   "end": 2215.9,
    "x": 0,
    "y": 0,
    "hide_logo": true
   },
   {
    "file": "wipe.mov",
-   "start": 2500.853,
-   "end": 2501.253,
+   "start": 2490.153,
+   "end": 2490.553,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3319.287,
-   "end": 3319.687,
+   "start": 3299.353,
+   "end": 3299.753,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3402.287,
-   "end": 3402.687,
+   "start": 3382.353,
+   "end": 3382.753,
    "x": 0,
    "y": 0
   },
   {
    "file": "likesub.mov",
-   "start": 3402.767,
-   "end": 3408.767,
+   "start": 3382.833,
+   "end": 3388.833,
    "x": 0,
    "y": 0
   },
   {
    "file": "wipe.mov",
-   "start": 3424.287,
-   "end": 3424.687,
+   "start": 3404.353,
+   "end": 3404.753,
    "x": 0,
    "y": 0
   }

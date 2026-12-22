@@ -118,11 +118,19 @@ center(d, 562, ec.get("cta", "LIKE + SUBSCRIBE"), font(BLACK_F, 38), ACC)
 img.convert("RGB").save(os.path.join(WORK, "png_end.png"))
 card_video(os.path.join(WORK, "png_end.png"), ec.get("dur", 7), "card_end.mov")
 
-def boxed(name, kicker, title, fk_s, ft_s, h, prefix, accent_bar):
+LT_MAX_W, LT_MIN_FONT = 1160, 28
+
+def boxed(name, kicker, title, fk_s, ft_s, h, prefix, accent_bar, max_w=None):
     fk, ft = font(BOLD_F, fk_s), font(BLACK_F, ft_s)
     tmp = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
-    w = max(tmp.textbbox((0, 0), kicker, font=fk)[2],
-            tmp.textbbox((0, 0), title, font=ft)[2]) + 52 + (18 if accent_bar else 0)
+    width = lambda: max(tmp.textbbox((0, 0), kicker, font=fk)[2],
+                        tmp.textbbox((0, 0), title, font=ft)[2]) + 52 + (18 if accent_bar else 0)
+    while max_w and width() > max_w and ft.size > LT_MIN_FONT:
+        ft = font(BLACK_F, ft.size - 1)
+    w = width()
+    if max_w and w > max_w:
+        sys.exit(f"lower third '{name}' is {w}px wide at the {LT_MIN_FONT}px floor; it sits at x=60, so "
+                 f"anything past {max_w}px runs off the right edge — shorten the copy")
     img = Image.new("RGBA", (w, h), (0, 0, 0, 0))
     d = ImageDraw.Draw(img)
     d.rounded_rectangle([(0, 0), (w - 1, h - 1)], radius=14, fill=(12, 12, 16, 202))
@@ -136,7 +144,7 @@ def boxed(name, kicker, title, fk_s, ft_s, h, prefix, accent_bar):
     img.save(os.path.join(WORK, f"{prefix}_{name}.png"))
 
 for lt in BRAND.get("lower_thirds", []):
-    boxed(lt["name"], lt["kicker"], lt["title"], 24, 38, 118, "lt", True)
+    boxed(lt["name"], lt["kicker"], lt["title"], 24, 38, 118, "lt", True, LT_MAX_W)
 STAT_MAX_W = 1000
 
 for st in BRAND.get("stats", []):

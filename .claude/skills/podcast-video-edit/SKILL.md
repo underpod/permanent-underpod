@@ -278,8 +278,9 @@ the user noticed. Enumerate the transition block list ONCE and write both arrays
 ### HOUSE RULE — three LIKE + SUBSCRIBE pop-ups
 
 - Every full episode, couch/remote/gallery, needs the existing animated pop-up and
-  matching sound three times: approximately **2:00 of FINAL time**, approximately the
-  halfway point of FINAL time, then approximately the final few minutes before the end
+  matching sound three times: at the **first segment boundary, 5–10 min of FINAL time**
+  (Jackson, Ep 29: 2:00 is too early; the hosts' bite goes there too, between the first
+  and second topics), approximately the halfway point of FINAL time, then approximately the final few minutes before the end
   card. Move each to the nearest natural pause, light reaction, or segment lull. Never
   cover punchlines, key explanations, or emotional beats. Require a clear 6s window
   with no cards, wipes, lower-thirds, PiP entrances, or important on-screen content.
@@ -335,6 +336,11 @@ have absorbed it anyway.
   end-card mark, 170 px corner bug at ~0.8 alpha).
 - Lower thirds: dark rounded box, accent side-bar, yellow kicker line + white title,
   auto-width from `textbbox`. Show each for ~6 s at segment starts.
+  **Nothing may run off the right edge** (Jackson, Ep 29: two titles shipped 1237 and
+  1310 px wide in a 1280 frame, and he has seen it on earlier episodes). The box sits at
+  x=60, so `graphics.py` shrinks the title to fit 1160 px and exits if it still overflows
+  at 28 px. Keep titles under ~40 characters, and check the widest overlay frame in the
+  finished mp4, not just the PNG.
 - Stat callouts (top-right) for "numbers" moments (confessions, prices) ~10–12 s.
 - Cards: grab a frame (`-ss T -frames:v 1`), GaussianBlur(22) + 55% black blend.
 
@@ -670,6 +676,9 @@ What's different from the one-camera flow (all learned the hard way on Ep 5):
   reorder. Author it as one `corner` window per block covering the whole tail —
   `remote_cut.py` merges contiguous windows and punches the by-design ~6.6 s holes
   where a lower third is up (it hides the PiP ±0.3 s around any overlay).
+  **Crop the corner window to EVERY live card on the dashboard** (Ep 29 cropped to the
+  perp card and the Bitcoin coin flip never showed; Jackson caught it). Two cards side by
+  side: a wide crop with `"width": 600` (default 430) keeps both legible as a strip.
   **`mode: side`** (Ep 15) is for a TALL share — a phone/vertical clip inside a 1080p
   screen recording — that a 430 px corner window renders illegible: hosts shrink to
   800×450 under the logo over a blurred/dimmed copy of themselves, the `crop` scales to

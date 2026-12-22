@@ -48,6 +48,9 @@ for name, (m, d) in CARDS.items():
         subprocess.run([sys.executable, f'{HERE}/cards.py', name, str(d)], check=True)
     anim.append({'file': f, 'start': round(s, 3), 'end': round(s + d, 3), 'x': 0, 'y': 0, 'hide_logo': True})
     print(f"card {name} final={int(s//60)}:{s%60:04.1f}")
+for p in json.load(open('pip.json')):
+    if p['mode'] == 'full':
+        anim.append({'file': 'blank.mov', 'start': p['start'] - 0.1, 'end': p['end'] + 0.1, 'x': 0, 'y': 0, 'hide_logo': True})
 anim.sort(key=lambda a: a['start'])
 R['sfx'] = sfx; R['anim'] = anim
 json.dump(R, open(f'{HERE}/render.json', 'w'), indent=1)

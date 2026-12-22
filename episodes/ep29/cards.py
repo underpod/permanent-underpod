@@ -147,18 +147,90 @@ def c_first():
     c.save("c_first")
 
 
+def c_tripwire():
+    c = Card("THE FIRST PLAN'S TRIPWIRE", "WHAT IT WOULD HAVE DONE")
+    c.box("P-521  ·  everyday spending", (40, 40, 48, 255), ACC, h=38, size=17)
+    c.arrow("if P-521 ever breaks", 40)
+    c.box("P-521 SWITCHED OFF, FOR EVERYONE", (90, 30, 34, 255), RED, h=38, size=17)
+    c.arrow("", 34)
+    c.box("SHRINCS  ·  the only way left to spend", (40, 40, 48, 255), GREEN, h=38, size=17)
+    c.y += 14
+    c.text("The objection: you agree to it up front. There is no opting out.", 17, DIM)
+    c.save("c_tripwire")
+
+
+def bag(c, label, rows):
+    c.d.text((c.x, c.y), label, font=font(BOLD_F, 18), fill=ACC)
+    c.y += 28
+    for i, (s, col) in enumerate(rows):
+        c.box(s, (40, 40, 48, 255), col, h=34, size=16)
+        if i < len(rows) - 1:
+            c.d.text((c.x + (PW - 60) / 2 - 7, c.y + 1), "+", font=font(BLACK_F, 18), fill=DIM)
+            c.y += 24
+    c.y += 14
+
+
 def c_triple():
-    c = Card("THE TRIPLE BAG", "THREE SIGNATURES, ALL MUST SIGN")
-    for i, (s, col) in enumerate([("SHRINCS  ·  pure hashing", GREEN), ("P-521  ·  a bigger curve", ACC),
-                                  ("secp256k1  ·  today's signature", GREY)]):
-        c.box(s, (40, 40, 48, 255), col, h=38, size=17)
-        c.y += 10
-        if i < 2:
-            c.d.text((c.x + (PW - 60) / 2 - 7, c.y - 4), "+", font=font(BLACK_F, 20), fill=DIM)
-            c.y += 26
-    c.y += 4
+    c = Card("EVERY KEY MUST SIGN", "DOUBLE BAG, TRIPLE BAG")
+    bag(c, "DOUBLE BAG", [("P-521  ·  a bigger curve", ACC), ("secp256k1  ·  today's signature", GREY)])
+    bag(c, "TRIPLE BAG", [("SHRINCS  ·  pure hashing", GREEN), ("P-521  ·  a bigger curve", ACC),
+                          ("secp256k1  ·  today's signature", GREY)])
     c.text("Three different security assumptions. Break one and the coin still holds.", 17, DIM)
     c.save("c_triple")
+
+
+def threat(c, q, a, col):
+    c.d.text((c.x, c.y), q, font=font(BOLD_F, 18), fill=WHITE)
+    c.y += 26
+    c.box(a, (40, 40, 48, 255), col, h=34, size=16)
+    c.y += 14
+
+
+def c_bc1z():
+    c = Card("TYLER'S CASE FOR THE FIRST PLAN", "ONE ADDRESS, TWO THREATS")
+    threat(c, "A quantum computer shows up", "SHRINCS still holds", GREEN)
+    threat(c, "New math breaks P-521", "Tripwire fires. SHRINCS still spends", GREEN)
+    threat(c, "Neither happens", "P-521: the cheap everyday path", ACC)
+    c.text("His point: you see bc1z and know it's covered. No new software.", 17, DIM)
+    c.save("c_bc1z")
+
+
+def c_camps():
+    c = Card("THE REAL ARGUMENT", "WHO DECIDES HOW A WALLET WORKS?")
+    c.box("PROTOCOL DEVS", (70, 56, 20, 255), ACC, h=36, size=17)
+    c.y += 8
+    c.bullet("One robust design, built into Bitcoin itself")
+    c.bullet("Safe by default for the person holding the coins")
+    c.box("WALLET DEVS", (40, 40, 48, 255), WHITE, h=36, size=17)
+    c.y += 8
+    c.bullet("\"Put the opcodes in the bag\"")
+    c.bullet("Give us the tools. We pick the security model")
+    c.save("c_camps")
+
+
+def c_xpub():
+    c = Card("TYLER'S WORRY", "IF TODAY'S SIGNATURE STANDS ALONE")
+    c.box("HARDWARE WALLET", (40, 40, 48, 255), WHITE, h=38, size=17)
+    c.arrow("exports the xpub", 38)
+    c.box("WALLET APP ON A LAPTOP", (40, 40, 48, 255), WHITE, h=38, size=17)
+    c.arrow("the xpub leaks", 38)
+    c.box("EVERY PUBLIC KEY BEHIND YOUR ADDRESSES", (90, 30, 34, 255), RED, h=38, size=15)
+    c.y += 14
+    c.text("If the 256-bit curve ever falls, that is enough to take the coins. A public key becomes a secret.", 17, DIM)
+    c.save("c_xpub")
+
+
+def c_rank():
+    c = Card("TYLER'S RANKING", "WHAT HE WOULD PICK")
+    for n, name, note, col in [("1", "THE FIRST PLAN", "Tripwire and triple bag. Off the table now", ACC),
+                               ("2", "WAYSTONE", "Today's signature only as an add-on", WHITE),
+                               ("3", "HASHSTONE", "Today's signature can stand alone", GREY)]:
+        c.d.text((c.x, c.y - 4), n, font=font(BLACK_F, 38), fill=col)
+        c.d.text((c.x + 44, c.y), name, font=font(BOLD_F, 20), fill=col)
+        c.d.text((c.x + 44, c.y + 26), note, font=font(REG_F, 16), fill=GREY)
+        c.y += 64
+    c.text("Both live plans are proposals. Nothing is adopted or scheduled.", 17, DIM)
+    c.save("c_rank")
 
 
 def c_plans():
@@ -175,7 +247,7 @@ def c_plans():
     c.save("c_plans")
 
 
-ALL = [c_wedding, c_shutdown, c_drake, c_first, c_triple, c_plans]
+ALL = [c_wedding, c_shutdown, c_drake, c_first, c_tripwire, c_triple, c_bc1z, c_camps, c_plans, c_xpub, c_rank]
 
 if __name__ == "__main__":
     if len(sys.argv) == 1:

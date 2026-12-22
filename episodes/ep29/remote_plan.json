@@ -89,21 +89,36 @@
    "mute": []
   },
   {
-   "id": "BITE1",
-   "insert": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/ins/bite_short.mov",
-   "attr": "Jackson, Chris, Tyler"
-  },
-  {
    "id": "W1",
    "m0": 59.4,
    "m1": 279.37,
    "hard_m0": true,
    "hard_m1": true,
-   "mute": []
+   "mute": [
+    [
+     "chris",
+     450.72,
+     451.1
+    ]
+   ]
   },
   {
    "id": "W1~1",
    "m0": 280.95,
+   "m1": 451.02,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": [
+    [
+     "chris",
+     450.72,
+     451.1
+    ]
+   ]
+  },
+  {
+   "id": "W1b",
+   "m0": 454.82,
    "m1": 504.3,
    "hard_m0": true,
    "hard_m1": true,
@@ -118,8 +133,21 @@
    "mute": []
   },
   {
+   "id": "BITE1",
+   "insert": "/Users/jcook/Personal/permanent-underpod/media/ep29/work/ins/bite_short.mov",
+   "attr": "Jackson, Chris, Tyler"
+  },
+  {
    "id": "X",
    "m0": 593.38,
+   "m1": 600.45,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
+  },
+  {
+   "id": "Xb",
+   "m0": 604.6,
    "m1": 670.88,
    "hard_m0": true,
    "hard_m1": true,
@@ -132,7 +160,7 @@
    ]
   },
   {
-   "id": "X~1",
+   "id": "Xb~1",
    "m0": 672.34,
    "m1": 713.56,
    "hard_m0": true,
@@ -146,7 +174,7 @@
    ]
   },
   {
-   "id": "X~2",
+   "id": "Xb~2",
    "m0": 714.82,
    "m1": 736.8,
    "hard_m0": true,
@@ -160,7 +188,7 @@
    ]
   },
   {
-   "id": "X~3",
+   "id": "Xb~3",
    "m0": 738.59,
    "m1": 846.18,
    "hard_m0": true,
@@ -214,22 +242,22 @@
   {
    "id": "PERP",
    "m0": 946.6,
-   "m1": 1089.2,
+   "m1": 1091.15,
    "hard_m0": true,
    "hard_m1": true,
    "mute": []
   },
   {
    "id": "OPUS",
-   "m0": 1089.2,
-   "m1": 1204.48,
+   "m0": 1091.15,
+   "m1": 1201.75,
    "hard_m0": true,
    "hard_m1": true,
    "mute": []
   },
   {
-   "id": "OPUS~1",
-   "m0": 1205.59,
+   "id": "OPUSb",
+   "m0": 1205.6,
    "m1": 1259.9,
    "hard_m0": true,
    "hard_m1": true,
@@ -444,7 +472,7 @@
   {
    "id": "Y3~4",
    "m0": 3148.97,
-   "m1": 3394.6,
+   "m1": 3237.3,
    "hard_m0": true,
    "hard_m1": true,
    "mute": [
@@ -454,6 +482,14 @@
      3097.5
     ]
    ]
+  },
+  {
+   "id": "Y3b",
+   "m0": 3249.7,
+   "m1": 3394.6,
+   "hard_m0": true,
+   "hard_m1": true,
+   "mute": []
   },
   {
    "id": "Y4",
@@ -569,6 +605,15 @@
    ]
   },
   {
+   "m0": 3303.0,
+   "m1": 3319.9,
+   "type": "duo",
+   "people": [
+    "jackson",
+    "chris"
+   ]
+  },
+  {
    "m0": 0.9,
    "m1": 27.0,
    "type": "trio"
@@ -674,43 +719,46 @@
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "PERP",
    "m0": 1015.0,
-   "m1": 1089.2,
+   "m1": 1091.15,
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "OPUS",
-   "m0": 1089.2,
-   "m1": 1204.48,
+   "m0": 1091.15,
+   "m1": 1201.75,
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
-   "block": "OPUS~1",
-   "m0": 1205.59,
+   "block": "OPUSb",
+   "m0": 1205.6,
    "m1": 1259.9,
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -720,11 +768,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -734,11 +783,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -748,11 +798,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -762,11 +813,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -776,11 +828,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -790,11 +843,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -804,11 +858,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -818,11 +873,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -832,11 +888,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -846,11 +903,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -860,11 +918,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -874,11 +933,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -888,11 +948,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -902,11 +963,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -916,11 +978,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -930,11 +993,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -944,11 +1008,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -958,11 +1023,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -972,11 +1038,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -986,25 +1053,42 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
    "block": "Y3~4",
    "m0": 3148.97,
+   "m1": 3237.3,
+   "anchor": 1006.065,
+   "mode": "corner",
+   "crop": [
+    916,
+    200,
+    503,
+    150
+   ],
+   "width": 600
+  },
+  {
+   "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
+   "block": "Y3b",
+   "m0": 3249.7,
    "m1": 3394.6,
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -1014,11 +1098,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   },
   {
    "file": "/Users/jcook/Personal/permanent-underpod/media/ep29/raw/Untitled_recording-chris-screen-00h_16m_46s_425ms-StreamYard.mp4",
@@ -1028,11 +1113,12 @@
    "anchor": 1006.065,
    "mode": "corner",
    "crop": [
-    452,
-    215,
-    966,
+    916,
+    200,
+    503,
     150
-   ]
+   ],
+   "width": 600
   }
  ],
  "overlays": [
@@ -1087,8 +1173,8 @@
   },
   {
    "name": "lt_drake",
-   "block": "X",
-   "m": 600.0,
+   "block": "Xb",
+   "m": 605.2,
    "dur": 6,
    "kind": "lt"
   },
@@ -1108,7 +1194,7 @@
   },
   {
    "name": "lt_restrict",
-   "block": "OPUS~1",
+   "block": "OPUSb",
    "m": 1207.0,
    "dur": 6,
    "kind": "lt"
@@ -1192,7 +1278,7 @@
   },
   {
    "name": "lt_jacksony",
-   "block": "Y3~4",
+   "block": "Y3b",
    "m": 3251.0,
    "dur": 6,
    "kind": "lt"
@@ -1220,7 +1306,7 @@
   },
   {
    "name": "st_burger",
-   "block": "X",
+   "block": "Xb",
    "m": 655.0,
    "dur": 6,
    "kind": "st2"
@@ -1261,10 +1347,6 @@
    "block": "INTRO"
   },
   {
-   "label": "Like and subscribe",
-   "block": "BITE1"
-  },
-  {
    "label": "The agents that skipped work for a wedding",
    "block": "W1"
   },
@@ -1277,6 +1359,10 @@
    "label": "Why it was shut down",
    "block": "W1~1",
    "m": 348.0
+  },
+  {
+   "label": "Like and subscribe",
+   "block": "BITE1"
   },
   {
    "label": "Tyler on Justin Drake's \"devastating attack\"",
@@ -1339,8 +1425,8 @@
   },
   {
    "label": "Jackson: it never stopped getting smarter",
-   "block": "Y3~4",
-   "m": 3244.0
+   "block": "Y3b",
+   "m": 3249.8
   },
   {
    "label": "Agents that drive your computer, and a bedtime book",

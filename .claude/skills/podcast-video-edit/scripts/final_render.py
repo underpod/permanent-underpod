@@ -253,7 +253,7 @@ for k, (i, j, p) in enumerate(zip(pip_idx, side_idx, pips)):
         pos = "x=0:y=0"
     else:
         cw, ch, cx0, cy0 = p.get("crop") or [1100, 550, 410, 130]
-        proc = f"crop={cw}:{ch}:{cx0}:{cy0},scale=430:-2"
+        proc = f"crop={cw}:{ch}:{cx0}:{cy0},scale={p.get('width') or 430}:-2"
         pos = "x=W-w-30:y=24"
     f.append(f"[{i}:v]{shift},{proc},format=yuv420p[pp{k}]")
     f.append(f"{cur}[pp{k}]overlay={pos}:eof_action=pass:{win}[vp{k}]")
