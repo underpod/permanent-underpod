@@ -166,6 +166,10 @@ Selection and length rules, from `analytics/report.html` (refresh with the
   a character or a quotable one-liner (lottery ticket 1,273 views, Halo 3 roast
   986, skipped-his-party 674, dog food 469); every abstract-concept short flopped
   (4–24 views). Clip the human moments first, concepts last.
+- **At most 10 shorts per episode, two a day at 12 PM + 5 PM PT** (Jackson, 2026-12-22). At 13–17 an
+  episode and one a day the queue ran nine weeks out. New batches go on the end of the queue in those slots;
+  news-pegged ones still jump the line. To re-pack: list every scheduled short from the
+  sheets' URLs with `videos.list`, sort by `publishAt`, `videos.update part=status` into the new slots.
 - **Default a short to 10–20 s, one punchline.** Sub-15 s shorts loop (>100% avg
   viewed — Dimon 145%, Bitcoin Bankruptcy 130%), which feeds the Shorts algorithm;
   25–60 s cuts hold only 30–48%. Go 25 s+ only when the bit genuinely needs setup.

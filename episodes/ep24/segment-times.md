@@ -224,9 +224,9 @@ Uploaded 2026-11-20 (track `standard`). Built from the first render's verified t
 | Thu Dec 17 | short10-hospital | 47:07 | Why Chris Isn't Buying GTA 6 | https://youtu.be/72LA3OtKu2g |
 | Fri Dec 18 | short3-nsa | 7:17 | The NSA Couldn't Spy on You for an Hour | https://youtu.be/clVK2iRVb1A |
 | Sat Dec 19 | short6-abliterated | 25:34 | Abliterated Is a Real Word | https://youtu.be/-BXNxi2e9Z0 |
-| Sun Jan 3 | short1-new-router | 3:28 | 50 Years Without a Ground Stop, Then a New Router | https://youtu.be/G3m896MBY0c |
-| Mon Jan 4 | short9-10000-claudes | 48:10 | 10,000 AIs Trying to Please a GTA Girlfriend | https://youtu.be/weVaWZ7lw70 |
-| Tue Jan 5 | short11-curry-math | 51:02 | Food Quality Is Deliciousness Divided by Price | https://youtu.be/78HEStPm0_Y |
+| Thu Dec 31 12 PM | short1-new-router | 3:28 | 50 Years Without a Ground Stop, Then a New Router | https://youtu.be/G3m896MBY0c |
+| Thu Dec 31 5 PM | short9-10000-claudes | 48:10 | 10,000 AIs Trying to Please a GTA Girlfriend | https://youtu.be/weVaWZ7lw70 |
+| Fri Jan 1 12 PM | short11-curry-math | 51:02 | Food Quality Is Deliciousness Divided by Price | https://youtu.be/78HEStPm0_Y |
 
 ### Posting copy
 

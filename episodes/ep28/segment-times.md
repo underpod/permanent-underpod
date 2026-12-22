@@ -60,6 +60,7 @@ Reordered 2026-12-19 (Jackson: run the ones that hit harder now): the Christmas 
 eight news-pegged shorts (Astra 6.3, the ID bill, the curve preprint, Ledger) run Dec 20–27, and the six evergreen ones
 close the queue Feb 13–18. Every Ep 24–27 short from Dec 20 on moved back 8 days (their sheets are updated).
 Moved again 2026-12-22: every short from Dec 28 on went back 6 more days to seat Ep 29's news-pegged shorts.
+Re-packed 2026-12-22 (Jackson): the whole queue runs two a day, 12 PM + 5 PM PT, from Dec 23. The table shows the live slots.
 Left out pending Jackson's say: Chris's "I wouldn't be using Ledger" (41:45–42:04).
 Uploaded scheduled-private 2026-12-19. Pin comments: `media/clips/ep28/pin-comments.json` (LaunchAgent posts, pinning is manual).
 
@@ -69,17 +70,17 @@ Uploaded scheduled-private 2026-12-19. Pin comments: `media/clips/ep28/pin-comme
 | 2026-12-20 | `short2-pin-from-video` (21 s) | AI Can Read Your PIN From a Video of You Typing | 2:51 | https://youtu.be/FINvX3cZmvg |
 | 2026-12-21 | `short5-yolo-mode` (20 s) | The New AI Does Whatever You Say If You Keep Asking | 6:19 | https://youtu.be/KcIsM7KaZIs |
 | 2026-12-22 | `short12-sudafed` (17 s) | A Bill Would Treat AI Downloads Like Sudafed | 33:48 | https://youtu.be/My2etDYatvw |
-| 2026-12-23 | `short1-tinfoil` (9 s) | AI Can Read Your PIN, So He Wears Tinfoil | 44:23 | https://youtu.be/FVIZiVq2nf4 |
-| 2026-12-24 | `short14-not-telling` (14 s) | Where Do You Keep Your Bitcoin? "Not Telling You" | 42:04 | https://youtu.be/7Skquj3pjOc |
-| 2026-12-25 | `short3-lip-reading` (18 s) | AI Can Lip-Read Those Couples Fighting at Games | 2:25 | https://youtu.be/a11D4pxP-P8 |
-| 2026-12-26 | `short10-hot-take` (19 s) | That's Not a Hot Take, It's Room Temperature | 32:31 | https://youtu.be/P-kvdhO5bnQ |
-| 2026-12-27 | `short13-two-drones` (13 s) | You Can't Copy-Paste a Drone. You Can Copy an AI | 35:15 | https://youtu.be/ki_dcFmtsjo |
-| 2027-02-13 | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | https://youtu.be/vUIcdz2U32s |
-| 2027-02-14 | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | https://youtu.be/khr9bm327L0 |
-| 2027-02-15 | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | https://youtu.be/GS-kDcvUKLE |
-| 2027-02-16 | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | https://youtu.be/2FctQQw7T4s |
-| 2027-02-17 | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | https://youtu.be/CMeRH63GhBw |
-| 2027-02-18 | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | https://youtu.be/3YWQEK9Xr68 |
+| 2026-12-23 12 PM | `short1-tinfoil` (9 s) | AI Can Read Your PIN, So He Wears Tinfoil | 44:23 | https://youtu.be/FVIZiVq2nf4 |
+| 2026-12-24 12 PM | `short14-not-telling` (14 s) | Where Do You Keep Your Bitcoin? "Not Telling You" | 42:04 | https://youtu.be/7Skquj3pjOc |
+| 2026-12-25 12 PM | `short3-lip-reading` (18 s) | AI Can Lip-Read Those Couples Fighting at Games | 2:25 | https://youtu.be/a11D4pxP-P8 |
+| 2026-12-26 12 PM | `short10-hot-take` (19 s) | That's Not a Hot Take, It's Room Temperature | 32:31 | https://youtu.be/P-kvdhO5bnQ |
+| 2026-12-27 12 PM | `short13-two-drones` (13 s) | You Can't Copy-Paste a Drone. You Can Copy an AI | 35:15 | https://youtu.be/ki_dcFmtsjo |
+| 2027-01-20 5 PM | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | https://youtu.be/vUIcdz2U32s |
+| 2027-01-21 12 PM | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | https://youtu.be/khr9bm327L0 |
+| 2027-01-21 5 PM | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | https://youtu.be/GS-kDcvUKLE |
+| 2027-01-22 12 PM | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | https://youtu.be/2FctQQw7T4s |
+| 2027-01-22 5 PM | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | https://youtu.be/CMeRH63GhBw |
+| 2027-01-23 12 PM | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | https://youtu.be/3YWQEK9Xr68 |
 
 ## Title drafts
 

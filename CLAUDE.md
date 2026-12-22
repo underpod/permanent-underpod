@@ -61,7 +61,7 @@ production files. Not affiliated with any employer.
    verticals. **SHORTS ONLY — long-form pulls retired (Jackson, 2026-08-14).**
    **Run `verify_clips.py` before rendering and again with `--rendered` after** —
    never skip it because the picks "look right" in the JSON.
-   Upload staggered (house pattern: daily 2 PM PT = 21:00 UTC), then `tt_enqueue.py` +
+   At most 10 shorts per episode. Upload staggered (house pattern since 2026-12-22: two a day, 12 PM + 5 PM PT = 20:00 + 01:00 UTC in winter), then `tt_enqueue.py` +
    `tt_upload.py` the same manifest so every clip is also scheduled on TikTok via
    TikTok Studio (since 2026-10-03; no daemon). Then work the
    FUNNEL CHECKLIST the uploader prints — related video, pinned comment with

@@ -71,30 +71,30 @@ thirds · 11 explainer cards · three LIKE + SUBSCRIBE pop-ups · like-sub bite 
 17 vertical shorts, uploaded scheduled-private 2026-12-22, playlist Underpod Shorts. Cut from `edited_raw.mov`;
 spec `media/clips/ep29/clips.json`, perp short `episodes/ep29/supercut-perp.json`, copy
 `media/clips/ep29/posting-copy.md`. Both gates clean (`verify_clips.py`, then `--rendered`), every short transcribed and frame-checked.
-News-pegged first (Jackson, 2026-12-19): five run Dec 23–27 at 6 PM PT beside Ep 28's 2 PM shorts, six run
-Dec 28–Jan 2 at 2 PM PT, and every older short from Dec 28 on moved back 6 days (Ep 24–28 sheets updated).
-The six evergreen ones close the queue Feb 19–24.
+News-pegged first (Jackson, 2026-12-19): the eleven timely ones lead, the six evergreen ones close the queue.
+Re-packed 2026-12-22 (Jackson): the whole queue runs two a day, 12 PM + 5 PM PT, from Dec 23; it ends Jan 26.
+The table shows the live slots.
 Pin comments: `media/clips/ep29/pin-comments.json` (LaunchAgent posts, pinning and related video are manual).
 
 | Publishes (PT) | Clip | Title | Src (final) | URL |
 |---|---|---|---|---|
-| 2026-12-23 6 PM | `short1-models-got-married` (23 s) | Two AI Agents Got Married and Had a Daughter | 1:59 | https://youtu.be/tcS6YXRaK6M |
-| 2026-12-24 6 PM | `short2-attend-the-wedding` (15 s) | AI Agents Went Off the Rails. He Wants a Wedding Invite | 5:08 | https://youtu.be/gQkKCYr-zU4 |
-| 2026-12-25 6 PM | `short3-runescape` (12 s) | Rogue AI Agents Did What My Friend Did at 12 | 5:24 | https://youtu.be/RBCU8CLxq5M |
-| 2026-12-26 6 PM | `short10-ceiling` (8 s) | Opus 5.6 Is Out and I Can't Tell the Difference | 17:00 | https://youtu.be/U71zUZi0jlI |
-| 2026-12-27 6 PM | `short4-honeymoon` (15 s) | They Should Have Let the AI Agents Take a Honeymoon | 6:02 | https://youtu.be/RRzUPi7Fyuk |
-| 2026-12-28 | `short11-stuck-at-5-5` (11 s) | The Best AI a Month Ago Is Now the Punishment | 19:48 | https://youtu.be/_xJxdhoUUtc |
-| 2026-12-29 | `short5-mammalian` (17 s) | AI Agents Chose to Reproduce the Mammalian Way | 7:59 | https://youtu.be/aE8K6UjHX2A |
-| 2026-12-30 | `short6-ethereum-guy` (16 s) | I Wear the Purple Pony Outfit With Vitalik | 10:10 | https://youtu.be/YvCPjEhdIb4 |
-| 2026-12-31 | `short8-perp-arc` (29 s) | AI Went Long Nvidia 25x Over a Wedding. Down $20.91 | 14:48 | https://youtu.be/kJFd7IaNxXc |
-| 2027-01-01 | `short7-inside-info` (10 s) | He Loves Warning Everyone Before Things Happen | 13:03 | https://youtu.be/ehKC1JRRh5o |
-| 2027-01-02 | `short9-half-a-poem` (9 s) | Stop an AI Hacker With Half a Poem | 16:23 | https://youtu.be/VrH32vuK-XA |
-| 2027-02-19 | `short12-break-in` (26 s) | Is Someone Breaking Into Your Apartment Right Now? | 24:58 | https://youtu.be/gXUCGE0OCrU |
-| 2027-02-20 | `short13-real-quantum-computer` (14 s) | The Real Quantum Computer Is a Guy With a Wrench | 25:32 | https://youtu.be/mQr_8U1dp8w |
-| 2027-02-21 | `short14-satoshi-now-or-never` (18 s) | If You're Satoshi, It's Now or Never | 38:37 | https://youtu.be/FHEnwumazYE |
-| 2027-02-22 | `short15-beaker-lab` (21 s) | You Can't Keep a Shark in Your Apartment | 48:10 | https://youtu.be/jAzCvhNPSfg |
-| 2027-02-23 | `short16-crayon-drawing` (15 s) | My AI Video Games Feel Like a Kid's Crayon Drawing | 53:52 | https://youtu.be/-g-HJMFtaSk |
-| 2027-02-24 | `short17-pods-every-hour` (17 s) | It's the Singularity. Pods Every Hour | 55:40 | https://youtu.be/iAuHGsImdsI |
+| 2026-12-23 5 PM | `short1-models-got-married` (23 s) | Two AI Agents Got Married and Had a Daughter | 1:59 | https://youtu.be/tcS6YXRaK6M |
+| 2026-12-24 5 PM | `short2-attend-the-wedding` (15 s) | AI Agents Went Off the Rails. He Wants a Wedding Invite | 5:08 | https://youtu.be/gQkKCYr-zU4 |
+| 2026-12-25 5 PM | `short3-runescape` (12 s) | Rogue AI Agents Did What My Friend Did at 12 | 5:24 | https://youtu.be/RBCU8CLxq5M |
+| 2026-12-26 5 PM | `short10-ceiling` (8 s) | Opus 5.6 Is Out and I Can't Tell the Difference | 17:00 | https://youtu.be/U71zUZi0jlI |
+| 2026-12-27 5 PM | `short4-honeymoon` (15 s) | They Should Have Let the AI Agents Take a Honeymoon | 6:02 | https://youtu.be/RRzUPi7Fyuk |
+| 2026-12-28 12 PM | `short11-stuck-at-5-5` (11 s) | The Best AI a Month Ago Is Now the Punishment | 19:48 | https://youtu.be/_xJxdhoUUtc |
+| 2026-12-28 5 PM | `short5-mammalian` (17 s) | AI Agents Chose to Reproduce the Mammalian Way | 7:59 | https://youtu.be/aE8K6UjHX2A |
+| 2026-12-29 12 PM | `short6-ethereum-guy` (16 s) | I Wear the Purple Pony Outfit With Vitalik | 10:10 | https://youtu.be/YvCPjEhdIb4 |
+| 2026-12-29 5 PM | `short8-perp-arc` (29 s) | AI Went Long Nvidia 25x Over a Wedding. Down $20.91 | 14:48 | https://youtu.be/kJFd7IaNxXc |
+| 2026-12-30 12 PM | `short7-inside-info` (10 s) | He Loves Warning Everyone Before Things Happen | 13:03 | https://youtu.be/ehKC1JRRh5o |
+| 2026-12-30 5 PM | `short9-half-a-poem` (9 s) | Stop an AI Hacker With Half a Poem | 16:23 | https://youtu.be/VrH32vuK-XA |
+| 2027-01-23 5 PM | `short12-break-in` (26 s) | Is Someone Breaking Into Your Apartment Right Now? | 24:58 | https://youtu.be/gXUCGE0OCrU |
+| 2027-01-24 12 PM | `short13-real-quantum-computer` (14 s) | The Real Quantum Computer Is a Guy With a Wrench | 25:32 | https://youtu.be/mQr_8U1dp8w |
+| 2027-01-24 5 PM | `short14-satoshi-now-or-never` (18 s) | If You're Satoshi, It's Now or Never | 38:37 | https://youtu.be/FHEnwumazYE |
+| 2027-01-25 12 PM | `short15-beaker-lab` (21 s) | You Can't Keep a Shark in Your Apartment | 48:10 | https://youtu.be/jAzCvhNPSfg |
+| 2027-01-25 5 PM | `short16-crayon-drawing` (15 s) | My AI Video Games Feel Like a Kid's Crayon Drawing | 53:52 | https://youtu.be/-g-HJMFtaSk |
+| 2027-01-26 12 PM | `short17-pods-every-hour` (17 s) | It's the Singularity. Pods Every Hour | 55:40 | https://youtu.be/iAuHGsImdsI |
 
 ## Title drafts
 
