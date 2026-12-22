@@ -268,3 +268,27 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 | 2026-12-26 21:00 | `ep28/short6-recruiters` | https://www.tiktok.com/@underpodpodcast/video/7720820752190082326 |
 | 2026-12-27 19:00 | `ep28/short13-two-drones` | https://www.tiktok.com/@underpodpodcast/video/7720822088801602838 |
 | 2026-12-27 21:00 | `ep28/short4-three-geniuses` | https://www.tiktok.com/@underpodpodcast/video/7720823523127659798 |
+
+## Ep 29 (scheduled 2026-12-22)
+
+Doubles, 7 PM + 9 PM ET. Nine more sit in `queue.json` for Jan 1–5; rerun `tt_upload.py` on/after 2026-12-27 (10-day window).
+
+| Publish (ET) | Clip | TikTok |
+|---|---|---|
+| 2026-12-28 19:00 | `ep29/short1-models-got-married` | https://www.tiktok.com/@underpodpodcast/video/7722169251796094230 |
+| 2026-12-28 21:00 | `ep29/short2-attend-the-wedding` | https://www.tiktok.com/@underpodpodcast/video/7722170675506515222 |
+| 2026-12-29 19:00 | `ep29/short3-runescape` | https://www.tiktok.com/@underpodpodcast/video/7722172210135174422 |
+| 2026-12-29 21:00 | `ep29/short10-ceiling` | https://www.tiktok.com/@underpodpodcast/video/7722174045797731606 |
+| 2026-12-30 19:00 | `ep29/short4-honeymoon` | https://www.tiktok.com/@underpodpodcast/video/7722176039807372566 |
+| 2026-12-30 21:00 | `ep29/short11-stuck-at-5-5` | https://www.tiktok.com/@underpodpodcast/video/7722177559915416854 |
+| 2026-12-31 19:00 | `ep29/short5-mammalian` | https://www.tiktok.com/@underpodpodcast/video/7722179216506178838 |
+| 2026-12-31 21:00 | `ep29/short6-ethereum-guy` | https://www.tiktok.com/@underpodpodcast/video/7722181123308293378 |
+| 2027-01-01 | `ep29/short8-perp-arc` | owed |
+| 2027-01-01 | `ep29/short7-inside-info` | owed |
+| 2027-01-02 | `ep29/short9-half-a-poem` | owed |
+| 2027-01-02 | `ep29/short12-break-in` | owed |
+| 2027-01-03 | `ep29/short13-real-quantum-computer` | owed |
+| 2027-01-03 | `ep29/short14-satoshi-now-or-never` | owed |
+| 2027-01-04 | `ep29/short15-beaker-lab` | owed |
+| 2027-01-04 | `ep29/short16-crayon-drawing` | owed |
+| 2027-01-05 | `ep29/short17-pods-every-hour` | owed |
