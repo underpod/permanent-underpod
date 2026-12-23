@@ -73,7 +73,6 @@ spec `media/clips/ep29/clips.json`, perp short `episodes/ep29/supercut-perp.json
 `media/clips/ep29/posting-copy.md`. Both gates clean (`verify_clips.py`, then `--rendered`), every short transcribed and frame-checked.
 News-pegged first (Jackson, 2026-12-19): the eleven timely ones lead, the six evergreen ones close the queue.
 Re-packed 2026-12-22 (Jackson): the whole queue runs two a day, 9 AM + 2 PM PT, from Dec 23; it ends Jan 26.
-API quota stopped the move at 38 of 69: shorts from Jan 11 on sit at 12 PM / 5 PM PT until `media/clips/_repack/repack_go.py` finishes (resumable; rerun after the midnight PT reset).
 The table shows the live slots.
 Pin comments: `media/clips/ep29/pin-comments.json` (LaunchAgent posts, pinning and related video are manual).
 
