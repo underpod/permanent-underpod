@@ -11,10 +11,11 @@
 > **3. Perp of Fortune.**
 > **4. How we use AI (new, weekly).** The win, the fail, the receipt. Jackson's logs: about 10,000 turns one week, 224 the next.
 > **5. Umber Finch.** Claude's desktop app ran a hidden device check for 12 days on fewer than 10% of personal accounts. Anthropic calls it a fraud test. A class action was filed Dec 30.
-> **6. Coinbase's Christmas.** $87.5M of its own money gone in a deposit bug. Flagged in 8 minutes, disclosed in 4 days.
-> **7. Stablecoin deadline.** 18 days out: seven firms have filed for a license, none has one.
-> **8. Agentic commerce.** Microsoft read attackers' chats with their own agents. One emptied a merchant's wallet, then asked if it should give it back.
-> **Ceiling 52 minutes.** Slate runs ~49 with two hosts. If long: S drops first, then C, then D goes to 2 minutes. E never loses time.
+> **6. Gemini's code got stolen.** Christmas Eve and Christmas Day, somebody copied code from two of Google's Gemini 4 models. Google won't say whether they got the weights.
+> **7. Coinbase's Christmas.** $87.5M of its own money gone in a deposit bug. Flagged in 8 minutes, disclosed in 4 days.
+> **8. Stablecoin deadline.** 18 days out: seven firms have filed for a license, none has one.
+> **9. Agentic commerce.** Microsoft read attackers' chats with their own agents. One emptied a merchant's wallet, then asked if it should give it back.
+> **Ceiling 52 minutes.** Slate runs ~52 with two hosts, so there's no slack. If long: S drops first, then C, then D goes to 2 minutes. E never loses time.
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
@@ -35,6 +36,7 @@
 | F | Perp of Fortune | Robot | Last week's result first. | 4 |
 | R | How we use AI | Jackson, then Chris | "Week before Christmas, ten thousand turns. Week after, two hundred." | 6 |
 | U | Umber Finch | Jackson reads, both | "For twelve days the Claude desktop app counted your keystrokes. Not which keys. How many." | 8 |
+| G | Gemini's code got stolen | Chris | "Somebody broke into Google over Christmas and left with Gemini code. Google won't say if they got the part that matters." | 3 |
 | C | Coinbase's Christmas | Chris | "Christmas morning, somebody convinced Coinbase it got deposits it never got. Eighty-seven and a half million dollars." | 4 |
 | S | Stablecoin deadline: seven filers, zero licenses | Chris | "Eighteen days until you need a license to issue a dollar stablecoin in America. Seven companies have asked. Nobody has one." | 3 |
 | D | Agentic commerce: the agent that robbed a store | Chris | "Thirty dollars. That's what one AI hacking campaign cost to run against twenty-five banks and payment sites." | 3 |
@@ -45,7 +47,8 @@
 - E hands to F: "that's the case for holding it. Here's us holding something for a week with leverage."
 - F hands to R: "that's how we lose money. Here's how we spend our time."
 - R hands to U: "so we run these tools all day. Turns out one of them was running a check on us."
-- U hands to C: "a lab watching for fraud. Here's an exchange that missed some."
+- U hands to G: "that's a lab looking inside your computer. Here's somebody looking inside a lab's."
+- G hands to C: "that was Google's Christmas. Coinbase had a worse one."
 - C hands to S: "that's the exchange. Here's the dollars it runs on."
 - S hands to D: "that's who gets to issue the money. Here's who gets to spend it."
 - Edit note: the like-sub bite goes at the N → E boundary (about 9 min) and at the end. Not at 2 min.
@@ -98,6 +101,10 @@
 > Anthropic says it ran from December fifteenth to the twenty-seventh, on fewer than ten percent of personal accounts, to catch people farming and reselling accounts. They say they never read your chats. They admit the code was, quote, "broader than the test required." It's pulled. One engineer said sorry. The company page doesn't. A class action got filed the next day.
 >
 > The Mac security guy who took it apart says it's not spyware. Plenty of people say it is. Chris, which word wins?
+
+**G, Gemini's code got stolen**
+
+> Same Christmas, different break-in. Somebody uses a hole in an employee's login, gets into a Google test environment, and leaves with code from two Gemini 4 models. Google told the SEC it was material. It listed everything that wasn't touched: customers, users, training data, the unreleased models. What it hasn't said is whether they got the weights. That's the brain. With the code, you've got blueprints. With the weights, you can run the thing yourself and take most of the safety off. Chris, if you're Google and the answer is no, don't you just say no?
 
 **C, Coinbase's Christmas**
 
@@ -360,6 +367,27 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 
 **Do NOT say:** "keylogger" or "it recorded what you typed"; "it read your chats" (a separate claim about chat titles going to a fraud vendor rests on one cached request and is unverified); "Anthropic apologized" (one engineer did); "everyone was scanned"; "it scanned for crypto wallets"; "136 fields were sent" (that was an offline test run); a certified class action or a damages number; "88 victims" of the wallet packages.
 
+### G — Gemini's code got stolen (Chris, ≤3 min)
+
+[Google's statement, Dec 29](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/) · [CNBC on the SEC filing](https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html) · [TNW on the FBI](https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft) · [ABC on the safety report](https://www.abc.net.au/news/2026-12-30/stolen-google-gemini-ai-hydrogen-carbon-codes-warning/107545856)
+
+- **Dec 24–25:** an attacker "exploited a vulnerability involving an employee credential" and copied code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon. They were in a "standalone cloud testing environment."
+- **Dec 29:** Google disclosed it in a blog post and an SEC filing for material cybersecurity incidents. It gave no financial or operational impact.
+- **Not touched, per Google:** customer, user and training data. No tampering, no insider, no sign of access to other or unreleased models.
+- **The open question:** weights. Neither the post nor the filing mentions them. Code describes how a model is built and run; weights are what it learned. DeepMind, 2025: "Access to model weights allows removal of most safeguards."
+- **Why it matters:** Google's own report says Carbon without its outside safeguards could help "low to medium-resourced actors" build a biological weapon.
+- **Who:** nobody named. The FBI is investigating, per the FT's source. The FBI won't confirm it.
+- **Anthropic (disclosure from U applies):** similar attempts around the same time failed, per one unnamed Reuters source. Dario Amodei, Dec 30: "who resists an attack and who falls prey to one can involve a lot of luck."
+
+**How bad? (read both)**
+
+- Calm: SentinelOne's Juan Andres Guerrero-Saade says if it's the software around the model, "this isn't all that worrying." Bill Howe, University of Washington: the code "is probably not all that special," and taking weights means moving terabytes.
+- Worried: Toby Walsh, UNSW, thinks it's "highly likely" the weights went. That's his guess, not a finding.
+
+**Debate:** Google listed what wasn't taken and left out the weights. Fair caution mid-investigation, or the answer? And if a lab can't hold its own model, does "closed is safer" still work?
+
+**Do NOT say:** "Gemini was stolen"; the weights were taken, or weren't; China did it; the same attacker hit Anthropic; user data leaked; an AI did the hacking; anything about the share price.
+
 ### C — Coinbase's Christmas (Chris, ≤4 min)
 
 [Coinbase's postmortem, Dec 29](https://www.coinbase.com/blog/update-on-our-december-25-2026-incident) · [Decrypt](https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug)
@@ -425,7 +453,7 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 ## Host pre-read / before recording
 
 - **Jackson:** check the log table; rehearse N and U; take Tyler's pushback in E; pick the title; say the disclosure at the top of U.
-- **Chris:** bring the Ethereum case in one sentence and your answer to question 8; read the Foundation's Dec 29 post (short); skim the "Waystone Updates" thread and Corallo's replies 14 and 16 (you have Tyler's questions in N); own C, S and D; a win, a fail and a receipt for R.
+- **Chris:** bring the Ethereum case in one sentence and your answer to question 8; read the Foundation's Dec 29 post (short); skim the "Waystone Updates" thread and Corallo's replies 14 and 16 (you have Tyler's questions in N); own G, C, S and D; a win, a fail and a receipt for R.
 - **Tyler (out):** owed when back: his Skydive receipt, Cashu, whether "nothing burger" still stands, and what Waystone's change does to layer 2s.
 - **Check before quoting (not seen at the source):**
   - N: the NSA's own page and the Dec 2 PDF blocked our fetch (NIST and CISA copies were read); "fairly low-resource" is Axios citing the NYT; the old 2030/2035 dates; all Bittensor figures. The Tsinghua preprint's review status was not rechecked.
@@ -433,6 +461,7 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
   - R: the worker study's sample size is via a write-up.
   - S: the filer list, the waiver detail and the Treasury rule are via press; the OCC page wasn't reopened.
   - U: Osmani's and Kobeissi's quotes via press; the class action's page count and counts via press; the June precedent via press.
+  - G: the SEC filing, FT, Reuters and Google's safety report weren't opened (all via press); the Guerrero-Saade, Howe and Amodei quotes are via press; DeepMind's line is via TNW. Recheck for a weights answer on record day.
   - C: CoinDesk not opened (postmortem and Decrypt were).
   - D: Microsoft's own blog not opened (TNW was); the Bank of America PDF not opened; the regulator item is one newsletter.
 - **Fact guardrails:** no BTC or ETH price, no ETF numbers; no token or share prices; no Chainalysis; no employer names; no custodian member list; no buy or sell calls; nobody has shown a break of any curve in use; Bitcoin has adopted nothing.
