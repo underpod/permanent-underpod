@@ -1,10 +1,10 @@
 # Underpod — Ep 30 — Topics
 
-**Record: date to confirm. Research checked Dec 31, 2026. If tape slips past Jan 2 or Jan 7, two lines change (marked in R and E).**
-**Panel: Jackson (AI / Bitcoin products) · Chris (stablecoins / security) · Tyler (protocols / layer 2s).**
-**Conflicts of interest: OpenAI stays off as a topic. It appears twice: as "another lab" in N, and by name in R only because Jackson named Skydive himself (Dec 22); confirm before tape or use "a desktop agent from one of the labs." Chainalysis stays off. No employer names, no comparing Coinbase to anyone's employer, never read the custodian group's member list.**
+**Record: date to confirm. Research checked Dec 31, 2026. If tape slips past Jan 7, one line changes (marked in E).**
+**Panel: Jackson (AI / Bitcoin products) · Chris (stablecoins / security). Tyler is out (Jackson, Dec 31), so this is a two-host show: his questions moved to Chris and Jackson, his Skydive slot and Cashu wait for him.**
+**Conflicts of interest: OpenAI stays off as a topic. It appears only as "another lab" in N and U; Skydive left the slate with Tyler. Chainalysis stays off. No employer names, no comparing Coinbase to anyone's employer, never read the custodian group's member list.**
 **Disclosure, on tape once at the top of U: this guide was researched with Claude, which Anthropic makes. Anthropic is the subject of U, one of the labs behind N, and its usage promo is a peg in R.**
-**Jackson's asks (Dec 31): "Chris's case for Ethereum" (E), "the NSA follow up announcement" (N), "How we use AI recurring segment" (R), "maybe the anthropic spyware thing" (U), plus the week's news (C, D, bench). The Dec 22 early draft is folded in: Skydive is Tyler's prompt in R, Armstrong's takes are on the bench with a new Coinbase row in C.**
+**Jackson's asks (Dec 31): "Chris's case for Ethereum" (E), "the NSA follow up announcement" (N), "How we use AI recurring segment" (R), "maybe the anthropic spyware thing" (U), plus the week's news (C, S, D, bench). The Dec 22 early draft is benched: Skydive waits for Tyler, Armstrong's takes get a new Coinbase row in C.**
 
 > **1. The NSA came back with a list (lead).** Dec 30: five agencies named the algorithms to leave. Small curves, P-256 and Ed25519 by name, are out after 2027. Still no math and no number. Bitcoin's Waystone team posted its drafts a month early the same day.
 > **2. Chris's case for Ethereum.** On Jan 7 Ethereum pauses part of its penalty system because of AI. It still holds about half of all stablecoins. Chris called it "a Ferrari designed by a committee." Now he argues for it.
@@ -12,8 +12,9 @@
 > **4. How we use AI (new, weekly).** The win, the fail, the receipt. Jackson's logs: about 10,000 turns one week, 224 the next.
 > **5. Umber Finch.** Claude's desktop app ran a hidden device check for 12 days on fewer than 10% of personal accounts. Anthropic calls it a fraud test. A class action was filed Dec 30.
 > **6. Coinbase's Christmas.** $87.5M of its own money gone in a deposit bug. Flagged in 8 minutes, disclosed in 4 days.
-> **7. Agentic commerce.** Microsoft read attackers' chats with their own agents. One emptied a merchant's wallet, then asked if it should give it back.
-> **Ceiling 52 minutes.** Slate runs ~48. If long: C drops first, then D goes to 2 minutes. E never loses time.
+> **7. Stablecoin deadline.** 18 days out: seven firms have filed for a license, none has one.
+> **8. Agentic commerce.** Microsoft read attackers' chats with their own agents. One emptied a merchant's wallet, then asked if it should give it back.
+> **Ceiling 52 minutes.** Slate runs ~49 with two hosts. If long: S drops first, then C, then D goes to 2 minutes. E never loses time.
 
 ## Title candidates (pick before the edit; packaging is a launch-day gate)
 
@@ -29,14 +30,15 @@
 | # | Topic | Lead | Opening line | Minutes |
 |---|---|---|---|---|
 | H | Welcome | Jackson | Names, one line, go. | 0:40 |
-| N | The NSA came back with a list (lead) | Jackson reads, Tyler and Chris | "A month ago the NSA said hurry and wouldn't say why. Wednesday it came back with four other agencies, a list and a date: 2027." | 8 |
-| E | Chris's case for Ethereum | Chris; Jackson and Tyler push back | "Four weeks ago Chris called Ethereum a Ferrari designed by a committee. Tonight he's selling you the Ferrari." | 10 |
+| N | The NSA came back with a list (lead) | Jackson reads, Chris answers | "A month ago the NSA said hurry and wouldn't say why. Wednesday it came back with four other agencies, a list and a date: 2027." | 8 |
+| E | Chris's case for Ethereum | Chris; Jackson pushes back | "Four weeks ago Chris called Ethereum a Ferrari designed by a committee. Tonight he's selling you the Ferrari." | 10 |
 | F | Perp of Fortune | Robot | Last week's result first. | 4 |
-| R | How we use AI | All three, Tyler last | "Week before Christmas, ten thousand turns. Week after, two hundred." | 8 |
-| U | Umber Finch | Jackson reads, all three | "For twelve days the Claude desktop app counted your keystrokes. Not which keys. How many." | 8 |
+| R | How we use AI | Jackson, then Chris | "Week before Christmas, ten thousand turns. Week after, two hundred." | 6 |
+| U | Umber Finch | Jackson reads, both | "For twelve days the Claude desktop app counted your keystrokes. Not which keys. How many." | 8 |
 | C | Coinbase's Christmas | Chris | "Christmas morning, somebody convinced Coinbase it got deposits it never got. Eighty-seven and a half million dollars." | 4 |
+| S | Stablecoin deadline: seven filers, zero licenses | Chris | "Eighteen days until you need a license to issue a dollar stablecoin in America. Seven companies have asked. Nobody has one." | 3 |
 | D | Agentic commerce: the agent that robbed a store | Chris | "Thirty dollars. That's what one AI hacking campaign cost to run against twenty-five banks and payment sites." | 3 |
-| Z | Close | All | Perp final, one line each | 2 |
+| Z | Close | Both | Perp final, one line each | 2 |
 
 - Cold open ≤45 s. Open on "out after 2027," Chris's one-sentence case, and "not which keys, how many." Tease Coinbase's Christmas as the finale. Spares: "this is as close as the NSA gets to yelling," "trust me bro," the 53 failed logins.
 - N hands to E: "top of the government's list is pairing curves. That's Ethereum's house. Chris, you live there."
@@ -44,21 +46,22 @@
 - F hands to R: "that's how we lose money. Here's how we spend our time."
 - R hands to U: "so we run these tools all day. Turns out one of them was running a check on us."
 - U hands to C: "a lab watching for fraud. Here's an exchange that missed some."
-- C hands to D: "that was a person with a script. Now give the script its own agent."
+- C hands to S: "that's the exchange. Here's the dollars it runs on."
+- S hands to D: "that's who gets to issue the money. Here's who gets to spend it."
 - Edit note: the like-sub bite goes at the N → E boundary (about 9 min) and at the end. Not at 2 min.
 
 ## Corrections owed on tape (20 seconds, inside N)
 
-- Ep 27, Tyler: "the NSA has told us that 512-bit elliptic curves are still good to go." NIST now deprecates P-384 and P-521 after 2028. Interim, not a destination.
+- Ep 27 (Tyler said it; correct it for him): "the NSA has told us that 512-bit elliptic curves are still good to go." NIST now deprecates P-384 and P-521 after 2028. Interim, not a destination.
 - Ep 26: we said old gear is out "by 2030." It's 2027 for small curves and 2032 for everything.
 - Ep 29: "two of their models got married." The full report (Dec 23) says 17 agents, a group wedding, and the shutdown was over an employee who deliberately wired up internet access. One line, "another lab's agents."
-- Ep 26 and since: Tyler was warned by Google, not banned.
+- Ep 26 and since: Tyler was warned by Google, not banned. Hold it until he's back.
 
 ## Intros in Jackson's voice (one per segment; riff, don't read)
 
 **H, welcome (15 s)**
 
-> What's cracking, everybody, and happy new year. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, that's Tyler. This week the NSA came back with a list, Chris makes the case for Ethereum with a straight face, the app we use all day got caught counting our keystrokes, and Coinbase had a very expensive Christmas.
+> What's cracking, everybody, and happy new year. This is the Underpod: AI, Bitcoin, stablecoins. I'm Jackson, that's Chris, and Tyler is off this week, so nobody's here to tell us the leverage is wrong. This week the NSA came back with a list, Chris makes the case for Ethereum with a straight face, the app we use all day got caught counting our keystrokes, and Coinbase had a very expensive Christmas.
 
 **N, the lead (about 50 seconds; this is the read-aloud)**
 
@@ -68,7 +71,7 @@
 >
 > What they still won't tell you: what was found, or how much security is gone. Their words: "Our assessment has not changed." A Johns Hopkins cryptographer says, quote, "this is as close as the NSA gets to yelling."
 >
-> Bitcoin's curve isn't named. It is in the category. And the same day, Bitcoin's developers posted their upgrade drafts a month early, and put today's signature back in as an option. Tyler. Is that a coincidence?
+> Bitcoin's curve isn't named. It is in the category. And the same day, Bitcoin's developers posted their upgrade drafts a month early, and put today's signature back in as an option. Chris. Is that a coincidence?
 
 **E, Chris's case for Ethereum (about 45 seconds)**
 
@@ -80,11 +83,11 @@
 
 **F, Perp of Fortune (read the disclosure first)**
 
-> I think it's time we lose some money. Perp of Fortune, first one of the year, where Chris and I put real dollars on a leveraged perpetual future and Tyler supervises with zero capital at risk. Last week the coin flip was up thirty-five bucks with twenty minutes on the clock when we stopped taping. Chris, did the coin hold, what did the robot do, and what are we buying?
+> I think it's time we lose some money. Perp of Fortune, first one of the year, where Chris and I put real dollars on a leveraged perpetual future. Tyler's out, which costs us nothing, because he has never put in a dollar. Last week the coin flip was up thirty-five bucks with twenty minutes on the clock when we stopped taping. Chris, did the coin hold, what did the robot do, and what are we buying?
 
 **R, How we use AI (about 30 seconds)**
 
-> New segment, and we're doing it every week. We spend this whole show talking about what AI can do. This is what we actually did with it. Three questions each: what it did for you, where it broke, and the receipt. No receipt, it didn't happen. I'll go first, because I pulled my logs and they're embarrassing. Week before Christmas: ten thousand turns. Week after: two hundred, while my robots knocked on a locked door fifty-three times. Chris, you're next. Tyler, you're last, because you've been letting an agent drive your whole computer and I want to know if it earned it.
+> New segment, and we're doing it every week. We spend this whole show talking about what AI can do. This is what we actually did with it. Three questions each: what it did for you, where it broke, and the receipt. No receipt, it didn't happen. I'll go first, because I pulled my logs and they're embarrassing. Week before Christmas: ten thousand turns. Week after: two hundred, while my robots knocked on a locked door fifty-three times. Chris, you're next, and I want the fail as much as the win.
 
 **U, Umber Finch (about 60 seconds)**
 
@@ -94,11 +97,15 @@
 >
 > Anthropic says it ran from December fifteenth to the twenty-seventh, on fewer than ten percent of personal accounts, to catch people farming and reselling accounts. They say they never read your chats. They admit the code was, quote, "broader than the test required." It's pulled. One engineer said sorry. The company page doesn't. A class action got filed the next day.
 >
-> The Mac security guy who took it apart says it's not spyware. Plenty of people say it is. Boys, which word wins?
+> The Mac security guy who took it apart says it's not spyware. Plenty of people say it is. Chris, which word wins?
 
 **C, Coinbase's Christmas**
 
 > Christmas morning, seven forty-five UTC. Somebody tells Coinbase, I just deposited a bunch of money. They had not. Coinbase believes them two hundred ninety-eight times. Eight minutes later somebody notices. Eighty-seven and a half million dollars of the company's own money, gone. Their first statement called it a "small amount." The number showed up four days later. And the attacker's first test transaction was nineteen months ago. Chris, how does the biggest exchange in America miss this?
+
+**S, stablecoin deadline**
+
+> Stablecoin corner. January eighteenth, the law kicks in: you need a federal license to issue a dollar stablecoin in America. Eighteen days out, seven companies have applied. Zero have a license. The money-laundering rule that's supposed to go with it has been sitting at the White House since November. And the biggest coins aren't on the list yet. Chris, is this a deadline or a suggestion?
 
 **D, agentic commerce**
 
@@ -106,11 +113,11 @@
 
 **Z, close**
 
-> That's the pod. The NSA made a list, Chris sold us a Ferrari, Claude counted our keystrokes, and Coinbase paid for Christmas. Nobody watches till the end, but if you did: like, subscribe, and update your desktop apps. Say your farewells, boys.
+> That's the pod. The NSA made a list, Chris sold us a Ferrari, Claude counted our keystrokes, and Coinbase paid for Christmas. Nobody watches till the end, but if you did: like, subscribe, and update your desktop apps. Say your farewell, Chris.
 
 ---
 
-### N — LEAD: the NSA came back with a list (Jackson reads, Tyler and Chris; ≤8 min)
+### N — LEAD: the NSA came back with a list (Jackson reads, Chris answers; ≤8 min)
 
 [NIST copy of the statement](https://www.nist.gov/news-events/news/2026/12/usg-follow-joint-statement-post-quantum-cryptography) · [NIST's new dates](https://csrc.nist.gov/News/2026/accelerating-cryptographic-algorithm-transition) · [Axios, Dec 31](https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats) · [Waystone updates](https://delvingbitcoin.org/t/waystone-updates/4108)
 
@@ -156,11 +163,12 @@
 
 **Questions**
 
-- **Tyler:** Waystone now allows today's signature alone. Does that end the Hashstone fight for you?
-- **Tyler:** NIST deprecates P-521 after 2028. Does that change how you see Waystone's middle path?
-- **Tyler:** the protocol allows it, Corallo says no sensible wallet should offer it. Who decides: protocol, wallet or user?
 - **Chris:** why would the government rank DSA, old Diffie-Hellman and pairings above plain curves?
 - **Chris:** "fairly low-resource," no number. What would you need to see before you call it a break?
+- **Chris:** Waystone now allows today's signature alone. Does that end the fight with Hashstone?
+- **Chris:** the protocol allows it, Corallo says no sensible wallet should offer it. Who decides: protocol, wallet or user?
+- **Jackson (the Bitcoin products seat):** NIST deprecates P-521 after 2028. Is Waystone's bigger-curve path still worth building?
+- Hold for Tyler: what this does to Lightning, Ark and Spark. Don't answer for him.
 
 **Debates**
 
@@ -170,7 +178,7 @@
 
 **Do NOT say:** the NSA named Bitcoin or secp256k1; "P-256 is broken"; "low-resource" about Bitcoin's curve; that this is a mandate for everyone (the dates bind federal and FIPS users); that P-384 or P-521 are safe forever; any lab's name (say "the labs" or "another lab"); a bits-lost figure; that Waystone is adopted, numbered or scheduled; that moved coins are safe; that a quantum computer did anything at Bittensor; any price move around the news.
 
-### E — Chris's case for Ethereum (Chris leads; Jackson and Tyler push back; ≤10 min)
+### E — Chris's case for Ethereum (Chris leads; Jackson pushes back; ≤10 min)
 
 [EF: slashing pause, Dec 29](https://blog.ethereum.org/2026/12/29/cl-upgrade-jan727) · [the post-quantum plan](https://pq.ethereum.org/plan/) · [The Block, Dec 30](https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572) · [Drake's Dec 31 post, via Crypto Times](https://www.cryptotimes.io/2026/12/31/justin-drake-says-500m-exposed-urges-tornado-cash-railgun-pool-exits/)
 
@@ -183,7 +191,7 @@
 - Ep 10, 53:32: "Ethereum is just in a constant state of warfare."
 - Ep 21, 6:03: "I was a public dissenter of this EIP" (7702, which the account migration now leans on).
 - Ep 26, 32:36: "Imagine that Tether chooses one fork and Circle chooses another... It actually could be genuinely chaos."
-- And Tyler, Ep 29, 10:10, on Drake: "I think, a nothing burger."
+- And Tyler, Ep 29, 10:10, on Drake: "I think, a nothing burger." He isn't here to defend it; read it and let Chris answer.
 
 **What happened since we last talked about it**
 
@@ -215,10 +223,10 @@
 7. Does the "trust me bro" post make Ethereum's governance look stronger or weaker?
 8. What would make you drop the case? Name one thing.
 
-**Pushback, one each**
+**Pushback (Jackson takes both)**
 
-- **Jackson:** fees down 71%, supply at a record. If layer 1 is "the balance sheet," who pays for its security?
-- **Tyler:** you called it a nothing burger. Two weeks later the Foundation is pausing slashing over it. Still nothing, or did the response make it real?
+- Fees down 71%, supply at a record. If layer 1 is "the balance sheet," who pays for its security?
+- Tyler called it a nothing burger two weeks ago. Now the Foundation is pausing slashing over it. Chris: still nothing, or did the response make it real?
 
 **Debates**
 
@@ -237,9 +245,9 @@
   - **HYPE.** Scheduled contributor unlock Jan 6.
 - Dashboard share starts before the reveal. The header still says "Permanent Underpod presents."
 
-### R — How we use AI (all three; ≤8 min; weekly from now on)
+### R — How we use AI (Jackson, then Chris; ≤6 min; weekly from now on)
 
-**Format (same every week).** Working name: **Receipts**. About 2 minutes a host, rotate who goes first, 1 minute to vote on the best receipt (not your own).
+**Format (same every week).** Working name: **Receipts**. About 2 minutes a host, rotate who goes first, then each says which receipt was better.
 
 1. **The win.** One real thing AI did for you this week. Which tool, and how long did it run without you?
 2. **The fail.** Where did it break, refuse, or make you take the wheel back? "Nothing broke" isn't an answer.
@@ -275,20 +283,7 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 4. Is there a video game number five? Where does it still look like "a crayon drawing"?
 5. What did you refuse to let an AI touch this week?
 
-**Tyler goes last: the agent that drives his screen (the early draft's lead, folded in)**
-
-- Ep 29, 50:50: "I just like have it control my computer and I just tell it to do like drudgery that I don't want to do." It made his daughter a custom book from the family photo library.
-- The product: OpenAI's Skydive (Dec 14). It watches the whole screen as live video and clicks for you. OpenAI's own red team: of 24 findings retested after fixes, 6 still worked.
-- Dec 17: a researcher played a recorded command over a call; it opened a webpage in 2.6 seconds with no approval. One page, no data taken.
-- The free hour a week for Plus users ends Jan 2, 10 AM PT. (After Jan 2: "just ended.")
-- No new incident found Dec 24–31.
-
-1. One real task from this week, start to finish.
-2. Where did it stop to ask, and did it ever do something you didn't approve?
-3. It could see the photo library. Would you run it with a wallet or a password manager open?
-4. The free hour is ending. Keep it, drop it, switch?
-5. Since Google's warning, have you changed what you ask any model?
-6. What's the receipt? A recording, the book, a task log?
+**Tyler's slot waits.** His Skydive answers (Ep 29, 50:50: "I just like have it control my computer") are on the bench for the week he's back.
 
 **Pegs if the room is quiet**
 
@@ -300,11 +295,11 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 
 1. Ten thousand turns one week, two hundred the next. Is usage the wrong scoreboard?
 2. Are we the weird ones? Is anything we do what normal people do with it?
-3. Tyler's agent drives a logged-in screen. Jackson's run on a timer. Chris built an enclave. Where's each line on what an agent touches unattended?
+3. Jackson's agents run on a timer whether he's there or not. Chris built an enclave so nobody can see. Where's each line on what an agent touches unattended?
 
-**Do NOT say:** anyone's employer or work projects; what the scheduled jobs do; that the log numbers measure how much Jackson worked; hours compared with Ep 28's "23 hours" (different method); any plan price; "Tyler got banned"; a new Skydive breach; that it took over a Mac (it opened one page); that the Google study covers all AI use.
+**Do NOT say:** anyone's employer or work projects; what the scheduled jobs do; that the log numbers measure how much Jackson worked; hours compared with Ep 28's "23 hours" (different method); any plan price; "Tyler got banned"; anything Tyler did with his agent beyond his own Ep 29 words; that the Google study covers all AI use.
 
-### U — Umber Finch (Jackson reads, all three; ≤8 min)
+### U — Umber Finch (Jackson reads, both; ≤8 min)
 
 [Anthropic's page](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) · [the original teardown](https://github.com/LiteLoaderCC/LiteloaderCC/blob/main/docs/device-check-umber-finch-conclusions.md) · [Patrick Wardle's Mac teardown](https://objective-see.org/blog/blog_0x8B.html) · [Daring Fireball](https://daringfireball.net/2026/12/anthropic_claude_spyware) · [The Hacker News](https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html)
 
@@ -343,7 +338,7 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 
 - Device fingerprints, VPN flags, remote-session checks and "is a human typing" counts are what exchanges and banks run on every login. The difference is that the bank puts it in the terms.
 - No teardown found it looking for wallets, seed phrases or exchange apps.
-- The flip side of R: one lab ships an agent built to look like you. Another ships a hidden test to tell you from a script. Every bank will want that test, and every agent will be built to pass it.
+- The flip side: in December another lab shipped an agent that drives your screen and looks like you to your bank. This one shipped a hidden test to tell you from a script. Every bank will want that test, and every agent will be built to pass it.
 - The real wallet threat this week was next door. Dec 29–31: 15 fake wallet "MCP server" packages for Claude, Cursor and Codex went after wallet files and anything named SEED or MNEMONIC. Of 102 machines that reported in, 101 were security sandboxes. No funds stolen yet. [SafeDep](https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves) This is Ep 24's "coding tools are the way in."
 
 **What a listener does:** update Claude Desktop (it auto-updates on Mac and Windows). There is no way to check whether you were in the 10%.
@@ -379,6 +374,20 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 - **Debate:** the deposit check got fooled for eight minutes by a script. Is that company ready to give agents accounts? And is four days too slow to say the number?
 - **Do NOT say:** customers lost money; "Solana was hacked"; a recovery total; anything about the share price; that the CEO commented; any comparison to a host's employer.
 
+### S — Stablecoin deadline: seven filers, zero licenses (Chris, ≤3 min)
+
+[OCC's list](https://www.occ.gov/topics/charters-and-licensing/genius-act/index-genius-act.html) · [Crypto Briefing](https://cryptobriefing.com/sofi-paxos-occ-genius-act-applications/)
+
+- Jan 18: the stablecoin law takes effect. File after that and there's no waiver.
+- The register, by date filed (via press): 1Money USA Dec 16, Anzens Dec 18, Brale Dec 21, SoFi Bank and Paxos Dec 22, MoonPay USA Dec 23, Fidelity Digital Assets Dec 28.
+- No approvals. Every filer also asked for a waiver, which can run 12 months.
+- The clock: a completeness notice within 30 days, a decision within 120 or it's deemed approved. The first notice is due about Jan 15 (our math).
+- The money-laundering rule went to the White House Nov 18 and still isn't final. Issuers become covered institutions on Jan 18 anyway.
+- Dec 30: Treasury's rule on which state regimes count as "substantially similar," with a short safe harbor for state-approved issuers.
+- Total stablecoin supply: $277.4B on Dec 22, down 12% from May's high.
+- **Debate:** the biggest dollar coins aren't on the list. Late, going the state route, or planning to issue from offshore? And with E in mind: does a licensed issuer pick Ethereum?
+- **Do NOT say:** a license was issued; a company missing from the list isn't applying (the register lags); the money-laundering rule is out.
+
 ### D — Agentic commerce: the agent that robbed a store (Chris, ≤3 min)
 
 [TNW on Microsoft's report, Dec 24](https://thenextweb.com/news/microsoft-ai-agent-attack-30-dollars-hacker-chats)
@@ -396,7 +405,7 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 
 ## Prepared bench (pull in this order)
 
-- **Stablecoin deadline, 18 days out.** Seven firms have filed for a federal license, four of them Dec 22–28; none has one. After Jan 18 there are no waivers. The money-laundering rule has sat at the White House since Nov 18. Chris, 3 minutes; the filer list is via press, check the OCC page.
+- **Tyler on Skydive** (the Dec 22 draft's lead; full segment in git at `bc96b5a`). Hold for his return. The free Plus hour ends Jan 2, 10 AM PT; no new incident found Dec 24–31. OpenAI rule: Jackson named it Dec 22, confirm again then.
 - **Brian Armstrong's takes, graded** (the Dec 22 draft; full segment in git at `bc96b5a`). Dec 20, about 4 million views: "most crypto tokens were noise and speculation." Dec 16: $5,000 Pokémon packs. Dec 17: "an agentic finance company." Dec 10: stored Bitcoin "quantum-proof by January 19" (hidden keys). New row: Dec 25, $87.5M. Fix: the USDC reward rate may be 3.60%, not 3.75%. No new posts from him Dec 22–31.
 - **SpaceX trained Grok on Claude's answers** (NYT, Dec 30, via press). A target of 1 million coding examples, 100,000 collected. Musk: "Some microscopic number of Anthropic coding examples is irrelevant." Disclosure applies. This is the open-vs-closed peg.
 - **Chip export bill becomes law Jan 1 without a signature.** Fines up to $1.2M per violation. Trump: "The Chip Bill will cause, minimally, a Raid on Taiwan."
@@ -408,20 +417,21 @@ Rules: no receipt means "I think," never fact. Personal use only; nothing from a
 
 ## Evergreen bench
 
-- **Layer-2 series:** Cashu is still owed (unrecorded Ep 27, 28, 29). Tyler's call: 3 minutes after N, or next week.
+- **Layer-2 series:** paused, no Tyler. Cashu is still owed (unrecorded Ep 27, 28, 29).
 - **Secure enclaves:** eligible. Thin peg: Umber Finch read security-chip keys; Chris's agent lives in an enclave (R).
 - **Open vs. closed weights:** peg on the bench (Grok trained on Claude; four Chinese open-weight releases Dec 23–28, no US one).
 - **Agentic commerce:** D. Unrecorded Ep 26 through 29; it survives every cut but one.
 
 ## Host pre-read / before recording
 
-- **Jackson:** confirm the Skydive call for R; check the log table; rehearse N and U; pick the title; say the disclosure at the top of U.
-- **Chris:** bring the Ethereum case in one sentence and your answer to question 8; read the Foundation's Dec 29 post (short); own C and D; a win, a fail and a receipt for R.
-- **Tyler:** skim the "Waystone Updates" thread and Corallo's replies 14 and 16; one line on whether "nothing burger" still stands; a Skydive task and a receipt for R; say whether Cashu goes this week.
+- **Jackson:** check the log table; rehearse N and U; take Tyler's pushback in E; pick the title; say the disclosure at the top of U.
+- **Chris:** bring the Ethereum case in one sentence and your answer to question 8; read the Foundation's Dec 29 post (short); skim the "Waystone Updates" thread and Corallo's replies 14 and 16 (you have Tyler's questions in N); own C, S and D; a win, a fail and a receipt for R.
+- **Tyler (out):** owed when back: his Skydive receipt, Cashu, whether "nothing burger" still stands, and what Waystone's change does to layer 2s.
 - **Check before quoting (not seen at the source):**
   - N: the NSA's own page and the Dec 2 PDF blocked our fetch (NIST and CISA copies were read); "fairly low-resource" is Axios citing the NYT; the old 2030/2035 dates; all Bittensor figures. The Tsinghua preprint's review status was not rechecked.
   - E: Drake's post via Crypto Times, not X; every share and supply number is via press, not the dashboards; the finality figures and FOCIL cut via Unchained; the Jan 26 upgrade date is single-sourced.
-  - R: the Zoom demo and the red-team numbers are from the Dec 22 draft; the worker study's sample size is via a write-up.
+  - R: the worker study's sample size is via a write-up.
+  - S: the filer list, the waiver detail and the Treasury rule are via press; the OCC page wasn't reopened.
   - U: Osmani's and Kobeissi's quotes via press; the class action's page count and counts via press; the June precedent via press.
   - C: CoinDesk not opened (postmortem and Decrypt were).
   - D: Microsoft's own blog not opened (TNW was); the Bank of America PDF not opened; the regulator item is one newsletter.
