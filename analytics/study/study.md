@@ -254,3 +254,19 @@ Now 26 episodes, 546 chapters, 430 body chapters, 346 with speakers.
 - **Speaker:** Jackson-dominant chapters carry a higher hazard (ridge +0.012/sd, CI +0.004…+0.021),
   but they are also the shortest (median 1.8 min) and include the housekeeping beats, so this is
   format, not host.
+
+## 10. Eps 27–29 update (run 2027-01-01)
+
+Now 29 episodes, 632 chapters, 492 body chapters, 408 with speakers. Ep 30 launched today, no curve yet.
+
+- **Retention at 6:00:** Ep 27 33.5, Ep 28 14.9, Ep 29 16.1 (median of all episodes 17.1).
+  Ep 27's curve rests on 14 engaged views; do not pool conclusions from it.
+- **A welcome plus a plug in front of the story costs the open.** Ep 28 held 53% at 1:05, ran the
+  welcome and the like-sub bite at 1:08, and kept 28% to 6:00. Ep 29 reached its first story at
+  1:59 and was at 24% before it began. Ep 24 (story at 0:39) kept 45%.
+- **Long chapters still hold:** 7+ min 0.48 vs-typical, everything shorter 0.36–0.37.
+- **Cliffs:** Ep 28 "Jackson's agent factory" through "Chris's setup" (0.04), Ep 29 "Why Tyler still
+  wants the tripwire" (0.03) and "If Satoshi came back" (0.02), a second pass at Ep 27's topic.
+  Holds: "A break-in at Chris's, live" (0.95), "Pulling up the ladder?" (0.84), "Ledger's bad
+  random number" (0.66).
+- **Banter in the first third is unchanged:** 0.23 vs-typical, hazard 0.28/min, against 0.49 later.

@@ -1,34 +1,34 @@
 {
- "headline": "Pull 12/11 (last review 11/18): subs 35→40, lifetime views 43.7k→48.6k. Long-form is on a three-episode climb in engaged views: Ep 24 90 → Ep 25 141 → Ep 26 174, and Ep 26 (\"The NSA Just Issued an Urgent Encryption Warning\") is now the #2 episode ever by engaged views (behind Ep 3's 293) on the biggest launch in the retained window: 3,186 impressions at 3.39% CTR, 875 watch minutes in 5 days. The week of Dec 4 was the best watch-time week since October (958 min vs 414–789). Two things are not working. Shorts: 31 published since Nov 10, median 39 views, 2 breakouts (both Ep 23), and 68 shorts across Eps 18–23 produced 1 subscriber. Underpod Explains: 6 graded at day 7, search views 6/15/27/16/7/2, none clears the 30-view bar the series set for itself. The hook-first opener (Eps 22–26) fixed Ep 21's crater but only got back to the median, and Ep 25 gave it back by opening on a banter beat.",
+ "headline": "Pull 1/1 (last review 12/11): subs 40→44, lifetime views 48.6k→56.7k. The two lines crossed. Shorts recovered: 9 of 32 published since 12/11 cleared 250 views (28%, against 6% for Eps 21–23 and the 31% September base rate), and the news-pegged Ep 28–29 batches run at a median of 143 and 206 views against 36–58 for the evergreen batches before them. Long-form went the other way: the Ep 24→26 climb (90 → 144 → 181 engaged views) ended with Ep 27 at 14, Ep 28 at 83 and Ep 29 at 32. Ep 27 never launched (237 impressions, Ep 26 had 3,252). Eps 28 and 29 got the impressions (3,927 and 1,428) and converted them at 0.92% and 0.91% CTR, the lowest since Ep 10. Watch time by week: 1,023 min (Dec 4) → 281 → 749 → 264. Underpod Explains is now 0 for 9 at day 7. Ep 30 went live today and has no data yet.",
  "production": [
   {
-   "title": "Episode packaging is working: Ep 26 is the best launch since Ep 3, and titles with a named institution + urgency pull the impressions",
-   "evidence": "Within this pull's reach window (9/11–12/8): Ep 26 3,186 imp @ 3.39% CTR, 174 engaged; Ep 25 2,712 @ 2.29%, 141 engaged; Ep 24 1,106 @ 2.89%, 90 engaged; Ep 23 ('Jensen Huang Leaves Nvidia—What Happens to Open AI Models?') 934 @ 1.71%, 36 engaged; Ep 22 835 @ 3.23%, 38; Ep 21 607 @ 3.29%, 39. Ep 26's day-1 was 517 views, 94% subscriber-feed source. Raw views overstate it (777 views vs 174 engaged, post-8/24 first-frame counting); engaged is the comparable number.",
-   "recommendation": "Keep the Ep 24–26 title shape (concrete institution or count + a threat: 'NSA…Urgent Warning', 'Nine Outages…Zero Hackers', 'Prompts…Supposed to Stay Private'). Avoid the question-with-a-dash shape Ep 23 used: it had the lowest CTR of the run. Ep 27 ('Bitcoin's Race to Launch a Quantum Upgrade') has no institution or threat in it; watch its first 3 days of impressions against Ep 26's 3,186 and retitle inside the first week if it lags, since ~95% of impressions land in week one.",
+   "title": "Episode packaging gave back the Ep 24–26 gains: Ep 27 got no launch, Eps 28–29 got the impressions and a 0.9% CTR",
+   "evidence": "Reach window 10/3–12/30. Ep 26 'The NSA Just Issued an Urgent Encryption Warning' 3,252 imp @ 3.35%, 181 engaged, 920 watch min. Ep 27 (live title 'Will Bitcoin beat the clock?', drafted as 'Bitcoin's Race to Launch a Quantum Upgrade') 237 imp @ 3.8%, 14 engaged, 174 min, 25 subscriber-feed views against Ep 26's 727. Ep 28 'AI Can Now Work for 24 Hours. Should We Let It?' 3,927 imp @ 0.92%, 83 engaged, 317 min. Ep 29 'Open AI Agents...Got Married and Had a Kid?' 1,428 imp @ 0.91% in 8 days, 32 engaged, 158 min. The three lowest CTRs since the rebrand are the three question-shaped titles: Ep 23 1.7%, Ep 28 0.92%, Ep 29 0.91%. Statement titles with an institution and a threat sit at 2.3–3.35% (Eps 22, 24, 25, 26).",
+   "recommendation": "Go back to the Ep 24–26 shape on every launch: a statement, a named institution or count, a threat. No question marks, no ellipsis. Ep 30 shipped as 'Was Claude Secretly Watching You?': it has a name and a threat but it is a question, so check impressions and CTR on day 3 and swap to a statement ('Claude Was Checking Your Computer', or the hosts' pick) if CTR is under 2%. Ep 27's retitle date is not in the sheet; Jackson to confirm when it changed so the 237-impression launch can be read (title, the 10 PM PT slot, or neither).",
    "priority": "high",
    "status": "open",
-   "status_note": "new 12/11. Ep 21's missing launch push (11/8 item) did not recur: Eps 24–26 each out-launched it 2–5×, so the rebrand re-index explanation looks right and the item is retired."
+   "status_note": "updated 1/1. The 12/11 experiment on Ep 27's title resolved as a miss: under a tenth of Ep 26's impressions."
   },
   {
-   "title": "Shorts: 2 breakouts in 31 since Nov 10, and the feed still converts to nothing",
-   "evidence": "Per batch (live shorts, views): Ep 21 12 shorts, 739 total, median 60, 0 over 250. Ep 22 11 shorts, 677, median 43, 0 over 250. Ep 23 11 shorts, 2,208, median 33, 2 over 250: 'What If Nvidia's Next CEO Does the Exact Same Thing?' 1,019 views / 234 engaged and 'Play Tennis With a Frying Pan First' 942 / 216. Everything else since Nov 10 is under 210 views; perp titles again at the bottom ('We Shorted Binance After the Hack. Still Losing' 66, 'We Lost Another $40 on Bitcoin Coin Flips' 60). Breakout rate 2/31 = 6% vs 15% for Ep 20's batch and the 31% Sep base rate. Subscribers gained from all Ep 18–23 shorts (68 clips): 1. SHORTS_CONTENT_LINKS lifetime: 16 views of 48.6k.",
-   "recommendation": "The Ep 21 prediction held (winner-shaped titles break out, perp/insider titles do not; no off-template title broke out). Stop expecting shorts to grow the channel: they are 79% of views and ~0% of subs. Keep the batch small-effort, keep one perp-arc supercut per episode at most, and put the saved attention into episode packaging, which is what moved Eps 24–26. The 6% rate is a click-through and slate finding, not a statement about Studio wiring.",
+   "title": "Shorts are back at the September breakout rate, and the news peg is the likeliest reason",
+   "evidence": "32 shorts went public 12/11–1/1: median 104 views, 9 over 250. By batch: Ep 24 (evergreen, 13 live) total 2,643, median 58, 2 over 250: 'Why Chris Isn't Buying GTA 6' 1,177 views / 423 engaged, 'The NSA Couldn't Spy on You for an Hour' 896 / 485. Ep 28 (news-pegged, 9 live) total 1,966, median 143, 3 over 250. Ep 29 (news-pegged, 11 live) total 2,579, median 206, 4 over 250, top 'Opus 5.6 Is Out and I Can't Tell the Difference' 624 / 233. Before the 12/19 reorder, Eps 21–23 ran medians of 36–48 and 2 over 250 in 34. Perp titles are still the floor: 'What a Christmas Present: Our Bitcoin Going to Zero' 4 views, 'We Bet Bitcoin Down and Won $23.64' 31. Cadence is confounded with the peg: the 12 one-a-day shorts (12/11–12/21) have a median of 54, the 14 two-a-day shorts (12/23–12/29) 175, and almost all of the second group is news-pegged. Subscribers from all 32: 1. Shorts feed views grew 6,268 of the channel's 8,056 new views.",
+   "recommendation": "Keep the 12/19 rule: timely shorts run first, inside a week of the episode. Prefer titles that name the model, product or law ('Opus 5.6', 'Sudafed', 'GTA 6'). Cap perp shorts at the one supercut. The evergreen Ep 24–27 tail runs two a day through Jan 29 beside Ep 30's pegged six, which is the clean read on peg against cadence. Shorts still do not convert to subscribers, so judge them on reach only.",
    "priority": "medium",
-   "status": "open",
-   "status_note": "updated 12/11 from 'partial recovery' (11/8): rate fell from 15% to 6% across Eps 21–23."
+   "status": "partial",
+   "status_note": "updated 1/1 from 'open': breakout rate 6% → 28%. The 12/11 experiment on Ep 24's batch resolved at 2 of 13."
   },
   {
-   "title": "Underpod Explains: 0 of 6 clear the search bar; they hold attention but nobody finds them",
-   "evidence": "Day-7 search views (bar: ≥30): Lightning 6, quantum 15, Bitcoin L2 27, Spark 16, Coldcard 7, Liquid 2. Total views 46 / 80 / 127 / 24 / 35 / 107, and 60–92% of those are subscriber-feed, not search. CTR is below every episode: 1.77%, 0.99%, 2.39%, 2.17%, 0.65%, 2.2%. Retention is the opposite story: the 7-min L2 cut averages 44.6% viewed (r50 48%), Lightning 20.1%, quantum 18.1%, vs 7.5–15% for episodes. The live titles on Spark, Coldcard and Liquid are news-style, not the search-query titles in episodes/standalones.md; the two most news-style ones drew the least search (7 and 2), the question-style ones the most (15–27).",
-   "recommendation": "By the series' own rule (two duds → stop) the search thesis has failed six times. Options for Jackson: (a) stop cutting new ones and let the 16 already scheduled (#8–23, through Mar 30) run at zero marginal cost, or (b) unschedule. Recommend (a), with two changes: keep question-form titles on the remaining ones (they are the only ones search touched), and favour the ≤8 min cuts, since the 7-min one is the only standalone that beat an episode on anything. Thumbnails are the cheapest lever on the 0.65–2.4% CTR.",
-   "priority": "high",
-   "status": "open",
-   "status_note": "updated 12/11: 6 graded (was 2). Batch 2 (#14–23) was cut and scheduled 12/10 before this grade."
+   "title": "Underpod Explains: 0 of 9 clear the search bar at day 7",
+   "evidence": "Day-7 search views (bar: 30): Lightning 4, quantum 5, Bitcoin L2 6, Spark 7, Coldcard 7, Liquid 2, surveillance 3, MEV 21, hardware wallets 5. Secure enclaves is at 0 on day 2 with 716 impressions at 0.28% CTR. Lifetime, two have drifted past 30 search views: Bitcoin L2 34 (135 total, 43.5% average viewed) and MEV 32 (44 total, 20.2%). Both are question-form titles.",
+   "recommendation": "The three-miss stop rule from 12/11 fired, and Jackson already passed on Ep 28–29 candidates on 12/23. Cut no more. Let the 15 scheduled ones run to Apr 13 at no cost, keep question-form titles on them, and stop grading each one: one lifetime-search check in April is enough.",
+   "priority": "low",
+   "status": "done",
+   "status_note": "updated 1/1: 9 graded (was 6). Decision made 12/23; item retires next review."
   },
   {
-   "title": "Funnel: confirm Studio state for Eps 20–27",
-   "evidence": "Related-video, pinned comment and end screens are manual and unreadable by API. Traffic shows 16 lifetime views from shorts content links and 347 from related video; that is a click-through number, not evidence of wiring.",
-   "recommendation": "Jackson to confirm which of Eps 20–27 have related video + end screens set; the pin-comments LaunchAgent is pointed at Ep 27's clips.",
+   "title": "Funnel: confirm Studio state for Eps 27–30",
+   "evidence": "Related video, pinned comment and end screens are manual and unreadable by API. Shorts content links drew 2 views since 12/11 (18 lifetime) and related video 50 (397 lifetime) while the shorts feed drew 6,268. That is a click-through number, not evidence of wiring.",
+   "recommendation": "Jackson to confirm related video and end screens for Eps 27–30. With shorts reach up 28%, the related-video link on the Ep 28–29 breakouts is the cheapest place to send people to Ep 30.",
    "priority": "low",
    "status": "open",
    "status_note": "carried from 11/8; needs Jackson's confirmation, not data."
@@ -36,20 +36,24 @@
  ],
  "recording": [
   {
-   "title": "Hook-first opener: back to the median, not above it. The first chapter after the cold open decides it",
-   "evidence": "Retention at 6:00 (all-episode median 17.3%): Ep 21 (rebrand beat + perp first) 10.5 → Ep 22 15.8, Ep 23 15.4, Ep 24 19.1, Ep 25 11.8, Ep 26 17.7. All five deferred the perp to minute 10–26. Ep 24 went from cold open straight into 'Nine outages, zero hackers' at 0:39 and kept 45% of its 1:05 audience to 6:00, the best of the run. Ep 25's first chapter was 'No Tyler, no turkey' at 0:54 and it kept 24%, the worst on record after Ep 21. Pooled: banter/personal chapters in the first third score 0.23 vs-typical with a 0.28/min hazard, against 0.51 when the same material sits later.",
-   "recommendation": "The headline story starts inside the first 60 seconds, every time. Absences, anniversaries and catch-ups go after the first break. Ep 26's 'Six months of Underpod' beat sat on top of the NSA story and still scored 17.7; Ep 24's clean entry scored 19.1."
+   "title": "The first story still has to start inside the first minute; Eps 28 and 29 put a welcome and a plug in front of it",
+   "evidence": "Retention at 6:00 (median of 29 episodes 17.1%): Ep 24 19.1, Ep 26 18.2, Ep 28 14.9, Ep 29 16.1. Ep 28 held 53% at 1:05, then ran the welcome and the like-sub bite at 1:08 before the Astra story at 1:19, and kept 28% of that audience to 6:00, the second-worst after Ep 25's 24%. Ep 29 ran a 56-second cold open and a 58-second welcome, reached its first story at 1:59, and was at 24% before the story began. Ep 24 entered its story at 0:39 and kept 45%. Ep 27 reads 33.5% at 6:00, but on 14 engaged views that curve is three or four people and is not evidence for anything.",
+   "recommendation": "Cold open, title card, first story. The welcome is one line, and the like-sub bite stays at the first segment boundary after minute 5, as Ep 29 and Ep 30 already do. Ep 30 opens on 'How we use AI' at 1:08 with the Claude story at 3:11; that is a catch-up beat in front of the headline again, so expect a sub-median 6:00 mark.",
+   "priority": "high"
   },
   {
-   "title": "Every episode's cliff is still a stakes-free explainer in the middle",
-   "evidence": "Worst-held chapter per episode: Ep 22 'TikTok's edge CNN scores your face' at 18:59 (0.05 vs typical), Ep 25 'Probing: stop the model halfway' at 25:24 (0.06), Ep 26 'Private inference, and Claude in a hot car' at 43:20 (0.10), Ep 23 'The fingerprint: Blackwell vs Hopper' at 4:29 (0.28), Ep 24 'The FAA ground stop' at 2:43 (0.24). Best-held: 'Satoshi's coins: burn them or let them be stolen?' (Ep 26, 0.58), 'The Jensen-era GPU as a collector's item' (Ep 23, 0.93), 'Contrarian corner: the Proton CEO stops hiring engineers' (Ep 22, 0.58). Chapters of 7+ min hold at 0.48 vs 0.38 for anything under 4 min.",
-   "recommendation": "Mechanism explainers (how the probe works, how the CNN scores) lose the room; arguments with a side to take (burn the coins or not, is the GPU a collectible) hold it. When an explainer is needed, open it with the argument and give it room; do not chain three short ones. Edit side: the Ep 25 probing block is inside standalone #15 (LoRA), so expect that one to hold worse than the others."
+   "title": "Arguments and live moments hold; tutorials about our own setups and deep follow-ups do not",
+   "evidence": "Ep 28 sank to 0.04 vs-typical across 'Jackson's agent factory', 'Does it work?' and 'Chris's setup' (12:06–20:46), its worst stretch, and recovered to 0.66 on 'Ledger's bad random number' and 0.47 on 'The TRACE Act'. Ep 29's best chapters were 'A break-in at Chris's, live' (0.95) and 'Pulling up the ladder?' (0.84); its worst were 'Why Tyler still wants the tripwire' (0.03) and 'If Satoshi came back' (0.02), the second pass at a topic Ep 27 covered. Pooled over 492 body chapters: 7+ minute chapters 0.48, everything shorter 0.36–0.37. Late-episode numbers for Eps 28–29 rest on 5–10 viewers each, so treat single chapters as direction only.",
+   "recommendation": "How-we-work segments need an incident or a disagreement at the top, the same rule as explainers. A returning topic gets one new fact and a short slot, not a second full block. When something happens live, keep it in.",
+   "priority": "medium"
   }
  ],
  "experiments": [
-  "[prod] Ep 27 title: 'Bitcoin's Race to Launch a Quantum Upgrade' has no institution or threat. Compare first-3-day impressions and CTR with Ep 26 (3,186 @ 3.39% lifetime). Retitle inside week one if it is tracking under half.",
-  "[prod] Standalones #7–#9 (Dec 8/15/22): hold question-form titles and add thumbnails before release; grade day-7 search views against the 30 bar. If all three miss, stop cutting new ones for good.",
-  "[prod] Ep 23–24 shorts (through Dec 22): RESULT so far for Ep 23 is 2/11 over 250 views, both winner-shaped; Ep 24's batch is the next read.",
-  "[rec] Ep 27 opens on the post-quantum plan at 0:41 with the perp at 17:21 and no housekeeping. Target ≥19% at 6:00 (Ep 24's mark). RESULT of the Ep 22–23 version of this test: 15.8 and 15.4, up from Ep 21's 10.5, level with the 17.3 median."
+  "[prod] Ep 30 title 'Was Claude Secretly Watching You?': grade day-3 impressions and CTR against Ep 26 (3,252 @ 3.35%) and Ep 28 (3,927 @ 0.92%). Under 2% CTR, swap to a statement title inside week one.",
+  "[prod] Peg against cadence: Ep 30's six pegged shorts (Jan 2–4) and the evergreen Ep 24–27 tail (through Jan 29) share the 9 AM + 2 PM PT slots. If the evergreen median stays near 58 while the pegged median stays over 140, the peg is the lever and two-a-day is not.",
+  "[prod] RESULT, Ep 27 title: 237 impressions @ 3.8%, 14 engaged views. Missed the half-of-Ep-26 bar by a wide margin; the retitle did not recover it.",
+  "[prod] RESULT, standalones #7–#9: day-7 search 3, 21, 5. All three missed; no new ones are being cut.",
+  "[prod] RESULT, Ep 24 shorts: 2 of 13 over 250 views, both the two biggest shorts of the month.",
+  "[rec] Ep 31: first story starts by 0:45, no catch-up beat before it. Target ≥19% at 6:00 (Ep 24's mark). RESULT of the Ep 27–29 round: Ep 27 unreadable (14 views), Ep 28 14.9, Ep 29 16.1."
  ]
 }
