@@ -30,6 +30,7 @@ MEDIA_FACES = REPO / "media" / "brand" / "faces"
 BASE_URL = "https://underpod.github.io"
 YOUTUBE_CHANNEL = "https://www.youtube.com/channel/UCmZ_tUPnopsFJS615b-NtbA"
 TIKTOK = "https://www.tiktok.com/@underpodpodcast"
+SPOTIFY = "https://open.spotify.com/show/033ysVKHRxNZxpDoWtmM8D"
 PERP_REPO = "https://github.com/underpod/perp-of-fortune"
 BENCH_REPO = "https://github.com/underpod/underpod-bench"
 PACIFIC = ZoneInfo("America/Los_Angeles")
@@ -441,7 +442,7 @@ def link_items(links, indent="          "):
 
 
 def listen_links(rss):
-    links = [("YouTube", YOUTUBE_CHANNEL), ("TikTok", TIKTOK)]
+    links = [("YouTube", YOUTUBE_CHANNEL), ("Spotify", SPOTIFY), ("TikTok", TIKTOK)]
     if rss:
         links.append(("Podcast RSS", rss))
     return links
@@ -672,7 +673,7 @@ def build(out_dir, refresh):
     latest = episodes[0]
     site_desc = "Underpod is a weekly podcast on AI, Bitcoin and stablecoins with Jackson, Chris and Tyler. Full episodes, chapters and shorts."
 
-    hero_buttons = [("btn btn-gold", "YouTube", YOUTUBE_CHANNEL), ("btn btn-line", "TikTok", TIKTOK)]
+    hero_buttons = [("btn btn-gold", "YouTube", YOUTUBE_CHANNEL), ("btn btn-line", "Spotify", SPOTIFY), ("btn btn-line", "TikTok", TIKTOK)]
     if rss:
         hero_buttons.append(("btn btn-line", "RSS", rss))
     hero_html = "\n".join(

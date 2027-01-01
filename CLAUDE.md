@@ -54,7 +54,7 @@ and push that repo. Generator, templates and CSS live in `site/`.
   renders a branded HTML report. Always `--expect-channel "Underpod"`.
 
 ## Managing the pod (the weekly cycle, across the three skills)
-1. **Record** (hosts — not automatable, but remind them): check-in ≤60 s, one
+1. **Record** (hosts — not automatable, but remind them): first story by 0:45, check-in ≤60 s, one
    retainer bit (Perp of Fortune / confession / AI bit) in the first 10 min,
    explainers ≤8 min and tied to live stakes. Rationale: `analytics/report.html`.
 2. **Edit** with `podcast-video-edit` (remote pipeline for fully-remote eps).
@@ -63,8 +63,8 @@ and push that repo. Generator, templates and CSS live in `site/`.
    45–55 min target.
 3. **Publish the episode FIRST** (`yt_upload.py`, scheduled-private), then backfill
    `episodes/epN/segment-times.md` from the live copy (`yt_fetch.py`).
-4. **Clip** with `clipify`: personality/one-liner picks over concepts, 10–20 s
-   verticals. **SHORTS ONLY — long-form pulls retired (Jackson, 2026-08-14).**
+4. **Clip** with `clipify`: personality/one-liner picks and named-AI-model news over
+   concepts, 10–20 s verticals, titles that name the model or company, no questions. **SHORTS ONLY — long-form pulls retired (Jackson, 2026-08-14).**
    **Run `verify_clips.py` before rendering and again with `--rendered` after** —
    never skip it because the picks "look right" in the JSON.
    At most 10 shorts per episode. Upload staggered (house pattern since 2026-12-22: two a day, 9 AM + 2 PM PT = 17:00 + 22:00 UTC in winter), then `tt_enqueue.py` +

@@ -166,13 +166,26 @@ Selection and length rules, from `analytics/report.html` (refresh with the
   a character or a quotable one-liner (lottery ticket 1,273 views, Halo 3 roast
   986, skipped-his-party 674, dog food 469); every abstract-concept short flopped
   (4–24 views). Clip the human moments first, concepts last.
+- **What the title is about decides the short** (215 shorts, analytics 2027-01-01,
+  `analytics/study/study.md` §11; breakout = over 250 views). Named AI model or lab:
+  median 148 views, 40% breakout. AI in general 112 / 26%. Hosts being characters 98 / 23%.
+  Bitcoin/crypto 60 / 13%. Perp 59 / 19%. So from each episode clip the AI-model news and
+  the host moments first, and leave the Bitcoin depth in the episode (it holds best there).
+- **Name the thing in the title.** A model, company or product in the title breaks out 36%
+  of the time against 24% without ("Opus 5.6 Is Out…", "Don't Tell Claude About the PHP
+  Bug", "Why Chris Isn't Buying GTA 6"). No question marks (12% against 27%). No dollar
+  amounts outside perp shorts (12% against 27%); perp shorts keep theirs by the rule below
+  and stay capped at the one supercut.
+- **News-pegged shorts run inside a week of the episode.** The Ep 28–29 pegged batches ran
+  medians of 143 and 206 views against 36–58 for the evergreen batches before them.
 - **At most 10 shorts per episode, two a day at 9 AM + 2 PM PT** (Jackson, 2026-12-22). At 13–17 an
   episode and one a day the queue ran nine weeks out. New batches go on the end of the queue in those slots;
   news-pegged ones still jump the line. To re-pack: list every scheduled short from the
   sheets' URLs with `videos.list`, sort by `publishAt`, `videos.update part=status` into the new slots.
 - **Default a short to 10–20 s, one punchline.** Sub-15 s shorts loop (>100% avg
   viewed — Dimon 145%, Bitcoin Bankruptcy 130%), which feeds the Shorts algorithm;
-  25–60 s cuts hold only 30–48%. Go 25 s+ only when the bit genuinely needs setup.
+  25–60 s cuts hold only 30–48%. Across all 215: under 15 s breaks out 33% of the time,
+  40 s and over 12%. Go 25 s+ only when the bit genuinely needs setup.
 - **Length yields to word boundaries, not the reverse.** "Start mid-laugh" means open
   on a *reaction*, never mid-syllable: pick the beat you want, then let
   `verify_clips.py` move each end out to the nearest real gap and accept the length

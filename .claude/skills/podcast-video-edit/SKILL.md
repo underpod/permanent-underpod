@@ -75,6 +75,21 @@ When designing `plan.json`, these are the defaults; deviate knowingly. Evidence 
   sits in one (Ep 4: 22:00 'Freeze functions'; Ep 2: the perps explainer;
   Ep 1: stablecoins-to-zero). An explainer that can't be tied to live stakes or a
   personal story is the first candidate to shorten.
+- **30-episode read** (analytics 2027-01-01, `analytics/study/study.md` §9–11; 492 body
+  chapters): topic barely moves retention (0.34–0.43 vs-typical across every topic), placement
+  and length do. So:
+  - Cold open, title card, first story. The story starts by 0:45. A welcome plus a plug
+    in front of it cost Ep 28 (kept 28% from 1:05 to 6:00) and Ep 29 (24% left before the
+    story began); Ep 24 went in at 0:39 and kept 45%. Catch-ups, absences and how-we-use-AI
+    beats go after the first break.
+  - Merge short chapters: 7+ min blocks hold at 0.48, everything shorter at 0.36–0.37.
+  - How-we-work segments are explainers: they need an incident or a disagreement at the top
+    (Ep 28's agent-setup stretch sank to 0.04). A returning topic gets one new fact and a
+    short slot, not a second full block (Ep 29's quantum follow-up, 0.02–0.03).
+  - Keep live moments in ("A break-in at Chris's, live" 0.95) and keep the AI-clone bit when
+    there is one: best-held format on the show (0.70, n=3). Perp chapters are the worst
+    (0.31, n=43): keep the pick and the checks short, never open on them.
+  - Subscribers come from episodes (27 of 35 with a known source), not shorts (8 from 215).
 
 ## Pipeline overview (what the scripts do, for debugging or extending)
 
