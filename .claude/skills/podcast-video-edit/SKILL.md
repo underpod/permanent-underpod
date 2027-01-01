@@ -119,7 +119,12 @@ When designing `plan.json`, these are the defaults; deviate knowingly. Evidence 
     zero-padded `00:MM:SS Label` lines, one per line, >=30s spacing, NO parentheses →
     `📖 Glossary` as `•` bullets → `🔔 Follow Underpod…` line → disclaimer last. Check the
     feed's newest item before writing it; the sheet shipped parenthesized `(m:ss)` chapters
-    and an inlined glossary through Ep 29 and neither matched what was published). Also a clickbait title + alternates, a chapter table,
+    and an inlined glossary through Ep 29 and neither matched what was published). Also a title + alternates in the house shape (analytics 2027-01-01): a STATEMENT with a
+    named institution, product or count plus a threat ("The NSA Just Issued an Urgent
+    Encryption Warning" 3.35% CTR, "Nine Outages in One Week. Zero Hackers." 2.83%). NO
+    question marks and no ellipsis: the three lowest CTRs since the rebrand are the three
+    question titles (Ep 23 1.7%, Ep 28 0.92%, Ep 29 0.91%). ~95% of impressions land in
+    week one, so check CTR on day 3 and retitle then if it is under 2%. Plus a chapter table,
     and the captions note (upload the SRT regenerated from the FINAL cut).
 
 ## The dead-air trap (critical)
