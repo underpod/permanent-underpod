@@ -271,7 +271,7 @@ Captions = YouTube hook + sentence + "Full episode: Underpod." + dropdown-picked
 
 ## Ep 29 (scheduled 2026-12-22)
 
-Doubles, 7 PM + 9 PM ET. Nine more sit in `queue.json` for Jan 1–5; rerun `tt_upload.py` on/after 2026-12-27 (10-day window).
+Doubles, 7 PM + 9 PM ET. The last nine (Jan 1–5) were scheduled 2027-01-01.
 
 | Publish (ET) | Clip | TikTok |
 |---|---|---|
@@ -283,12 +283,29 @@ Doubles, 7 PM + 9 PM ET. Nine more sit in `queue.json` for Jan 1–5; rerun `tt_
 | 2026-12-30 21:00 | `ep29/short11-stuck-at-5-5` | https://www.tiktok.com/@underpodpodcast/video/7722177559915416854 |
 | 2026-12-31 19:00 | `ep29/short5-mammalian` | https://www.tiktok.com/@underpodpodcast/video/7722179216506178838 |
 | 2026-12-31 21:00 | `ep29/short6-ethereum-guy` | https://www.tiktok.com/@underpodpodcast/video/7722181123308293378 |
-| 2027-01-01 | `ep29/short8-perp-arc` | owed |
-| 2027-01-01 | `ep29/short7-inside-info` | owed |
-| 2027-01-02 | `ep29/short9-half-a-poem` | owed |
-| 2027-01-02 | `ep29/short12-break-in` | owed |
-| 2027-01-03 | `ep29/short13-real-quantum-computer` | owed |
-| 2027-01-03 | `ep29/short14-satoshi-now-or-never` | owed |
-| 2027-01-04 | `ep29/short15-beaker-lab` | owed |
-| 2027-01-04 | `ep29/short16-crayon-drawing` | owed |
-| 2027-01-05 | `ep29/short17-pods-every-hour` | owed |
+| 2027-01-01 19:00 | `ep29/short8-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7725766674552491286 |
+| 2027-01-01 21:00 | `ep29/short7-inside-info` | https://www.tiktok.com/@underpodpodcast/video/7725767807354293526 |
+| 2027-01-02 19:00 | `ep29/short9-half-a-poem` | https://www.tiktok.com/@underpodpodcast/video/7725768995760147714 |
+| 2027-01-02 21:00 | `ep29/short12-break-in` | https://www.tiktok.com/@underpodpodcast/video/7725770105803590934 |
+| 2027-01-03 19:00 | `ep29/short13-real-quantum-computer` | https://www.tiktok.com/@underpodpodcast/video/7725771625051852054 |
+| 2027-01-03 21:00 | `ep29/short14-satoshi-now-or-never` | https://www.tiktok.com/@underpodpodcast/video/7725772840238075139 |
+| 2027-01-04 19:00 | `ep29/short15-beaker-lab` | https://www.tiktok.com/@underpodpodcast/video/7725774420723240214 |
+| 2027-01-04 21:00 | `ep29/short16-crayon-drawing` | https://www.tiktok.com/@underpodpodcast/video/7725775890549984534 |
+| 2027-01-05 19:00 | `ep29/short17-pods-every-hour` | https://www.tiktok.com/@underpodpodcast/video/7725777723699760386 |
+
+## Ep 30 (scheduled 2027-01-01)
+
+Doubles, 7 PM + 9 PM ET, behind Ep 29's tail.
+
+| Publish (ET) | Clip | TikTok |
+|---|---|---|
+| 2027-01-06 19:00 | `ep30/short2-uninstalled` | https://www.tiktok.com/@underpodpodcast/video/7725778875241827606 |
+| 2027-01-06 21:00 | `ep30/short1-ai-apology` | https://www.tiktok.com/@underpodpodcast/video/7725780543261920534 |
+| 2027-01-07 19:00 | `ep30/short4-free-plays` | https://www.tiktok.com/@underpodpodcast/video/7725781736088538390 |
+| 2027-01-07 21:00 | `ep30/short7-turn-it-off` | https://www.tiktok.com/@underpodpodcast/video/7725782869661977878 |
+| 2027-01-08 19:00 | `ep30/short3-q4-roadmap` | https://www.tiktok.com/@underpodpodcast/video/7725784581273636099 |
+| 2027-01-08 21:00 | `ep30/short10-perp-arc` | https://www.tiktok.com/@underpodpodcast/video/7725786209338903830 |
+| 2027-01-09 19:00 | `ep30/short8-tinfoil` | https://www.tiktok.com/@underpodpodcast/video/7725787976357203222 |
+| 2027-01-09 21:00 | `ep30/short6-unbanked` | https://www.tiktok.com/@underpodpodcast/video/7725789581139823894 |
+| 2027-01-10 19:00 | `ep30/short9-not-your-problem` | https://www.tiktok.com/@underpodpodcast/video/7725791171678571798 |
+| 2027-01-10 21:00 | `ep30/short5-you-will-know` | https://www.tiktok.com/@underpodpodcast/video/7725792670018309398 |

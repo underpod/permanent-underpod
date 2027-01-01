@@ -87,7 +87,9 @@ Copy: `media/clips/ep30/posting-copy.md`. Perp arc spec: `episodes/ep30/supercut
 | 2027-01-30 2 PM | `short9-not-your-problem` (18 s) | If Everyone Gets Hacked, It's Not Your Problem | 44:19 | https://youtu.be/xUC-G01_om0 |
 | 2027-01-31 9 AM | `short5-you-will-know` (8 s) | If the Internet Still Works, They Didn't Get the AI | 27:10 | https://youtu.be/nUKzbQNrD4w |
 
-Owed: related video + pinned comment per short (Jackson), TikTok.
+TikTok: all ten scheduled 2027-01-01 as doubles Jan 6–10, 7 PM + 9 PM ET (URLs in `episodes/tiktok.md`).
+
+Owed: related video + pinned comment per short (Jackson).
 
 ## Title drafts
 
