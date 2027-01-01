@@ -22,6 +22,12 @@ production files. Not affiliated with any employer.
   (rebuild: `shorts_library.py`; index ranked by views at `episodes/shorts-library.md`) ·
   `media/attic/` superseded renders (deletable).
 
+## Website
+https://underpod.github.io/ is served from the sibling repo `../underpod.github.io`
+(`underpod/underpod.github.io`). Never hand-edit it. After each episode publishes and the
+analytics pull has it as public: `python3 site/build.py ../underpod.github.io`, then commit
+and push that repo. Generator, templates and CSS live in `site/`.
+
 ## Skills (auto-loaded from `.claude/skills/`)
 - **podcast-video-edit**: `analyze.sh → verify_silences.py → graphics.py → cut_render.py
   → final_render.py`. The human/LLM writes `plan.json`, `brand.json`, `render.json`.

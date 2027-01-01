@@ -1,0 +1,36 @@
+<article class="episode">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/episodes/">Episodes</a><span aria-hidden="true">/</span><span>Ep $num</span></nav>
+    <header class="ep-head">
+      <span class="ep-num" aria-hidden="true">$num</span>
+      <div class="ep-head-copy">
+        <p class="lt lt-sm"><span class="lt-k">Episode $num</span><span class="lt-t">$date</span></p>
+        <h1 class="ep-title">$title</h1>
+        <div class="stats">
+$stats
+        </div>
+      </div>
+    </header>
+    <div class="ep-grid">
+      <div class="ep-watch">
+$player
+        <div class="btn-row">
+          <a class="btn btn-gold" href="$yt" rel="noopener" target="_blank">Watch on YouTube</a>
+        </div>
+      </div>
+      <aside class="ep-side">
+$chapters
+      </aside>
+      <div class="ep-notes">
+        <section class="prose" aria-labelledby="about-h">
+          <h2 class="lt" id="about-h"><span class="lt-k">The rundown</span><span class="lt-t">This week</span></h2>
+$summary
+        </section>
+$glossary
+      </div>
+    </div>
+    <nav class="pager" aria-label="More episodes">
+$pager
+    </nav>
+  </div>
+</article>

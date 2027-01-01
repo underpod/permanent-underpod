@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title</title>
+<meta name="description" content="$description">
+<link rel="canonical" href="$canonical">
+<meta name="theme-color" content="#0E0E13">
+<meta property="og:site_name" content="Underpod">
+<meta property="og:type" content="$og_type">
+<meta property="og:title" content="$og_title">
+<meta property="og:description" content="$description">
+<meta property="og:url" content="$canonical">
+<meta property="og:image" content="$og_image">
+<meta property="og:image:width" content="$og_image_w">
+<meta property="og:image:height" content="$og_image_h">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="$og_title">
+<meta name="twitter:description" content="$description">
+<meta name="twitter:image" content="$og_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Underpod" href="$rss_url">
+<link rel="stylesheet" href="/assets/site.css?v=$asset_version">
+</head>
+<body class="$body_class">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead-row">
+    <a class="brandmark" href="/" aria-label="Underpod home">
+      <img src="/assets/brand/logo-96.png" width="40" height="40" alt="">
+      <span class="brandmark-word">UNDERPOD</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="/episodes/"$nav_episodes>Episodes</a>
+      <a href="/explains/"$nav_explains>Explains</a>
+      <a class="nav-cta" href="$youtube_channel" rel="noopener" target="_blank">Watch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+$body
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <a class="footer-brand" href="/" aria-label="Underpod home">
+        <img src="/assets/brand/logo-240.png" width="96" height="96" alt="">
+      </a>
+      <div>
+        <h2 class="footer-h">Watch and listen</h2>
+        <ul class="footer-links">
+$listen_links
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Code</h2>
+        <ul class="footer-links">
+$code_links
+        </ul>
+      </div>
+      <div>
+        <h2 class="footer-h">Site</h2>
+        <ul class="footer-links">
+          <li><a href="/episodes/">Episodes</a></li>
+          <li><a href="/explains/">Underpod Explains</a></li>
+          <li><a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="lt lt-sm disclaimer"><span class="lt-k">Disclaimer</span><span class="lt-d">Our views are our own, not our employers'. Not financial advice. Perp of Fortune is a small real-money account we run for entertainment.</span></p>
+  </div>
+</footer>
+<script src="/assets/site.js?v=$asset_version" defer></script>
+</body>
+</html>
