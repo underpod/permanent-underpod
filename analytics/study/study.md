@@ -270,3 +270,32 @@ Now 29 episodes, 632 chapters, 492 body chapters, 408 with speakers. Ep 30 launc
   Holds: "A break-in at Chris's, live" (0.95), "Pulling up the ladder?" (0.84), "Ledger's bad
   random number" (0.66).
 - **Banter in the first third is unchanged:** 0.23 vs-typical, hazard 0.28/min, against 0.49 later.
+
+## 11. What is popular, 30 episodes in (run 2027-01-01)
+
+Shorts (215 public, cut by title keywords; breakout = over 250 views):
+
+| Title is about | n | median views | breakout rate |
+|---|---|---|---|
+| A named AI model or lab | 20 | 148 | 40% |
+| AI in general | 46 | 112 | 26% |
+| Hosts / personal | 93 | 98 | 23% |
+| AI agents going rogue | 14 | 91 | 14% |
+| Government / law | 15 | 67 | 20% |
+| Bitcoin / crypto | 23 | 60 | 13% |
+| Perp / trading | 32 | 59 | 19% |
+
+- Names a model or company: 36% breakout vs 24% without. A `$` amount: 12% vs 27%. A question: 12% vs 27%.
+- Under 15 s: 33% breakout, 79% average viewed. 40 s and over: 12%.
+- Top by engaged views: "Name one programmer better than Fable" 575, "Don't Tell Claude About the
+  PHP Bug" 550, "A Kid's Savings at 100x Leverage" 545, "The NSA Couldn't Spy on You for an Hour" 485.
+
+Long-form:
+
+- Chapters by topic (vs-typical): banter 0.43, Bitcoin/L2 0.41, security 0.40, stablecoins/regulation
+  0.40, AI industry 0.39, AI agents 0.34, perp 0.34. The spread is small next to placement and length.
+- AI-clone bits are the best-held format on the show (0.70, n=3). Perp chapters are the worst (0.31, n=43).
+- The last third of an episode holds best (0.43–0.46); whoever stays is there for the show.
+- 27 of 35 subscribers with a known source came from episodes, 8 from 215 shorts.
+- Search finds the novelty, not the beat: "goblin mode" 60, "fruit fly brain" family 112,
+  "will smith eating spaghetti" family 52. The top Bitcoin query is "hyperliquid" at 9.
