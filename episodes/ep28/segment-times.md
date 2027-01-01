@@ -75,12 +75,12 @@ Uploaded scheduled-private 2026-12-19. Pin comments: `media/clips/ep28/pin-comme
 | 2026-12-25 9 AM | `short3-lip-reading` (18 s) | AI Can Lip-Read Those Couples Fighting at Games | 2:25 | https://youtu.be/a11D4pxP-P8 |
 | 2026-12-26 9 AM | `short10-hot-take` (19 s) | That's Not a Hot Take, It's Room Temperature | 32:31 | https://youtu.be/P-kvdhO5bnQ |
 | 2026-12-27 9 AM | `short13-two-drones` (13 s) | You Can't Copy-Paste a Drone. You Can Copy an AI | 35:15 | https://youtu.be/ki_dcFmtsjo |
-| 2027-01-20 2 PM | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | https://youtu.be/vUIcdz2U32s |
-| 2027-01-21 9 AM | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | https://youtu.be/khr9bm327L0 |
-| 2027-01-21 2 PM | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | https://youtu.be/GS-kDcvUKLE |
-| 2027-01-22 9 AM | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | https://youtu.be/2FctQQw7T4s |
-| 2027-01-22 2 PM | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | https://youtu.be/CMeRH63GhBw |
-| 2027-01-23 9 AM | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | https://youtu.be/3YWQEK9Xr68 |
+| 2027-01-23 2 PM | `short7-shark-budget` (14 s) | How Much Does One Shark Cost? | 24:02 | https://youtu.be/vUIcdz2U32s |
+| 2027-01-24 9 AM | `short15-perp-arc` (27 s) | We Won $33.82 Betting Bitcoin Down. Oracle Lost 8 Cents | 21:35 | https://youtu.be/khr9bm327L0 |
+| 2027-01-24 2 PM | `short8-buy-a-shark` (17 s) | He Wants the Research Grant So He Can Buy a Shark | 25:36 | https://youtu.be/GS-kDcvUKLE |
+| 2027-01-25 9 AM | `short9-shark-tank` (19 s) | A Crypto Exchange Put a Shark Tank in a Skyscraper | 25:52 | https://youtu.be/2FctQQw7T4s |
+| 2027-01-25 2 PM | `short6-recruiters` (8 s) | My AI Agent Nags Me About Recruiters I Ignore | 10:30 | https://youtu.be/CMeRH63GhBw |
+| 2027-01-26 9 AM | `short4-three-geniuses` (23 s) | 3 Mega Genius Engineers Make My Decisions Now | 4:50 | https://youtu.be/3YWQEK9Xr68 |
 
 ## Title drafts
 

@@ -10,7 +10,7 @@ dead-air trims (36 s).**
 
 ## Episode video
 
-- **URL:** not uploaded. Jackson uploads.
+- **URL:** https://youtu.be/wIq8mZc3Hwg (Jackson's manual upload, 2027-01-01, as "Was Claude Secretly Watching You?"). 15 tags and the final-cut captions patched 2027-01-01.
 - **File:** `media/ep30/Underpod - Ep 30 (Final Cut).mp4` (2.6 GB)
 - **Thumbnail:** `media/ep30/ep30-thumbnail.png` — "WE WILL NOT BE WATCHED" (Jackson, Chris).
 - **Loudness:** delivered −15.39 LUFS integrated, −2.82 dBTP, LRA 3.8 (Ep 27 chain, target_lufs −11.8 /
@@ -68,6 +68,26 @@ dead-air trims (36 s).**
   your word.
 - **The bite has Tyler in it** (standing rule: every episode, even when a host is out).
 - **Ep 28–29 finals and the Ep 30 raw/work dirs are on disk.** Purge is yours to call.
+
+## Clips
+
+Ten shorts, uploaded 2027-01-01, scheduled private, two a day at 9 AM + 2 PM PT. The six news-pegged ones run Jan 2–4; the older queue moved back 3 days (49 shorts) and the four evergreen ones close it on Jan 29–31.
+Copy: `media/clips/ep30/posting-copy.md`. Perp arc spec: `episodes/ep30/supercut-perp.json`.
+
+| Slot (PT) | Short | Title | Episode time | URL |
+|---|---|---|---|---|
+| 2027-01-02 9 AM | `short2-uninstalled` (17 s) | I Uninstalled Claude Code After 8 Months | 7:51 | https://youtu.be/LGySdjPriwk |
+| 2027-01-02 2 PM | `short1-ai-apology` (17 s) | Even the Apology Sounded AI Generated | 5:18 | https://youtu.be/Nq0P6e8_cfE |
+| 2027-01-03 9 AM | `short4-free-plays` (15 s) | Coinbase Lost $87.5M to a Coin on a String | 17:38 | https://youtu.be/FJY_qHOzhXs |
+| 2027-01-03 2 PM | `short7-turn-it-off` (20 s) | Australia's Cyber Plan: Turn the Computer Off | 40:26 | https://youtu.be/yX86e83rYJA |
+| 2027-01-04 9 AM | `short3-q4-roadmap` (16 s) | Replace Your Encryption by 2027? Put It on the Q4 Roadmap | 14:00 | https://youtu.be/M2XfADN6WjA |
+| 2027-01-04 2 PM | `short10-perp-arc` (32 s) | We Hedged a Bitcoin Coin Flip With Ethereum and Made $8 | 14:53 | https://youtu.be/Ogyv_X78ZvE |
+| 2027-01-29 2 PM | `short8-tinfoil` (23 s) | Step 4 of Protecting Yourself From AI: Tinfoil | 42:47 | https://youtu.be/8uA3Tv9Mrp0 |
+| 2027-01-30 9 AM | `short6-unbanked` (13 s) | Should the Unbanked Be Banked? It's Not a Bank, It's Ethereum | 37:00 | https://youtu.be/mUnIXQhlitk |
+| 2027-01-30 2 PM | `short9-not-your-problem` (18 s) | If Everyone Gets Hacked, It's Not Your Problem | 44:19 | https://youtu.be/xUC-G01_om0 |
+| 2027-01-31 9 AM | `short5-you-will-know` (8 s) | If the Internet Still Works, They Didn't Get the AI | 27:10 | https://youtu.be/nUKzbQNrD4w |
+
+Owed: related video + pinned comment per short (Jackson), TikTok.
 
 ## Title drafts
 

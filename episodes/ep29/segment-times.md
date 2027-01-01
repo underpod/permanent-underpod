@@ -72,7 +72,7 @@ thirds · 11 explainer cards · three LIKE + SUBSCRIBE pop-ups · like-sub bite 
 spec `media/clips/ep29/clips.json`, perp short `episodes/ep29/supercut-perp.json`, copy
 `media/clips/ep29/posting-copy.md`. Both gates clean (`verify_clips.py`, then `--rendered`), every short transcribed and frame-checked.
 News-pegged first (Jackson, 2026-12-19): the eleven timely ones lead, the six evergreen ones close the queue.
-Re-packed 2026-12-22 (Jackson): the whole queue runs two a day, 9 AM + 2 PM PT, from Dec 23; it ends Jan 26.
+Re-packed 2026-12-22 (Jackson): the whole queue runs two a day, 9 AM + 2 PM PT, from Dec 23. Shifted +3 days on 2027-01-01 for the Ep 30 news shorts; it ends Jan 29.
 The table shows the live slots.
 Pin comments: `media/clips/ep29/pin-comments.json` (LaunchAgent posts, pinning and related video are manual).
 
@@ -89,12 +89,12 @@ Pin comments: `media/clips/ep29/pin-comments.json` (LaunchAgent posts, pinning a
 | 2026-12-29 2 PM | `short8-perp-arc` (29 s) | AI Went Long Nvidia 25x Over a Wedding. Down $20.91 | 14:48 | https://youtu.be/kJFd7IaNxXc |
 | 2026-12-30 9 AM | `short7-inside-info` (10 s) | He Loves Warning Everyone Before Things Happen | 13:03 | https://youtu.be/ehKC1JRRh5o |
 | 2026-12-30 2 PM | `short9-half-a-poem` (9 s) | Stop an AI Hacker With Half a Poem | 16:23 | https://youtu.be/VrH32vuK-XA |
-| 2027-01-23 2 PM | `short12-break-in` (26 s) | Is Someone Breaking Into Your Apartment Right Now? | 24:58 | https://youtu.be/gXUCGE0OCrU |
-| 2027-01-24 9 AM | `short13-real-quantum-computer` (14 s) | The Real Quantum Computer Is a Guy With a Wrench | 25:32 | https://youtu.be/mQr_8U1dp8w |
-| 2027-01-24 2 PM | `short14-satoshi-now-or-never` (18 s) | If You're Satoshi, It's Now or Never | 38:37 | https://youtu.be/FHEnwumazYE |
-| 2027-01-25 9 AM | `short15-beaker-lab` (21 s) | You Can't Keep a Shark in Your Apartment | 48:10 | https://youtu.be/jAzCvhNPSfg |
-| 2027-01-25 2 PM | `short16-crayon-drawing` (15 s) | My AI Video Games Feel Like a Kid's Crayon Drawing | 53:52 | https://youtu.be/-g-HJMFtaSk |
-| 2027-01-26 9 AM | `short17-pods-every-hour` (17 s) | It's the Singularity. Pods Every Hour | 55:40 | https://youtu.be/iAuHGsImdsI |
+| 2027-01-26 2 PM | `short12-break-in` (26 s) | Is Someone Breaking Into Your Apartment Right Now? | 24:58 | https://youtu.be/gXUCGE0OCrU |
+| 2027-01-27 9 AM | `short13-real-quantum-computer` (14 s) | The Real Quantum Computer Is a Guy With a Wrench | 25:32 | https://youtu.be/mQr_8U1dp8w |
+| 2027-01-27 2 PM | `short14-satoshi-now-or-never` (18 s) | If You're Satoshi, It's Now or Never | 38:37 | https://youtu.be/FHEnwumazYE |
+| 2027-01-28 9 AM | `short15-beaker-lab` (21 s) | You Can't Keep a Shark in Your Apartment | 48:10 | https://youtu.be/jAzCvhNPSfg |
+| 2027-01-28 2 PM | `short16-crayon-drawing` (15 s) | My AI Video Games Feel Like a Kid's Crayon Drawing | 53:52 | https://youtu.be/-g-HJMFtaSk |
+| 2027-01-29 9 AM | `short17-pods-every-hour` (17 s) | It's the Singularity. Pods Every Hour | 55:40 | https://youtu.be/iAuHGsImdsI |
 
 ## Title drafts
 
