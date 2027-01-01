@@ -59,6 +59,10 @@ When designing `plan.json`, these are the defaults; deviate knowingly. Evidence 
   watching at 0:33, −51pp by 1:07, in a 94 s cold open — the hook lands, then
   overstays. Get to the marquee before it decays; measure success as the
   0:30–1:45 retention loss vs Ep 6's −26.9pp benchmark.
+- **Cold open alternates hosts** (Jackson, 2027-01-01, Ep 30: four Chris clips then one
+  Jackson read as a Chris reel). Never two clips in a row from the same host, and every
+  host on the episode gets at least one. Order by host, not by recorded order. If one
+  host has no punchline, use their best setup or reaction line before dropping them.
 - **First real segment by ~2 min.** Keep welcome + check-in to ≤60 s of final-cut
   time; reorder Pico/gamer-thumb updates into mid-show palate cleansers.
 - **Front-load a retainer**: one of Perp-of-Fortune / confession / AI-bit lands in
