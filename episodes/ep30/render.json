@@ -1,0 +1,310 @@
+{
+ "out": "/Users/jcook/Personal/permanent-underpod/media/ep30/Underpod - Ep 30 (Final Cut).mp4",
+ "chain": "highpass=f=80,afftdn=nr=14:nf=-50:tn=1,volume=8dB,adynamicequalizer=dfrequency=6800:dqfactor=2.5:tfrequency=6800:tqfactor=2.5:mode=cutabove:threshold=0.01:ratio=4:range=8:attack=2:release=40,acompressor=threshold=-20dB:ratio=3:attack=15:release=250:knee=6,treble=f=9500:width_type=q:w=0.8:g=1.5,loudnorm=I=-16:TP=-1.5:LRA=5",
+ "target_lufs": -11.8,
+ "limit": 0.7,
+ "logo": {
+  "file": "logo.png",
+  "width": 170,
+  "alpha": 0.8,
+  "hide_during": [
+   "CARD_TITLE",
+   "CARD_END",
+   "BITE1",
+   "BITE2"
+  ]
+ },
+ "sfx": [
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_2",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_3",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_4",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "COLD_5",
+   "offset": -0.15
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "R",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "U1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "BITE1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "N1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "PERP",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "C1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "G1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "E1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "A1",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "PF",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "BITE2",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_whoosh.wav",
+   "block": "CARD_END",
+   "offset": -0.3
+  },
+  {
+   "file": "sfx_sting.wav",
+   "block": "CARD_END",
+   "offset": 0.0
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "BITE1",
+   "offset": 0.3
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "C1~1",
+   "offset": 57.13
+  },
+  {
+   "file": "sfx_likesub.wav",
+   "block": "BITE2",
+   "offset": 0.3
+  }
+ ],
+ "anim": [
+  {
+   "file": "wipe.mov",
+   "start": 8.887,
+   "end": 9.287,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 14.987,
+   "end": 15.387,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 26.487,
+   "end": 26.887,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 37.12,
+   "end": 37.52,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 45.553,
+   "end": 45.953,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 190.487,
+   "end": 190.887,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_umber_13.mov",
+   "start": 283.057,
+   "end": 296.057,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 557.453,
+   "end": 557.853,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 557.933,
+   "end": 563.933,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 568.487,
+   "end": 568.887,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_nsa_13.mov",
+   "start": 724.883,
+   "end": 737.883,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 859.187,
+   "end": 859.587,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "blank.mov",
+   "start": 887.0699999999999,
+   "end": 895.27,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 936.387,
+   "end": 936.787,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_coinbase_14.mov",
+   "start": 1146.567,
+   "end": 1160.567,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "likesub.mov",
+   "start": 1340.63,
+   "end": 1346.63,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1427.92,
+   "end": 1428.32,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 1779.487,
+   "end": 1779.887,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_eth_12.mov",
+   "start": 1855.067,
+   "end": 1867.067,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2375.32,
+   "end": 2375.72,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "cards/c_note_10.mov",
+   "start": 2579.95,
+   "end": 2589.95,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2731.153,
+   "end": 2731.553,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "blank.mov",
+   "start": 2731.28,
+   "end": 2740.2799999999997,
+   "x": 0,
+   "y": 0,
+   "hide_logo": true
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2790.687,
+   "end": 2791.087,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "likesub.mov",
+   "start": 2791.167,
+   "end": 2797.167,
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "wipe.mov",
+   "start": 2812.687,
+   "end": 2813.087,
+   "x": 0,
+   "y": 0
+  }
+ ]
+}

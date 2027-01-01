@@ -1,0 +1,149 @@
+{
+ "show": "UNDERPOD",
+ "show_main": "UNDERPOD",
+ "accent": [
+  255,
+  210,
+  74
+ ],
+ "source": "/Users/jcook/Personal/permanent-underpod/media/ep30/work/src/jackson_720.mov",
+ "title_card": {
+  "bg_frame": 600,
+  "line": "EPISODE 30   ·   We Will Not Be Watched",
+  "dur": 4.5
+ },
+ "end_card": {
+  "bg_frame": 3440,
+  "kicker": "THIS WEEK ON",
+  "lines": [
+   "Perp of Fortune  ·  ETH long up 8%. The Bitcoin flip lost.",
+   "Not financial advice. Our opinions are ours, not our employers'."
+  ],
+  "cta": "LIKE  +  SUBSCRIBE",
+  "dur": 7
+ },
+ "lower_thirds": [
+  {
+   "name": "intro",
+   "kicker": "EPISODE 30",
+   "title": "A HIDDEN CHECK, A BREACH, $87.5M GONE"
+  },
+  {
+   "name": "ai",
+   "kicker": "NEW SEGMENT",
+   "title": "HOW WE USE AI"
+  },
+  {
+   "name": "umber",
+   "kicker": "UMBER FINCH",
+   "title": "CLAUDE'S HIDDEN DEVICE CHECK"
+  },
+  {
+   "name": "distill",
+   "kicker": "WHY DO IT?",
+   "title": "THE DISTILLATION THEORY"
+  },
+  {
+   "name": "nsa",
+   "kicker": "THE NSA FOLLOW-UP",
+   "title": "SMALL CURVES OUT AFTER 2027"
+  },
+  {
+   "name": "perp",
+   "kicker": "PERP OF FORTUNE",
+   "title": "LONG ETH 25×  ·  BITCOIN DOWN"
+  },
+  {
+   "name": "coinbase",
+   "kicker": "COINBASE'S CHRISTMAS",
+   "title": "$87.5M OF ITS OWN MONEY, GONE"
+  },
+  {
+   "name": "wallet",
+   "kicker": "THE EXPLOIT",
+   "title": "A WALLET YOU GIVE AWAY, THEN DELETE"
+  },
+  {
+   "name": "google",
+   "kicker": "THE GOOGLE BREACH",
+   "title": "WERE MODEL WEIGHTS STOLEN?"
+  },
+  {
+   "name": "eth",
+   "kicker": "CHRIS'S CASE FOR ETHEREUM",
+   "title": "A SLOW COMPUTER NOBODY OWNS"
+  },
+  {
+   "name": "ethvalue",
+   "kicker": "THE CATCH",
+   "title": "GOOD TECHNOLOGY. GOOD INVESTMENT?"
+  },
+  {
+   "name": "aus",
+   "kicker": "AUSTRALIA",
+   "title": "100 GOVERNMENT SERVICES, SWITCHED OFF"
+  },
+  {
+   "name": "protect",
+   "kicker": "HOW TO PROTECT YOURSELF",
+   "title": "THE LAYERS OF THE ONION"
+  },
+  {
+   "name": "perpfin",
+   "kicker": "PERP FINAL",
+   "title": "ETH UP 8%  ·  THE FLIP LOST"
+  }
+ ],
+ "stats": [
+  {
+   "name": "coldopen",
+   "kicker": "EPISODE 30",
+   "main": "In this pod…"
+  },
+  {
+   "name": "tease",
+   "kicker": "STAY FOR",
+   "main": "the tinfoil layer"
+  },
+  {
+   "name": "driver",
+   "kicker": "CHRIS",
+   "main": "\"My daily driver for eight months. It's gone.\""
+  },
+  {
+   "name": "plays",
+   "kicker": "CHRIS",
+   "main": "298 fake deposits: \"a lot of free plays\""
+  },
+  {
+   "name": "hydrogen",
+   "kicker": "CHRIS",
+   "main": "\"A good guy with obliterated Hydrogen\""
+  },
+  {
+   "name": "off",
+   "kicker": "CHRIS",
+   "main": "\"You can always turn the computer off\""
+  }
+ ],
+ "thumbnail": {
+  "text": "WE WILL NOT BE WATCHED",
+  "out": "/Users/jcook/Personal/permanent-underpod/media/ep30/ep30-thumbnail.png",
+  "faces": [
+   {
+    "file": "src/chris_720.mov",
+    "t": 451.5,
+    "cx": 880,
+    "top": 70,
+    "h": 650
+   },
+   {
+    "file": "src/jackson_720.mov",
+    "t": 501.8,
+    "cx": 360,
+    "top": 90,
+    "h": 630
+   }
+  ]
+ }
+}
