@@ -442,6 +442,28 @@ own scheduler (up to 10 days ahead) — see step 5 of the YouTube flow for the p
 - History: 2026-10-03 ran as a daily LaunchAgent poster for one day before switching to Studio
   scheduling; `media/clips/tiktok/manifest.json` is the one-off top-7 YouTube Shorts batch.
 
+## Sync Spotify to YouTube (`scripts/spotify_sync.py`)
+YouTube is the source of truth for title, description, thumbnail. Spotify has no API for this,
+so the script drives the Spotify for Creators episode form with Playwright on the cloned Chrome
+profile (same one as TikTok; never the mock keychain, always headful).
+```bash
+~/.config/clipify-youtube/.venv/bin/python .claude/skills/clipify/scripts/spotify_sync.py plan 31
+~/.config/clipify-tiktok/.venv/bin/python .claude/skills/clipify/scripts/spotify_sync.py apply 31
+```
+- `plan` reads the live YouTube title, description and thumbnail, rewrites the description in
+  Spotify's format (hooks, perp line, `🔥 Chapters` with `00:MM:SS`, `📖 Glossary` bullets, follow
+  line, disclaimer last; drops hashtags; adds the house disclaimer if YouTube has none), and builds
+  3000x3000 episode art from the thumbnail. Output: `media/spotify-art/` (`plan.json`, `epN.jpg`).
+  Read `plan.json` before applying.
+- `apply` sets title, episode number, description (HTML mode), the video thumbnail and the square
+  episode art, then saves. One session, 15-30 s between episodes, about a minute each.
+- `login` opens the profile on the dashboard and waits for a host to sign in. Run it when `apply`
+  times out on `#title-input`.
+- Run after the episode is published on Spotify, and again after any YouTube retitle or thumbnail
+  swap. Run the analytics pull first (`episode-daily.json` maps episode to video id).
+- The RSS feed lags the dashboard by hours. Verify in the dashboard.
+- Chrome must not already have the cloned profile open ("Opening in existing browser session").
+
 ## Notes / gotchas
 
 - **A/V sync:** clips are frame-aligned the same way `podcast-video-edit` cuts —

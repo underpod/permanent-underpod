@@ -63,6 +63,9 @@ and push that repo. Generator, templates and CSS live in `site/`.
    45–55 min target.
 3. **Publish the episode FIRST** (`yt_upload.py`, scheduled-private), then backfill
    `episodes/epN/segment-times.md` from the live copy (`yt_fetch.py`).
+   Once the episode is on Spotify, `spotify_sync.py plan N` then `apply N` conforms its title,
+   description, thumbnail and episode art to the YouTube copy (clipify SKILL.md). Rerun after
+   any YouTube retitle or thumbnail swap.
 4. **Clip** with `clipify`: personality/one-liner picks and named-AI-model news over
    concepts, 10–20 s verticals, titles that name the model or company, no questions. **SHORTS ONLY — long-form pulls retired (Jackson, 2026-08-14).**
    **Run `verify_clips.py` before rendering and again with `--rendered` after** —
